@@ -1,0 +1,173 @@
+flash: Memory.MappedMemory @ { sysbus 0x00000000; sysbus 0x08000000 }
+    size: 0x40000
+
+sram: Memory.MappedMemory @ sysbus 0x20000000
+    size: 0x10000
+
+nvic: IRQControllers.NVIC @ sysbus 0xE000E000
+    priorityMask: 0xF0
+    systickFrequency: 72000000
+    IRQ -> cpu@0
+
+cpu: CPU.CortexM @ sysbus
+    cpuType: "cortex-m3"
+    nvic: nvic
+
+dwt: Miscellaneous.DWT @ sysbus 0xE0001000
+    frequency: 72000000
+
+peripheralBitBand: Miscellaneous.BitBanding @ sysbus <0x42000000, +0x2000000>
+    peripheralBase: 0x40000000
+
+// Bootstrap register model. Oscillators and PLLs stabilize immediately.
+rcc: Python.PythonPeripheral @ sysbus 0x40021000
+    size: 0x400
+    initable: true
+    script: '''
+if request.isInit:
+    registers = {0: 0x83}
+elif request.isRead:
+    request.value = registers.get(request.offset, 0)
+elif request.isWrite:
+    offset = request.offset
+    value = request.value
+    if offset == 0:
+        value = (value & ~0x2A020002) | ((value & 0x15010001) << 1)
+    elif offset == 4:
+        source = value & 3
+        ready = {0: 0x02, 1: 0x20000, 2: 0x2000000}.get(source, 0)
+        status = source << 2 if registers[0] & ready else registers.get(4, 0) & 0xc
+        value = (value & ~0xc) | status
+    elif offset in (0x20, 0x24):
+        value = (value & ~2) | ((value & 1) << 1)
+    registers[offset] = value
+'''
+
+flashControl: Memory.MappedMemory @ sysbus 0x40022000
+    size: 0x400
+
+powerControl: Memory.MappedMemory @ sysbus 0x40007000
+    size: 0x400
+
+rtc: Uv5400.Rtc @ sysbus 0x40002800
+    IRQ -> nvic@3
+
+backupRegisters: Memory.MappedMemory @ sysbus 0x40006C00
+    size: 0x400
+
+// Preserve UART receive DMA configuration during cold boot.
+dma1Registers: Memory.MappedMemory @ sysbus 0x40020000
+    size: 0x400
+
+afio: Memory.MappedMemory @ sysbus 0x40010000
+    size: 0x400
+
+gpioA: GPIOPort.STM32F1GPIOPort @ sysbus <0x40010800, +0x400>
+
+gpioB: GPIOPort.STM32F1GPIOPort @ sysbus <0x40010C00, +0x400>
+    [5, 3, 4] -> lcd@[0, 1, 4]
+    12 -> spiFlash@0
+
+gpioC: GPIOPort.STM32F1GPIOPort @ sysbus <0x40011000, +0x400>
+    13 -> keypad@0
+    6 -> lampPosition@0
+    7 -> filterPosition@0
+    8 -> lampPosition@1 | filterPosition@1 | samplePosition@1 | wavelengthPosition@1
+
+gpioD: GPIOPort.STM32F1GPIOPort @ sysbus <0x40011400, +0x400>
+    4 -> lcd@2
+    10 -> samplePosition@0
+    11 -> wavelengthPosition@0
+
+gpioE: GPIOPort.STM32F1GPIOPort @ sysbus <0x40011800, +0x400>
+    [6, 5, 4] -> keypad@[1, 2, 3]
+    [9, 10, 11] -> adc@[0, 1, 2]
+
+lcd: V5300.Lcd @ sysbus 0x60000000
+
+adc: Uv5400.SerialAdc @ sysbus 0x60000010
+    gpioE: gpioE
+
+keypad: Uv5400.Keypad @ sysbus 0x60000020
+    gpioB: gpioB
+    gpioE: gpioE
+
+lampPosition: Uv5400.PositionSensor @ sysbus 0x60000024
+    inputPort: gpioD
+    inputPin: 14
+    highAtHome: false
+
+filterPosition: Uv5400.PositionSensor @ sysbus 0x60000028
+    inputPort: gpioD
+    inputPin: 15
+    highAtHome: true
+
+samplePosition: Uv5400.PositionSensor @ sysbus 0x6000002C
+    inputPort: gpioD
+    inputPin: 12
+    highAtHome: true
+
+wavelengthPosition: Uv5400.PositionSensor @ sysbus 0x60000030
+    inputPort: gpioD
+    inputPin: 13
+    highAtHome: true
+
+timer2: Timers.STM32_Timer @ sysbus 0x40000000
+    frequency: 72000000
+    initialLimit: 0xffff
+    -> nvic@28
+
+timer3: Timers.STM32_Timer @ sysbus 0x40000400
+    frequency: 72000000
+    initialLimit: 0xffff
+    -> nvic@29
+
+timer4: Timers.STM32_Timer @ sysbus 0x40000800
+    frequency: 72000000
+    initialLimit: 0xffff
+    -> nvic@30
+
+usart1: UART.STM32_UART @ sysbus <0x40013800, +0x100>
+    -> nvic@37
+
+usart2: UART.STM32_UART @ sysbus <0x40004400, +0x100>
+    -> nvic@38
+
+usart3: UART.STM32_UART @ sysbus <0x40004800, +0x100>
+    -> nvic@39
+
+uart4: UART.STM32_UART @ sysbus <0x40004C00, +0x100>
+    -> nvic@52
+
+spi2: SPI.STM32SPI @ sysbus 0x40003800
+    IRQ -> nvic@36
+
+spiFlashMemory: Memory.MappedMemory @ none
+    size: 0x200000
+    ResetByte: 0xff
+
+spiFlash: SPI.GenericSpiFlash @ spi2
+    underlyingMemory: spiFlashMemory
+    manufacturerId: 0xef
+    memoryType: 0x30
+    capacityCode: 0x15
+
+// USB OTG_FS with no cable or attached device. Complete core reset and FIFO flush
+// immediately and reflect the forced host/device mode in GINTSTS.
+usbOtg: Python.PythonPeripheral @ sysbus 0x50000000
+    size: 0x40000
+    initable: true
+    script: '''
+if request.isInit:
+    registers = {}
+elif request.isRead:
+    offset = request.offset
+    if offset == 0x10:
+        request.value = 0x80000000
+    elif offset == 0x14:
+        request.value = 1 if registers.get(0x0c, 0) & (1 << 29) else 0
+    else:
+        request.value = registers.get(offset, 0)
+elif request.isWrite and request.offset not in (0x10, 0x14):
+    registers[request.offset] = request.value
+'''
