@@ -19,8 +19,9 @@ python -m emulator.uv5400 --verify-menu --skip down
 - [Карта адресов и границы модели](firmware_reconstruction/uv5400_v0.5.07.md).
 - [Прогон со сбросом прогрева через ESC](emulator/traces/uv5400_menu_esc/renode.log), [метаданные и байты кадров](emulator/traces/uv5400_menu_esc/frames.json).
 - [Прогон с пропуском прогрева через ↓](emulator/traces/uv5400_menu_down/renode.log), [метаданные и байты кадров](emulator/traces/uv5400_menu_down/frames.json).
+- [Прогон с автоматическим выходом из прогрева](emulator/traces/uv5400_menu_accelerated/renode.log), [метаданные и байты кадров](emulator/traces/uv5400_menu_accelerated/frames.json).
 - [Прогрев](emulator/traces/uv5400_menu_esc/warmup.png), [главное меню](emulator/traces/uv5400_menu_esc/menu.png), [фотометрия](emulator/traces/uv5400_menu_esc/photometric.png).
 
 Внешняя SPI Flash начинается пустой, поэтому оригинал использует английский язык и значения по умолчанию. Показания АЦП и поведение датчиков положения заданы тестовым профилем. Стенд ускоряет TIM4 при самодиагностике, чтобы сократить время прохода привода. Кнопка `MENU` панели использует контакт возврата `ESC`. Самостоятельный аппаратный код `MENU` требует подтверждения.
 
-Полный прогон с `--wait-warmup` достиг экрана прогрева и истёк по лимиту выполнения. Для проверки ветки тайм-аута предусмотрен режим `--accelerate-warmup`, который ускоряет SysTick модели на время отсчёта.
+В режиме `python -m emulator.uv5400 --verify-menu --accelerate-warmup` частота SysTick временно увеличена в 16 раз. В прогоне экран прогрева сохранялся при 1 182 470 мс по счётчику прошивки, а при 1 247 470 мс было видно главное меню. За это время клавиши не подавались. Полный прогон с `--wait-warmup` при обычном SysTick достиг экрана прогрева и истёк по лимиту выполнения.
