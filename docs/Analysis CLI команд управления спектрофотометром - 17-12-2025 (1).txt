@@ -1,0 +1,171 @@
+COMMAND LIST ECROS-5501 (однолучевой)
+
+
+•	connect     Connect to instrumnet. (нет аргументов)
+•	quit        disconnect instrument. (нет аргументов)
+•	rezero      set to 100.0 T%%.
+•	getdark     read 0.0 T%% data in every gain.
+•	resetdark   test and read 0.0 T%% data in every gain.
+Переход фильтра в значение setfilter 3. После выполнения результатов измерений фильтр обратно устанавливается в прежнее положение 
+•	ge          read energy.
+•	swl         set wavelength. (190.0 - 1100.0) При установке длины волны происходит следующее: поворот дифракционной решетки и диска фильтров на определенную позицию
+Фильтра нет с 190 по 319
+Поворот фильтра на фиолетовый в области 320 нм 
+Поворот фильтра на синий в области  370 нм 
+Поворот фильтра на зеленый в области 450 нм
+Поворот фильтра на желтый в области 585 нм 
+Поворот фильтра на красный в области 850 нм
+
+•	getwl       get wavelength. (вывод 546.3)
+•	sa          set gain. arguments = 1, 2, 3, 4 ,5, 6, 7, 8) 
+•	ga          get gain.
+•	sr          set reference gain. (1,2,3) 
+•	gr          get reference gain.
+•	setlampwl   set lamp switch wavelength. (300 - 400)
+•	wuon        tungsten lamp on 
+•	wuoff       tungsten lamp off
+•	d2on        deuterium lamp on
+•	d2off       deuterium lamp off
+•	gettype     get instrument model type
+•	setfilter   set filter ID (1, 2, 3, 4, 5, 6, 7, 8)
+setfilter 1 Поворот фильтра на синий в области  370 нм - фильтр 1
+setfilter 2 Поворот фильтра на фиолетовый в области 320 нм  - фильтр 2
+setfilter 3 Заглушка - нет светового потока в спектрфотометре
+setfilter 4 Отсутствие фильтра 
+setfilter 5 Отсутствие фильтра 
+setfilter 6 Поворот фильтра на красный в области 850 нм
+setfilter 7 Поворот фильтра на желтый в области 585 нм 
+setfilter 8 Поворот фильтра на зеленый в области 450 нм
+
+•	setlamp     set lamp ID (1, 2)
+setlamp 1 - переключить оптический тракт на галогенную лампу
+setlamp 2 - переключить оптический тракт на дейтериевую лампу
+•	getlampwl   get lamp switch wavelength. 
+•	getd2       get deuterium status. (0, 1)
+0 - дейтериевая лампа выключена 
+1 - дейтериевая лампа включена
+•	getwu       get tungsten status. (0, 1)
+0 - галогенная лампа выключена 
+1 - галогенная лампа включена
+•	getsoftver  get software version.
+•	gethardver  get hardware version.
+•	swm         set wavelength motor. (190.0 - 1100.0)
+В этом случае происходит смена ТОЛЬКО углового положения дифракционной решётки, но при 
+этом не происходит автоматическое смена фильтрового диска
+•	adjustwl    reset wavelength.
+Калибровка длины волны писходит по линии дейтериевой лампы при 651.1 нм 
+Включается дейтериевая лампаро
+Выставляется длина волны 651 нм 
+Фильтра нет перед выходной щелью монохроматора 
+Определяют нулевую позицию - угловая позиция дифракционной решетки
+
+ соответствующее длине волны 651.1
+Как только нулевая позиция найдена шаговый двигатель с синусовым механизмов переходит на длину волны 546 нм
+Происходит переключение фильтра на зелёный
+•	startwl     get start wavelength. 
+•	endwl       get end wavelength. 
+•	getslit     get slit width 
+•	getsampler  get automatic sampler position.
+•	setslit     set slit position. (
+•	setsampler  set automatic sampler position.
+•	getslittype  get slit type.
+•	getsamplertype  Get cell holder type
+0 - ручной кюветодержатель
+•	setsn       Get serial number (________)
+•	getsn       Set serial number
+•	udb         upgrade Resource File with USB.
+•	cap         capture LCD display data.
+•	help        display this help information.
+•	company     display company name.
+•	boot        reboot instrument.
+•	End List!!!End List!!!
+
+
+
+COMMAND LIST ECROS-5620 (двухлучевой)
+
+
+•	connect     Connect to instrument.
+•	quit        disconnect instrument.
+•	rezero      set to 100.0 T%%.
+•	getdark     read 0.0 T%% data in every gain.
+•	resetdark   test and read 0.0 T%% data in every gain.
+Переход фильтра в значение setfilter 3. После выполнения результатов измерений фильтр обратно устанавливается в прежнее положение 
+•	ge          read energy.
+•	swl         set wavelength. (190.0 - 1100.0) При установке длины волны происходит следующее: поворот дифракционной решетки и диска фильтров на определенную позицию
+Фильтра нет с 190 по 319
+Поворот фильтра на фиолетовый в области 320 нм 
+Поворот фильтра на синий в области  370 нм 
+Поворот фильтра на зеленый в области 450 нм
+Поворот фильтра на желтый в области 585 нм 
+Поворот фильтра на красный в области 850 нм
+
+•	getwl       get wavelength.
+•	sa          set gain. (1, 2, 3, 4 ,5, 6, 7, 8)
+•	ga          get gain.
+•	sr          set reference gain. (1,2,3) 
+•	gr          get reference gain.
+•	setlampwl   set lamp switch wavelength. (300 - 400)
+•	wuon        tungsten lamp on 
+•	wuoff       tungsten lamp off
+•	d2on        deuterium lamp on
+•	d2off       deuterium lamp off
+•	gettype     get instrument model type
+•	setfilter   set filter ID (1, 2, 3, 4, 5, 6, 7, 8)
+setfilter 1 Поворот фильтра на синий в области  370 нм - фильтр 1
+setfilter 2 Поворот фильтра на фиолетовый в области 320 нм  - фильтр 2
+setfilter 3 Заглушка - нет светового потока в спектрфотометре
+setfilter 4 Отсутствие фильтра 
+setfilter 5 Отсутствие фильтра 
+setfilter 6 Поворот фильтра на красный в области 850 нм
+setfilter 7 Поворот фильтра на желтый в области 585 нм 
+setfilter 8 Поворот фильтра на зеленый в области 450 нм
+
+•	setlamp     set lamp ID (1, 2)
+setlamp 1 - переключить оптический тракт на галогенную лампу (поворот плоского отражательного зеркала вбок)
+setlamp 2 - переключить оптический тракт на дейтериевую лампу (поворот плоского отражательного зеркала вверх)
+•	getlampwl   get lamp switch wavelength. 
+•	getd2       get deuterium status. (0, 1)
+0 - дейтериевая лампа выключена 
+1 - дейтериевая лампа включена
+•	getwu       get tungsten status. (0, 1)
+0 - галогенная лампа выключена 
+1 - галогенная лампа включена
+•	getsoftver  get software version.
+•	gethardver  get hardware version.
+•	swm         set wavelength motor. (190.0 - 1100.0)
+В этом случае происходит смена ТОЛЬКО углового положения дифракционной решётки, но при 
+этом не происходит автоматическое смена фильтрового диска
+•	adjustwl    reset wavelength.
+Калибровка длины волны происходит по линии дейтериевой лампы при 651.1 нм 
+Включается дейтериевая лампаро
+Выставляется длина волны 651 нм 
+Фильтра нет перед выходной щелью монохроматора 
+Определяют нулевую позицию - угловая позиция дифракционной решетки
+
+ соответствующее длине волны 651.1
+Как только нулевая позиция найдена шаговый двигатель с синусовым механизмов переходит на длину волны 546 нм
+Происходит переключение фильтра на зелёный
+•	startwl     get start wavelength. 
+•	endwl       get end wavelength. 
+•	getslit     get slit position
+•	getsampler  get automatic sampler position.
+0 - нет автокюветодержателя
+1 - автокюветодержатель подключен 
+•	setslit     set slit position. parameters = 1, 2, 3, 4, 5, 6
+•	setsampler  set automatic sampler position.
+•	getslittype  get slit type. (Число значений ширины спектральной щели) ?
+•	getsamplertype  Get cell holder type
+0 - ручной кюветодержатель
+1 - автоматический кюветодержатель
+•	setsn       Get serial number (________)
+•	getsn       Set serial number
+•	udb         upgrade Resource File with USB.
+•	cap         capture LCD display data.
+•	help        display this help information.
+•	company     display company name.
+•	boot        reboot instrument.
+•	End List!!!End List!!!
+
+
+

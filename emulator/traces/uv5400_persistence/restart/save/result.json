@@ -1,0 +1,12 @@
+{
+  "pid": 28232,
+  "phase": "save",
+  "rows": {
+    "photo-multi": 4,
+    "quantitative": 1,
+    "kinetics": 11
+  },
+  "passed": true,
+  "firmware_sha256": "d1b0ff9e4ce991772d54f62004a12437a02fc16199b9b1694fc041083a34daae",
+  "empty_and_cancelled_directory_match": true
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ECROS-5400</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f7f9fb;color:#223;}
+header{background:#203a4f;color:#fff;padding:16px 24px;}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;}
+nav a{color:#fff;background:#35536f;padding:8px 12px;border-radius:8px;text-decoration:none;font-size:14px;}
+main{padding:20px 24px;max-width:1400px;margin:0 auto;}
+.card{background:#fff;border:1px solid #d9e1e7;border-radius:14px;padding:16px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.04);}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;}
+.small{font-size:14px;color:#556;}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:12px;background:#eef4ff;border:1px solid #cad8f0;margin-right:6px;}
+img.thumb{max-width:100%;border:1px solid #d5dde5;border-radius:8px;background:#fff;}
+object.svgview{width:100%;min-height:800px;border:1px solid #d5dde5;border-radius:8px;background:#fff;}
+.table{width:100%;border-collapse:collapse;font-size:14px;}
+.table th,.table td{border:1px solid #d9e1e7;padding:8px;vertical-align:top;text-align:left;}
+.table th{background:#eef4ff;position:sticky;top:0;}
+.input{padding:10px 12px;border:1px solid #cbd5df;border-radius:8px;width:100%;max-width:400px;}
+.kv{display:grid;grid-template-columns:220px 1fr;gap:10px 16px;}
+.footer{font-size:12px;color:#667;margin-top:28px;}
+.code{font-family:Consolas,Monaco,monospace;background:#f4f6f8;padding:2px 6px;border-radius:6px;}
+.mode-card a{text-decoration:none;color:#1f4f7a;font-weight:bold;}
+.controls-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;}
+.ctrl{background:#f8fafc;border:1px solid #d9e1e7;border-radius:10px;padding:8px;}
+.state-links a{display:inline-block;margin:3px 6px 3px 0;padding:6px 10px;border:1px solid #d9e1e7;border-radius:999px;text-decoration:none;background:#fff;color:#20435f;}
+</style>
+
+</head>
+<body>
+
+<header><h1>ECROS-5400 — холистическая навигация по экранной логике</h1>
+<div class="small">Диаграммы переходов, привязка узлов к группам изображений, словари и веб-навигация.</div>
+<nav><a href="index.html">Обзор</a><a href="full.html">Полная диаграмма</a><a href="photometry.html">Фотометрия</a><a href="quantitative.html">Колич. анализ</a><a href="multiwavelength.html">Многоволновый</a><a href="kinetics.html">Кинетика</a><a href="settings_files.html">Настройки и файлы</a><a href="dictionary.html">Словари</a><a href="gallery.html">Галерея</a><a href="controls.html">Панель управления</a><a href="glossary.html">Словарь RU/EN</a><a href="scenarios.html">Сценарии</a></nav></header>
+<main>
+<div class="card"><h2>Обзор иерархии</h2><object class="svgview" data="00_Обзор_иерархии.svg" type="image/svg+xml"></object></div>
+<div class="card"><h2>Макростадии workflow</h2><div class="grid"><div class="card"><h3>[1] Параметры</h3><p class="small">1. Определение параметров измерения</p></div><div class="card"><h3>[2] Измерение</h3><p class="small">2. Выполнение измерений</p></div><div class="card"><h3>[3] Результаты</h3><p class="small">3. Просмотр результатов измерений</p></div><div class="card"><h3>[4] Сохранение</h3><p class="small">4. Сохранение результатов</p></div></div></div>
+<div class="card"><h2>Разделы</h2><div class="grid"><div class="card mode-card"><h3><a href="full.html">Полная диаграмма</a></h3><p class="small">01_Полная_диаграмма.svg</p></div><div class="card mode-card"><h3><a href="photometry.html">Фотометрия</a></h3><p class="small">02_Фотометрия.svg</p></div><div class="card mode-card"><h3><a href="quantitative.html">Количественный анализ</a></h3><p class="small">03_Количественный_анализ.svg</p></div><div class="card mode-card"><h3><a href="multiwavelength.html">Многоволновый режим</a></h3><p class="small">04_Многоволновый_режим.svg</p></div><div class="card mode-card"><h3><a href="kinetics.html">Кинетика</a></h3><p class="small">05_Кинетика.svg</p></div><div class="card mode-card"><h3><a href="settings_files.html">Настройки и файлы</a></h3><p class="small">06_Настройки_и_файлы.svg</p></div></div></div>
+<div class="card"><h2>Панель управления</h2><div class="grid"><div><img class="thumb" src="images/control panel.png" alt="panel"></div><div class="small">Физические кнопки на панели русскоязычные; поэтому на диаграммах использованы обозначения ФАЙЛ, ПАРАМЕТР, НОЛЬ, СТАРТ/СТОП, ВВОД, ВЫХОД и т.д.</div></div></div>
+</main>
+</body>
+</html>

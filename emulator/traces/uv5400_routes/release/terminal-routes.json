@@ -1,0 +1,86 @@
+[
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\nDisconnected\r\n>",
+    "dma_bytes": 12,
+    "position_steps": 28400
+  },
+  {
+    "tx": "connect\r",
+    "rx": "connect\r\nOK.\r\n>",
+    "dma_bytes": 20,
+    "position_steps": 28400
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n0\r\n0\r\n0\r\n>",
+    "dma_bytes": 32,
+    "position_steps": 28400
+  },
+  {
+    "tx": "setsettings 00-01-01\r",
+    "rx": "setsettings 00-01-01\r\n\r\n>",
+    "dma_bytes": 53,
+    "position_steps": 28400
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n0\r\n1\r\n1\r\n>",
+    "dma_bytes": 65,
+    "position_steps": 28400
+  },
+  {
+    "tx": "setsettings 00-00-00\r",
+    "rx": "setsettings 00-00-00\r\n\r\n>",
+    "dma_bytes": 86,
+    "position_steps": 28400
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n0\r\n0\r\n0\r\n>",
+    "dma_bytes": 98,
+    "position_steps": 28400
+  },
+  {
+    "tx": "quit\r",
+    "rx": "quit\r\n\r\n>",
+    "dma_bytes": 103,
+    "position_steps": 28400
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\nDisconnected\r\n>",
+    "dma_bytes": 115,
+    "position_steps": 28400
+  },
+  {
+    "tx": "connect\r",
+    "rx": "connect\r\nOK.\r\n>",
+    "dma_bytes": 123,
+    "position_steps": 28400
+  },
+  {
+    "tx": "movemotor 40\r",
+    "rx": "movemotor 40\r\n\r\n>",
+    "dma_bytes": 136,
+    "position_steps": 28440
+  },
+  {
+    "tx": "getwl\r",
+    "rx": "getwl\r\n656.1\r\n>",
+    "dma_bytes": 142,
+    "position_steps": 28440
+  },
+  {
+    "tx": "opto\r",
+    "rx": "opto\r\n\r\n>",
+    "dma_bytes": 147,
+    "position_steps": 0
+  },
+  {
+    "tx": "zeroorder\r",
+    "rx": "zeroorder\r\n",
+    "dma_bytes": 157,
+    "position_steps": 27667
+  }
+]

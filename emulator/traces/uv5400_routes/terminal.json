@@ -1,0 +1,67 @@
+[
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\nDisconnected\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x000000000000000C\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "connect\r",
+    "rx": "connect\r\nOK.\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000014\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n0\r\n0\r\n0\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000020\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "setsettings 02-00-01\r",
+    "rx": "setsettings 02-00-01\r\n\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000035\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n2\r\n0\r\n1\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000041\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "setsettings 00-00-00\r",
+    "rx": "setsettings 00-00-00\r\n\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000056\n\n0x00006EF0\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "opto\r",
+    "rx": "opto\r\n\r\n>",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x000000000000005B\n\n0x00000000\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "zeroorder\r",
+    "rx": "zeroorder\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000065\n\n0x00006C13\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "movemotor 41\r",
+    "rx": "movemotor 41\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000072\n\n0x00006853\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "movemotor 40\r",
+    "rx": "movemotor 40\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x000000000000007F\n\n0x00006497\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "getwl\r",
+    "rx": "getwl\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000085\n\n0x0000645B\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "quit\r",
+    "rx": "quit\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x000000000000008A\n\n0x0000641F\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  },
+  {
+    "tx": "getsettings\r",
+    "rx": "getsettings\r\n",
+    "debug": "\n\n(ecros_5400uv) \n\n(ecros_5400uv) dma1Registers TransferredBytes; sysbus ReadDoubleWord 0x60000030\n\n0x0000000000000096\n\n0x000063E3\n\n(ecros_5400uv) \n\n(ecros_5400uv) echo \"RENODE_ACTION_COMPLETE\"\n"
+  }
+]

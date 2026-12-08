@@ -1,0 +1,4 @@
+'connect\r\nOK.\r\n>'
+'setsettings 00-01-00\r\n\r\n>'
+'getsettings\r\n0\r\n1\r\n0\r\n>'
+'quit\r\n\r\n>'

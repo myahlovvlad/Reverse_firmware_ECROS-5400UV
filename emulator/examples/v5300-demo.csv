@@ -1,0 +1,14 @@
+phase,gain,wavelength_nm,counts
+dark,1,546,10
+dark,2,546,20
+dark,3,546,98
+dark,3,546,102
+dark,4,546,40
+dark,5,546,50
+dark,6,546,60
+dark,7,546,70
+dark,8,546,80
+reference,3,546,10090
+reference,3,546,10110
+sample,3,546,5090
+sample,3,546,5110

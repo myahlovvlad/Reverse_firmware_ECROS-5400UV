@@ -1,0 +1,27 @@
+{"label": "main-menu", "commands": ["emulation RunFor \"92\"", "uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 3}
+{"label": "photometric", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"4\""], "expected": 5}
+{"label": "photometric-mode", "commands": ["uv5400_key_code 12", "emulation RunFor \"1\""], "expected": 11}
+{"label": "multi-wavelength-selection", "commands": ["uv5400_key \"down\""], "expected": 11}
+{"label": "multi-wavelength", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 13}
+{"label": "multi-wavelength-entry", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 14}
+{"label": "back-main-menu-0", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": null}
+{"label": "back-main-menu-1", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": null}
+{"label": "back-main-menu-2", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": null}
+{"label": "back-main-menu-3", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": null}
+{"label": "settings-selection", "commands": ["uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\""], "expected": 3}
+{"label": "settings", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "restore-confirmation-selection", "commands": ["uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\""], "expected": 62}
+{"label": "restore-confirmation", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 81}
+{"label": "back-restore-confirmation", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "version-selection", "commands": ["uv5400_key \"down\""], "expected": 62}
+{"label": "version", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 82}
+{"label": "back-version", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "files-selection", "commands": ["uv5400_key \"up\"", "uv5400_key \"up\""], "expected": 62}
+{"label": "files", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 69}
+{"label": "files-information-selection", "commands": [], "expected": 69}
+{"label": "files-information", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 70}
+{"label": "back-files-information", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 69}
+{"label": "files-list-selection", "commands": ["uv5400_key \"down\""], "expected": 69}
+{"label": "files-list", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 71}
+{"label": "open-photometry-file-selection", "commands": [], "expected": 71}
+{"label": "open-photometry-file", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 72}

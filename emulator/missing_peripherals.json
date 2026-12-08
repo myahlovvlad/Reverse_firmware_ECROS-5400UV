@@ -1,0 +1,30 @@
+[
+  {
+    "scope": "USART1 receive",
+    "status": "PARTIAL",
+    "evidence": "emulator/traces/v5300_board/exchanges.json",
+    "observed_gap": "The original handled 28 bursts over virtual USART1 and DMA. Electrical serial behavior and host timing on the physical instrument are unmeasured.",
+    "needed_model": "Use physical serial timing measurements if electrical fidelity is required."
+  },
+  {
+    "scope": "DMA1",
+    "status": "PARTIAL",
+    "evidence": "emulator/peripherals/ReceiveDma.cs",
+    "observed_gap": "USART1 receive uses channel 3, byte transfers and interrupts. Other channels and request sources are outside the verified path.",
+    "needed_model": "Add other DMA request sources when observed in a firmware scenario."
+  },
+  {
+    "scope": "Detector, ADC and gain switching",
+    "status": "PARTIAL",
+    "evidence": "emulator/traces/v5300_board/exchanges.json",
+    "observed_gap": "The original reads injected AD7705 counts over GPIO. Calibration timing, gain-dependent detector response, noise and optics are unverified.",
+    "needed_model": "Record gain-tagged dark, reference and sample measurements from a matching PE-5300VI."
+  },
+  {
+    "scope": "Configuration flash and front panel",
+    "status": "PARTIAL",
+    "evidence": "emulator/traces/v5300_board/frames.json",
+    "observed_gap": "The LCD digital interface and keypad are modeled. The default configuration page survives a machine reset. Saving a modified calibration profile, cold-power persistence and LCD electrical timing are unverified.",
+    "needed_model": "Observe a successful profile edit in the original firmware and compare the resulting configuration page across a power cycle."
+  }
+]

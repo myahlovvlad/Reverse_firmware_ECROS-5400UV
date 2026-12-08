@@ -1,0 +1,233 @@
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) emulation RunFor "92"; uv5400_key "esc"; emulation RunFor "1"; uv5400_frame "menu"
+
+13:25:49.1794 [INFO] cpu: Setting initial values: PC = 0x800D5BD, SP = 0x20010000.
+13:25:49.1873 [INFO] ecros_5400uv: Machine started.
+13:25:49.2300 [INFO] cpu: UV5400_RESET
+13:25:49.2417 [INFO] cpu: UV5400_APPLICATION
+13:25:49.3030 [INFO] cpu: UV5400_CLOCK_READY
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #4
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #5
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #6
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #7
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #9
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #10
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #11
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #12
+13:25:49.3030 [WARNING] gpioE: Trying to set the state of the input pin #13
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #0
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #1
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #2
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #3
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #4
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #5
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #6
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #7
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #8
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #9
+13:25:49.3030 [WARNING] gpioC: Trying to set the state of the input pin #13
+13:25:49.3030 [WARNING] gpioA: Trying to set the state of the input pin #0
+13:25:49.3030 [WARNING] gpioA: Trying to set the state of the input pin #1
+13:25:49.3030 [WARNING] gpioA: Trying to set the state of the input pin #8
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #0
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #1
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #3
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #4
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #5
+13:25:49.3030 [WARNING] gpioB: Trying to set the state of the input pin #12
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #1
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #3
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #4
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #7
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #10
+13:25:49.3030 [WARNING] gpioD: Trying to set the state of the input pin #11
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44424444. Tags: CNF4 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44264444. Tags: CNF5 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [26] when writing value 0x42664444. Tags: CNF6 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x26664444. Tags: CNF7 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [6] when writing value 0x44444424. Tags: CNF9 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [10] when writing value 0x44444264. Tags: CNF10 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [14] when writing value 0x44442664. Tags: CNF11 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [18] when writing value 0x44426664. Tags: CNF12 (0x0).
+13:25:49.3220 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [22] when writing value 0x44266664. Tags: CNF13 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [10] when writing value 0x44444266. Tags: CNF2 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442666. Tags: CNF3 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426666. Tags: CNF4 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44266666. Tags: CNF5 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [26] when writing value 0x42666666. Tags: CNF6 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x26666666. Tags: CNF7 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF8 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF9 (0x0).
+13:25:49.3220 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [22] when writing value 0x44244466. Tags: CNF13 (0x0).
+13:25:49.3220 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+13:25:49.3220 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+13:25:49.3220 [WARNING] gpioA: Unhandled write to offset 0x4. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF8 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442466. Tags: CNF3 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426466. Tags: CNF4 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44266466. Tags: CNF5 (0x0).
+13:25:49.3220 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [18] when writing value 0x44424444. Tags: CNF12 (0x0).
+13:25:49.3220 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444424. Tags: CNF1 (0x0).
+13:25:49.3220 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442464. Tags: CNF3 (0x0).
+13:25:49.3220 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426464. Tags: CNF4 (0x0).
+13:25:49.3264 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x24466464. Tags: CNF7 (0x0).
+13:25:49.3264 [WARNING] gpioD: Unhandled write to offset 0x4. Unhandled bits: [10] when writing value 0x44444244. Tags: CNF10 (0x0).
+13:25:49.3264 [WARNING] gpioD: Unhandled write to offset 0x4. Unhandled bits: [14] when writing value 0x44442644. Tags: CNF11 (0x0).
+13:25:49.3393 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [22-23] when writing value 0x44B64444. Tags: CNF13 (0x2).
+13:25:49.3393 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [30-31] when writing value 0xB4764444. Tags: CNF15 (0x2).
+13:25:49.3400 [WARNING] spi2: Slave mode is not supported
+13:25:49.3406 [INFO] cpu: UV5400_SPI2_READY
+13:25:49.3406 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [10-11] when writing value 0x44444B66. Tags: CNF2 (0x2).
+13:25:49.3406 [WARNING] usart2: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart2: Unhandled write to offset 0x14, value 0x0.
+13:25:49.3406 [WARNING] usart2: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart2: Unhandled write to offset 0x14, value 0x0.
+13:25:49.3406 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [10-11] when writing value 0x74764B44. Tags: CNF10 (0x2).
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled write to offset 0x14, value 0x0.
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled write to offset 0x14, value 0x0.
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled write to offset 0x14, value 0x1.
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled read from offset 0x14.
+13:25:49.3406 [WARNING] usart3: Unhandled write to offset 0x14, value 0x40.
+13:25:49.3406 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [10-11] when writing value 0x44644B66. Tags: CNF10 (0x2).
+13:25:49.3576 [WARNING] uart4: Unhandled read from offset 0x14.
+13:25:49.3576 [WARNING] uart4: Unhandled write to offset 0x14, value 0x0.
+13:25:49.3576 [WARNING] uart4: Unhandled read from offset 0x14.
+13:25:49.3576 [WARNING] uart4: Unhandled write to offset 0x14, value 0x0.
+13:25:49.5276 [INFO] cpu: UV5400_INSTRUMENT_STARTUP
+13:25:49.5891 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C.
+13:25:49.8503 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C. (71)
+13:25:50.3532 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C. (36)
+13:26:00.7071 [INFO] cpu: UV5400_MAIN_LOOP
+13:27:42.7275 [INFO] ecros_5400uv: Machine paused.
+13:27:42.7503 [INFO] ecros_5400uv: Machine resumed.
+13:27:43.1315 [INFO] ecros_5400uv: Machine paused.
+13:27:43.1325 [INFO] ecros_5400uv: Machine resumed.
+13:27:43.9603 [INFO] ecros_5400uv: Machine paused.
+13:27:43.9603 [INFO] ecros_5400uv: Machine resumed.
+13:27:44.9628 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 64768, "bus_data_bytes": 63488, "data_base64": "AIT+gAAAhMKikowAAGxsAAAAfKKSinwAAIT+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB8opKKfAAAhP6AAABAIBAIBAB8opKKfAAAhP6AAABAIBAIBACEwqKSjAB8opKKfAB8opKKfAB8opKKfAAC+jra6moqKipq6to6+vr6Gtra2jr6Gvr6+vr6+np6evr6enoaenr6+np6evr6enr6evr6+np6evr6enoaenr6evp6evr6+vq6+vr6+np6evr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6AgD/4N+4sKCgoLC43+D////A/f39/v/A/v7+wf/g39/f4P///+Df3//g39/f4P/A/8D/wP/g29vb6P///+Df3//A/v///P//3sDf///g39/f7v////////////////////////////////////////////////////////////8AAAD4BAICAgICAgIE+AAAAPgEBAT4APAAAADwAIBQUFDgAPAgEBDgABAQ/BAQAAAg6AAAABAQ/BAQAIBQUFDgABAQ/BAQAAAg6AAAAHCAAIBwAOCQkJDgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOESEhISEhISIQDAAAAgwQFAoUAAwQEBAcAAwQEBAcABwAAAAcAAACDBAQAAAQHBAAAAAADBAQAAwQEBAcAAAADBAQAAAQHBAAAAAEGAQAAAwQEBAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf4AAAAAAAAAAgH8AAAD/DBIhwAAAhP2AAAD+BAIC/AB8kpKSXAACAn+CggAAhP2AAAB8goKCRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgEAkJCQkJCQkQ4AAAAOAQEBAgAIBAQECAAEBA8EBAAMAAAADAAMBAQECAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8QICAgICAgIBAPAAAACBEREQ4ADxISEgsAAAAPEBAADxAQEB8APwQEBAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 94098, "frame_sha256": "a8ba3032528dbf099b9c55e29d0c108ca62404831c7d023a73bd7f7b4e9b3f97", "height": 64, "label": "menu", "packing": "vertical-pages-lsb", "pixels_on": 2186, "screen": 3, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 1; emulation RunFor "4"; uv5400_frame "photometry"
+
+13:27:45.1260 [INFO] ecros_5400uv: Machine resumed.
+13:27:45.4385 [INFO] ecros_5400uv: Machine paused.
+13:27:45.4385 [INFO] ecros_5400uv: Machine resumed.
+13:27:46.3388 [INFO] ecros_5400uv: Machine paused.
+13:27:46.3388 [INFO] ecros_5400uv: Machine resumed.
+13:27:50.2961 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65222, "bus_data_bytes": 69632, "data_base64": "/gH9AVVVVVFXBvwAAAD+IiIiHAD+EBAQ4ADwCAgI8AAICP4ICADwCAgI8AD4CPAI8ADwSEhIcAAICP4ICAD4EAgIMAAAEPQAAADwCAgIEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzFBUUFRUVFRUUExAQEBMQEBAQEBMQEBATEBESEhIREBAQERISEBESEhIREBMQExATEBESEhIREBAQERISEBMQEBAQEBASExIQEBESEhIREBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ8P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA4CAgYEAA4OAgICAgAMDgICBgQAAAAAAAAAAAQEDg4AAAAAAAAAAAAAAAgICAgAAAAICAgACAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9/QkJ+PAAzc0FBfz4AP39CQn48AAAAMDAAAABAQH9/QEAAAAAAAAAAAAA/PwA/PwAAPz8BPwE/PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8/kIi/vwAAAAAAAAAAPz+QiL+/AD8/kIi/vwA/P5CIv78AAAAAAAAAAAAwPheXvjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMHBAQHAwAAAAMDAAAAAwcEBAcDAAMHBAQHAwADBwQEBwMAAAAAAAAAAAADAwAAAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/w==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 99198, "frame_sha256": "76d833ec0e52068efdf2c2fba4c3580a229fdf0185d3f52f6646e077e1aae956", "height": 64, "label": "photometry", "packing": "vertical-pages-lsb", "pixels_on": 996, "screen": 5, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 18; uv5400_frame "parameters"
+
+13:27:50.3103 [INFO] ecros_5400uv: Machine resumed.
+13:27:50.7902 [INFO] ecros_5400uv: Machine paused.
+13:27:50.7902 [INFO] ecros_5400uv: Machine resumed.
+13:27:51.5877 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65280, "bus_data_bytes": 72704, "data_base64": "/gH9AVVVVVFXBvwAAAD+IiIiHAD+EBAQ4ADwCAgI8AAICP4ICADwCAgI8AD4CPAI8ADwSEhIcAAICP4ICAD4EAgIMAAAEPQAAADwCAgIEAAAAAAAAAAcIiIixADwSEhIcAAICP4ICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATlJWUlZWVlZWUk5CQkJOQkJCQkJOQkJCTkJGSkpKRkJCQkZKSkJGSkpKRkJOQk5CTkJGSkpKRkJCQkZKSkJOQkJCQkJCSk5KQkJGSkpKRkJCQkJCQkJGSkpKRkJGSkpKRkJCQkZKSkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQEAD/A/2OBgICAgaO/QP///8fo72jH///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////78+fP5/P5/P5/f8AAA8ODYuLioqKi4sNDg8PDwwPDw8MDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDwAAAP4BAAAAAAAAAAH+AAAMkmzYJsAAAwH/AQMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIFCQkJCQkJCgQAAAACBgICBgAAAAQEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/gAAAAAAAAACAfwAAAP+IiIiAAP4EAgL8AHySkpJcAP4EAgIMAJwiIiL+AJ4gICD+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEAAAEBAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 100298, "frame_sha256": "e99c72b3fc3d4d85d2596ea151731e13b9f4a1245ba785ed2e592c480e44e1ff", "height": 64, "label": "parameters", "packing": "vertical-pages-lsb", "pixels_on": 2147, "screen": 9, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 14; uv5400_key_code 14; uv5400_frame "energy-selected"
+
+13:27:51.6032 [INFO] ecros_5400uv: Machine resumed.
+13:27:51.9536 [INFO] ecros_5400uv: Machine paused.
+13:27:51.9586 [INFO] ecros_5400uv: Machine resumed.
+13:27:52.7598 [INFO] ecros_5400uv: Machine paused.
+13:27:52.7598 [INFO] ecros_5400uv: Machine resumed.
+13:27:53.1191 [INFO] ecros_5400uv: Machine paused.
+13:27:53.1191 [INFO] ecros_5400uv: Machine resumed.
+13:27:53.9189 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65280, "bus_data_bytes": 76800, "data_base64": "/gH9AVVVVVFXBvwAAAD+IiIiHAD+EBAQ4ADwCAgI8AAICP4ICADwCAgI8AD4CPAI8ADwSEhIcAAICP4ICAD4EAgIMAAAEPQAAADwCAgIEAAAAAAAAAAcIiIixADwSEhIcAAICP4ICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATFBUUFRUVFRUUExAQEBMQEBAQEBMQEBATEBESEhIREBAQERISEBESEhIREBMQExATEBESEhIREBAQERISEBMQEBAQEBASExIQEBESEhIREBAQEBAQEBESEhIREBESEhIREBAQERISEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEAAA/AIBAQEBAQEBAvwAAADgXEJc4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEDBgwGAwGAwGAgAAAAABAoSEhISEhIQCAQAAAAMAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP4BAAAAAAAAAAH+AAAMkmzYJsAAAwH/AQMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg4GGioqKioqKiYeDg4OBhYGBhYODg4eHh4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OAAAP+Af+PBgICAweN/gP///wB3d3d//wH7/f0D/4NtbW2j/wH7/f3z/2Pd3d0B/2Hf398B/////////////////////////////////////////////////////////////////////////////////////////////////////wAAAwMDAgICAgICAgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwICAgIDAwICAgIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAA==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 102498, "frame_sha256": "d5ed3f7d28f99a56da3f7e84b6767f5b3d9574ac159aa2eb8bc1da55f6bd016b", "height": 64, "label": "energy-selected", "packing": "vertical-pages-lsb", "pixels_on": 2011, "screen": 9, "selection": 2, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 1; uv5400_frame "energy-confirmed"
+
+13:27:53.9356 [INFO] ecros_5400uv: Machine resumed.
+13:27:54.3147 [INFO] ecros_5400uv: Machine paused.
+13:27:54.3157 [INFO] ecros_5400uv: Machine resumed.
+13:27:55.2019 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65472, "bus_data_bytes": 79872, "data_base64": "/gH9AVVVVVFXBvwAAAD8AiIi5ADAKCgo8AAAEPQAAAD4EAgI8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzFBUUFRUVFRUUExAQEBESEhETEBESEhITEBASExIQEBMQEBATEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBDQ0NDQ0NDQ0NDQ0NDQ0NAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ8P8AAAD+ARGR8gDgFBQU+AAACPoAAAD8CAQE+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////0A/////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAICBgYCBAAABAQEBAAABAQEAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAAAAAj4+PDw8Pjo6ODw8Pj4+PAAAAgICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAAA/4iIiIAA/gQCAvwAfJKSklwA/gQCAgwAnCIiIv4AniAgIP4AAAAAAAAAAAAAAAAAAEGAiIh3AH+QjIJ/AH+QjIJ/AH+QjIJ/AH+QjIJ/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/w==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 103598, "frame_sha256": "8dfccdcfdaf3c8c751fc743580e7119e713dec99231b054eb0befde0770dda04", "height": 64, "label": "energy-confirmed", "packing": "vertical-pages-lsb", "pixels_on": 965, "screen": 10, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 23; uv5400_frame "gain-edit"
+
+13:27:55.2224 [INFO] ecros_5400uv: Machine resumed.
+13:27:55.5685 [INFO] ecros_5400uv: Machine paused.
+13:27:55.5685 [INFO] ecros_5400uv: Machine resumed.
+13:27:56.3772 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65600, "bus_data_bytes": 81920, "data_base64": "/gH9AVVVVVFXBvwAAAD8AiIi5ADAKCgo8AAAEPQAAAD4EAgI8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzFBUUFRUVFRUUExAQEBESEhETEBESEhITEBASExIQEBMQEBATEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBDQ0NDQ0NDQ0NDQ0NDQ0NAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ8P8AAAD+ARGR8gDgFBQU+AAACPoAAAD8CAQE+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////0A/////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAICBgYCBAAABAQEBAAABAQEAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAAAAAj4+PDw8Pjo6ODw8Pj4+PAAAAgICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAAA/4iIiIAA/gQCAvwAfJKSklwA/gQCAgwAnCIiIv4AniAgIP4AAAAAAAAAAAAAAAAAAEGAiIh3AH+QjIJ/AH+QjIJ/AH+QjIJ/AH+QjIJ/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/w==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 104698, "frame_sha256": "8dfccdcfdaf3c8c751fc743580e7119e713dec99231b054eb0befde0770dda04", "height": 64, "label": "gain-edit", "packing": "vertical-pages-lsb", "pixels_on": 965, "screen": 10, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) uv5400_key_code 1; uv5400_frame "gain-confirmed"
+
+13:27:56.3986 [INFO] ecros_5400uv: Machine resumed.
+13:27:56.7092 [INFO] ecros_5400uv: Machine paused.
+13:27:56.7102 [INFO] ecros_5400uv: Machine resumed.
+13:27:57.6001 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 65728, "bus_data_bytes": 83968, "data_base64": "/gH9AVVVVVFXBvwAAAD8AiIi5ADAKCgo8AAAEPQAAAD4EAgI8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzFBUUFRUVFRUUExAQEBESEhETEBESEhITEBASExIQEBMQEBATEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBDQ0NDQ0NDQ0NDQ0NDQ0NAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ8P8AAAD+ARGR8gDgFBQU+AAACPoAAAD8CAQE+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////0A/////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAICBgYCBAAABAQEBAAABAQEAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAAAAAj4+PDw8Pjo6ODw8Pj4+PAAAAgICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAAA/4iIiIAA/gQCAvwAfJKSklwA/gQCAgwAnCIiIv4AniAgIP4AAAAAAAAAAAAAAAAAAEGAiIh3AH+QjIJ/AH+QjIJ/AH+QjIJ/AH+QjIJ/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/w==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 105798, "frame_sha256": "8dfccdcfdaf3c8c751fc743580e7119e713dec99231b054eb0befde0770dda04", "height": 64, "label": "gain-confirmed", "packing": "vertical-pages-lsb", "pixels_on": 965, "screen": 10, "selection": 0, "warmup_started_ms": 85528, "width": 128}
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+

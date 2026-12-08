@@ -1,0 +1,1053 @@
+﻿image_id;file_name;relative_path;folder;state_id;mode;cluster;macrostage_ru;macrostage_en;title_ru;title_en;caption_ru;caption_en
+1_1_1_Diagnostic_filter_process;1-1-1 Diagnostic-filter-process.png;1 Diagnostic/1-1-1 Diagnostic-filter-process.png;1 Diagnostic;DIAG_FILTER;startup;startup_main;Служебный процесс;Service process;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";Диагностика фильтра / процесс / успех / ошибка — 1-1-1 Diagnostic-filter-process;Filter diagnostics / process / success / error — 1-1-1 Diagnostic-filter-process
+1_1_2_Diagnostic_filter_success;1-1-2 Diagnostic-filter-success.png;1 Diagnostic/1-1-2 Diagnostic-filter-success.png;1 Diagnostic;DIAG_FILTER;startup;startup_main;Служебный процесс;Service process;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";Диагностика фильтра / процесс / успех / ошибка — 1-1-2 Diagnostic-filter-success;Filter diagnostics / process / success / error — 1-1-2 Diagnostic-filter-success
+1_1_3_Diagnostic_filter_fail;1-1-3 Diagnostic-filter-fail.png;1 Diagnostic/1-1-3 Diagnostic-filter-fail.png;1 Diagnostic;DIAG_FILTER;startup;startup_main;Служебный процесс;Service process;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";Диагностика фильтра / процесс / успех / ошибка — 1-1-3 Diagnostic-filter-fail;Filter diagnostics / process / success / error — 1-1-3 Diagnostic-filter-fail
+1_2_1_Diagnostic_lamps_process;1-2-1 Diagnostic-lamps-process.png;1 Diagnostic/1-2-1 Diagnostic-lamps-process.png;1 Diagnostic;DIAG_LAMPS;startup;startup_main;Служебный процесс;Service process;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";Диагностика ламп / процесс / успех / ошибка — 1-2-1 Diagnostic-lamps-process;Lamp diagnostics / process / success / error — 1-2-1 Diagnostic-lamps-process
+1_2_2_Diagnostic_lamps_success;1-2-2 Diagnostic-lamps-success.png;1 Diagnostic/1-2-2 Diagnostic-lamps-success.png;1 Diagnostic;DIAG_LAMPS;startup;startup_main;Служебный процесс;Service process;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";Диагностика ламп / процесс / успех / ошибка — 1-2-2 Diagnostic-lamps-success;Lamp diagnostics / process / success / error — 1-2-2 Diagnostic-lamps-success
+1_2_3_Diagnostic_lamps_fail;1-2-3 Diagnostic-lamps-fail.png;1 Diagnostic/1-2-3 Diagnostic-lamps-fail.png;1 Diagnostic;DIAG_LAMPS;startup;startup_main;Служебный процесс;Service process;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";Диагностика ламп / процесс / успех / ошибка — 1-2-3 Diagnostic-lamps-fail;Lamp diagnostics / process / success / error — 1-2-3 Diagnostic-lamps-fail
+1_3_1_Diagnostic_detector_process;1-3-1 Diagnostic-detector-process.png;1 Diagnostic/1-3-1 Diagnostic-detector-process.png;1 Diagnostic;DIAG_DETECTOR;startup;startup_main;Служебный процесс;Service process;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";Диагностика детектора / процесс / успех / ошибка — 1-3-1 Diagnostic-detector-process;Detector diagnostics / process / success / error — 1-3-1 Diagnostic-detector-process
+1_3_2_Diagnostic_detector_success;1-3-2 Diagnostic-detector-success.png;1 Diagnostic/1-3-2 Diagnostic-detector-success.png;1 Diagnostic;DIAG_DETECTOR;startup;startup_main;Служебный процесс;Service process;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";Диагностика детектора / процесс / успех / ошибка — 1-3-2 Diagnostic-detector-success;Detector diagnostics / process / success / error — 1-3-2 Diagnostic-detector-success
+1_3_3_Diagnostic_detector_fail;1-3-3 Diagnostic-detector-fail.png;1 Diagnostic/1-3-3 Diagnostic-detector-fail.png;1 Diagnostic;DIAG_DETECTOR;startup;startup_main;Служебный процесс;Service process;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";Диагностика детектора / процесс / успех / ошибка — 1-3-3 Diagnostic-detector-fail;Detector diagnostics / process / success / error — 1-3-3 Diagnostic-detector-fail
+1_4_1_Diagnostic_W_lamp_process;1-4-1 Diagnostic-W-lamp-process.png;1 Diagnostic/1-4-1 Diagnostic-W-lamp-process.png;1 Diagnostic;DIAG_W;startup;startup_main;Служебный процесс;Service process;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";Диагностика W-лампы / процесс / успех / ошибка — 1-4-1 Diagnostic-W-lamp-process;W lamp diagnostics / process / success / error — 1-4-1 Diagnostic-W-lamp-process
+1_4_2_Diagnostic_W_lamp_success;1-4-2 Diagnostic-W-lamp-success.png;1 Diagnostic/1-4-2 Diagnostic-W-lamp-success.png;1 Diagnostic;DIAG_W;startup;startup_main;Служебный процесс;Service process;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";Диагностика W-лампы / процесс / успех / ошибка — 1-4-2 Diagnostic-W-lamp-success;W lamp diagnostics / process / success / error — 1-4-2 Diagnostic-W-lamp-success
+1_4_3_Diagnostic_W_lamp_fail;1-4-3 Diagnostic-W-lamp-fail.png;1 Diagnostic/1-4-3 Diagnostic-W-lamp-fail.png;1 Diagnostic;DIAG_W;startup;startup_main;Служебный процесс;Service process;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";Диагностика W-лампы / процесс / успех / ошибка — 1-4-3 Diagnostic-W-lamp-fail;W lamp diagnostics / process / success / error — 1-4-3 Diagnostic-W-lamp-fail
+1_5_1_Diagnostic_D2_lamp_process;1-5-1 Diagnostic-D2-lamp-process.png;1 Diagnostic/1-5-1 Diagnostic-D2-lamp-process.png;1 Diagnostic;DIAG_D2;startup;startup_main;Служебный процесс;Service process;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";Диагностика D2-лампы / процесс / успех / ошибка — 1-5-1 Diagnostic-D2-lamp-process;D2 lamp diagnostics / process / success / error — 1-5-1 Diagnostic-D2-lamp-process
+1_5_2_Diagnostic_D2_lamp_success;1-5-2 Diagnostic-D2-lamp-success.png;1 Diagnostic/1-5-2 Diagnostic-D2-lamp-success.png;1 Diagnostic;DIAG_D2;startup;startup_main;Служебный процесс;Service process;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";Диагностика D2-лампы / процесс / успех / ошибка — 1-5-2 Diagnostic-D2-lamp-success;D2 lamp diagnostics / process / success / error — 1-5-2 Diagnostic-D2-lamp-success
+1_5_3_Diagnostic_D2_lamp_fail;1-5-3 Diagnostic-D2-lamp-fail.png;1 Diagnostic/1-5-3 Diagnostic-D2-lamp-fail.png;1 Diagnostic;DIAG_D2;startup;startup_main;Служебный процесс;Service process;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";Диагностика D2-лампы / процесс / успех / ошибка — 1-5-3 Diagnostic-D2-lamp-fail;D2 lamp diagnostics / process / success / error — 1-5-3 Diagnostic-D2-lamp-fail
+1_6_1_Diagnostic_calibr_wl_process;1-6-1 Diagnostic-calibr wl-process.png;1 Diagnostic/1-6-1 Diagnostic-calibr wl-process.png;1 Diagnostic;DIAG_WL;startup;startup_main;Служебный процесс;Service process;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";Диагностика / калибровка λ / процесс / успех / ошибка — 1-6-1 Diagnostic-calibr wl-process;λ diagnostics / calibration / process / success / error — 1-6-1 Diagnostic-calibr wl-process
+1_6_2_Diagnostic_calibr_wl_success;1-6-2 Diagnostic-calibr wl-success.png;1 Diagnostic/1-6-2 Diagnostic-calibr wl-success.png;1 Diagnostic;DIAG_WL;startup;startup_main;Служебный процесс;Service process;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";Диагностика / калибровка λ / процесс / успех / ошибка — 1-6-2 Diagnostic-calibr wl-success;λ diagnostics / calibration / process / success / error — 1-6-2 Diagnostic-calibr wl-success
+1_6_3_Diagnostic_calibr_wl_fail;1-6-3 Diagnostic-calibr wl-fail.png;1 Diagnostic/1-6-3 Diagnostic-calibr wl-fail.png;1 Diagnostic;DIAG_WL;startup;startup_main;Служебный процесс;Service process;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";Диагностика / калибровка λ / процесс / успех / ошибка — 1-6-3 Diagnostic-calibr wl-fail;λ diagnostics / calibration / process / success / error — 1-6-3 Diagnostic-calibr wl-fail
+1_7_1_Diagnostic_system_process;1-7-1 Diagnostic-system-process.png;1 Diagnostic/1-7-1 Diagnostic-system-process.png;1 Diagnostic;DIAG_SYSTEM;startup;startup_main;Служебный процесс;Service process;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";Диагностика системы / процесс / успех / ошибка — 1-7-1 Diagnostic-system-process;System diagnostics / process / success / error — 1-7-1 Diagnostic-system-process
+1_7_2_Diagnostic_system_success;1-7-2 Diagnostic-system-success.png;1 Diagnostic/1-7-2 Diagnostic-system-success.png;1 Diagnostic;DIAG_SYSTEM;startup;startup_main;Служебный процесс;Service process;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";Диагностика системы / процесс / успех / ошибка — 1-7-2 Diagnostic-system-success;System diagnostics / process / success / error — 1-7-2 Diagnostic-system-success
+1_7_3_Diagnostic_system_fail;1-7-3 Diagnostic-system-fail.png;1 Diagnostic/1-7-3 Diagnostic-system-fail.png;1 Diagnostic;DIAG_SYSTEM;startup;startup_main;Служебный процесс;Service process;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";Диагностика системы / процесс / успех / ошибка — 1-7-3 Diagnostic-system-fail;System diagnostics / process / success / error — 1-7-3 Diagnostic-system-fail
+1_8_1_Diagnostic_dark_current_proccess;1-8-1 Diagnostic-dark_current-proccess.png;1 Diagnostic/1-8-1 Diagnostic-dark_current-proccess.png;1 Diagnostic;DIAG_DARK;startup;startup_main;Служебный процесс;Service process;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";Диагностика тёмного тока / процесс / успех / ошибка — 1-8-1 Diagnostic-dark_current-proccess;Dark current diagnostics / process / success / error — 1-8-1 Diagnostic-dark_current-proccess
+1_8_2_Diagnostic_dark_current_success;1-8-2 Diagnostic-dark_current-success.png;1 Diagnostic/1-8-2 Diagnostic-dark_current-success.png;1 Diagnostic;DIAG_DARK;startup;startup_main;Служебный процесс;Service process;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";Диагностика тёмного тока / процесс / успех / ошибка — 1-8-2 Diagnostic-dark_current-success;Dark current diagnostics / process / success / error — 1-8-2 Diagnostic-dark_current-success
+1_8_3_Diagnostic_dark_current_fail;1-8-3 Diagnostic-dark_current-fail.png;1 Diagnostic/1-8-3 Diagnostic-dark_current-fail.png;1 Diagnostic;DIAG_DARK;startup;startup_main;Служебный процесс;Service process;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";Диагностика тёмного тока / процесс / успех / ошибка — 1-8-3 Diagnostic-dark_current-fail;Dark current diagnostics / process / success / error — 1-8-3 Diagnostic-dark_current-fail
+1_9_1_Diagnostic_warming;1-9-1 Diagnostic-warming.png;1 Diagnostic/1-9-1 Diagnostic-warming.png;1 Diagnostic;WARM;startup;startup_main;Служебный процесс;Service process;Прогрев;Warm-up;Прогрев — 1-9-1 Diagnostic-warming;Warm-up — 1-9-1 Diagnostic-warming
+1_9_2_Waiting;1-9-2 Waiting.png;1 Diagnostic/1-9-2 Waiting.png;1 Diagnostic;WAIT;startup;startup_main;Служебный процесс;Service process;Ожидание завершения запуска;Waiting for startup completion;Ожидание завершения запуска — 1-9-2 Waiting;Waiting for startup completion — 1-9-2 Waiting
+2_1_1_Main_menu_select_photometry;2-1-1 Main menu-select-photometry.png;2 Main menu/2-1-1 Main menu-select-photometry.png;2 Main menu;MAIN;main;startup_main;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню / Фотометрия / Колич. анализ / / Многоволновый / Кинетика / Настройки — 2-1-1 Main menu-select-photometry;Main menu / Photometry / Quantitative / / Multiwavelength / Kinetics / Settings — 2-1-1 Main menu-select-photometry
+2_1_2_Main_menu_select_quantitative;2-1-2 Main menu-select-quantitative.png;2 Main menu/2-1-2 Main menu-select-quantitative.png;2 Main menu;MAIN;main;startup_main;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню / Фотометрия / Колич. анализ / / Многоволновый / Кинетика / Настройки — 2-1-2 Main menu-select-quantitative;Main menu / Photometry / Quantitative / / Multiwavelength / Kinetics / Settings — 2-1-2 Main menu-select-quantitative
+2_1_3_Main_menu_select_multiwavelength;2-1-3 Main menu-select-multiwavelength.png;2 Main menu/2-1-3 Main menu-select-multiwavelength.png;2 Main menu;MAIN;main;startup_main;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню / Фотометрия / Колич. анализ / / Многоволновый / Кинетика / Настройки — 2-1-3 Main menu-select-multiwavelength;Main menu / Photometry / Quantitative / / Multiwavelength / Kinetics / Settings — 2-1-3 Main menu-select-multiwavelength
+2_1_4_Main_menu_select_kinetics;2-1-4 Main menu-select-kinetics.png;2 Main menu/2-1-4 Main menu-select-kinetics.png;2 Main menu;MAIN;main;startup_main;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню / Фотометрия / Колич. анализ / / Многоволновый / Кинетика / Настройки — 2-1-4 Main menu-select-kinetics;Main menu / Photometry / Quantitative / / Multiwavelength / Kinetics / Settings — 2-1-4 Main menu-select-kinetics
+2_1_5_Main_menu_select_setup;2-1-5 Main menu-select-setup.png;2 Main menu/2-1-5 Main menu-select-setup.png;2 Main menu;MAIN;main;startup_main;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню / Фотометрия / Колич. анализ / / Многоволновый / Кинетика / Настройки — 2-1-5 Main menu-select-setup;Main menu / Photometry / Quantitative / / Multiwavelength / Kinetics / Settings — 2-1-5 Main menu-select-setup
+3_1_1_Photometry_A_Main_before_zero;3-1-1 Photometry-A-Main-before zero.png;3 Photometric/3-1-1 Photometry-A-Main-before zero.png;3 Photometric;P_MAIN;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Фотометрия: главный экран / режим A / %T / E — 3-1-1 Photometry-A-Main-before zero;Photometry: main screen / mode A / %T / E — 3-1-1 Photometry-A-Main-before zero
+3_1_1_edit_n_3_Photometry_A_Main_before_zero_Copy;3-1-1-edit n=3 Photometry-A-Main-before zero Copy.png;3 Photometric/3-1-1-edit n=3 Photometry-A-Main-before zero Copy.png;3 Photometric;P_MAIN;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Фотометрия: главный экран / режим A / %T / E — 3-1-1-edit n=3 Photometry-A-Main-before zero Copy;Photometry: main screen / mode A / %T / E — 3-1-1-edit n=3 Photometry-A-Main-before zero Copy
+3_1_1_edit_n_3_Photometry_A_Main_before_zero;3-1-1-edit n=3 Photometry-A-Main-before zero.png;3 Photometric/3-1-1-edit n=3 Photometry-A-Main-before zero.png;3 Photometric;P_MAIN;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Фотометрия: главный экран / режим A / %T / E — 3-1-1-edit n=3 Photometry-A-Main-before zero;Photometry: main screen / mode A / %T / E — 3-1-1-edit n=3 Photometry-A-Main-before zero
+3_1_2_Photometry_A_Main_zero_done;3-1-2 Photometry-A-Main-zero-done.png;3 Photometric/3-1-2 Photometry-A-Main-zero-done.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-1-2 Photometry-A-Main-zero-done;Photometry: blanking / zeroing / before / process / done — 3-1-2 Photometry-A-Main-zero-done
+3_1_3_Photometry_A_Main_zero_process;3-1-3 Photometry-A-Main-zero-process.png;3 Photometric/3-1-3 Photometry-A-Main-zero-process.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-1-3 Photometry-A-Main-zero-process;Photometry: blanking / zeroing / before / process / done — 3-1-3 Photometry-A-Main-zero-process
+3_2_1_Photometry_E_Main_before_zero;3-2-1 Photometry-E-Main-before zero.png;3 Photometric/3-2-1 Photometry-E-Main-before zero.png;3 Photometric;P_MAIN;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Фотометрия: главный экран / режим A / %T / E — 3-2-1 Photometry-E-Main-before zero;Photometry: main screen / mode A / %T / E — 3-2-1 Photometry-E-Main-before zero
+3_2_2_Photometry_E_Main_zero_process;3-2-2 Photometry-E-Main-zero-process.png;3 Photometric/3-2-2 Photometry-E-Main-zero-process.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-2-2 Photometry-E-Main-zero-process;Photometry: blanking / zeroing / before / process / done — 3-2-2 Photometry-E-Main-zero-process
+3_2_3_Photometry_E_Main_zero_done;3-2-3 Photometry-E-Main-zero-done.png;3 Photometric/3-2-3 Photometry-E-Main-zero-done.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-2-3 Photometry-E-Main-zero-done;Photometry: blanking / zeroing / before / process / done — 3-2-3 Photometry-E-Main-zero-done
+3_3_Photometry_A_Main_zero_done;3-3 Photometry-A-Main-zero-done.png;3 Photometric/3-3 Photometry-A-Main-zero-done.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-3 Photometry-A-Main-zero-done;Photometry: blanking / zeroing / before / process / done — 3-3 Photometry-A-Main-zero-done
+3_3_1_Photometry_T_Main_before_zero;3-3-1 Photometry-T-Main-before zero.png;3 Photometric/3-3-1 Photometry-T-Main-before zero.png;3 Photometric;P_MAIN;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Фотометрия: главный экран / режим A / %T / E — 3-3-1 Photometry-T-Main-before zero;Photometry: main screen / mode A / %T / E — 3-3-1 Photometry-T-Main-before zero
+3_3_2_Photometry_T_Main_zero_process;3-3-2 Photometry-T-Main-zero-process.png;3 Photometric/3-3-2 Photometry-T-Main-zero-process.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-3-2 Photometry-T-Main-zero-process;Photometry: blanking / zeroing / before / process / done — 3-3-2 Photometry-T-Main-zero-process
+3_3_3_Photometry_T_Main_zero_done;3-3-3 Photometry-T-Main-zero-done.png;3 Photometric/3-3-3 Photometry-T-Main-zero-done.png;3 Photometric;P_ZERO;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Фотометрия: обнуление / до / процесс / выполнено — 3-3-3 Photometry-T-Main-zero-done;Photometry: blanking / zeroing / before / process / done — 3-3-3 Photometry-T-Main-zero-done
+3_4_1_Photometry_input_wl_process;3-4-1 Photometry-input_wl_process.png;3 Photometric/3-4-1 Photometry-input_wl_process.png;3 Photometric;P_WL;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;Фотометрия: ввод λ;Photometry: λ input;Фотометрия: ввод λ — 3-4-1 Photometry-input_wl_process;Photometry: λ input — 3-4-1 Photometry-input_wl_process
+3_4_2_Photometry_input_wl_inputing;3-4-2 Photometry-input_wl_inputing.png;3 Photometric/3-4-2 Photometry-input_wl_inputing.png;3 Photometric;P_WL;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;Фотометрия: ввод λ;Photometry: λ input;Фотометрия: ввод λ — 3-4-2 Photometry-input_wl_inputing;Photometry: λ input — 3-4-2 Photometry-input_wl_inputing
+3_5_1_Photometry_parameters_mode;3-5-1 Photometry-parameters-mode.png;3 Photometric/3-5-1 Photometry-parameters-mode.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1 Photometry-parameters-mode;Photometry: mode parameters / A / %T / E — 3-5-1 Photometry-parameters-mode
+3_5_1_1_Photometry_parameters_mode_A;3-5-1-1 Photometry-parameters-mode-A.png;3 Photometric/3-5-1-1 Photometry-parameters-mode-A.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1-1 Photometry-parameters-mode-A;Photometry: mode parameters / A / %T / E — 3-5-1-1 Photometry-parameters-mode-A
+3_5_1_2_Photometry_parameters_mode_T;3-5-1-2 Photometry-parameters-mode-T.png;3 Photometric/3-5-1-2 Photometry-parameters-mode-T.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1-2 Photometry-parameters-mode-T;Photometry: mode parameters / A / %T / E — 3-5-1-2 Photometry-parameters-mode-T
+3_5_1_3_Photometry_parameters_mode_E;3-5-1-3 Photometry-parameters-mode-E.png;3 Photometric/3-5-1-3 Photometry-parameters-mode-E.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1-3 Photometry-parameters-mode-E;Photometry: mode parameters / A / %T / E — 3-5-1-3 Photometry-parameters-mode-E
+3_5_1_3_1_Photometry_parameters_mode_E_inputing_gain;3-5-1-3-1 Photometry-parameters-mode-E-inputing gain.png;3 Photometric/3-5-1-3-1 Photometry-parameters-mode-E-inputing gain.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1-3-1 Photometry-parameters-mode-E-inputing gain;Photometry: mode parameters / A / %T / E — 3-5-1-3-1 Photometry-parameters-mode-E-inputing gain
+3_5_1_3_2_Photometry_parameters_mode_E_inputed_gain;3-5-1-3-2 Photometry-parameters-mode-E-inputed gain.png;3 Photometric/3-5-1-3-2 Photometry-parameters-mode-E-inputed gain.png;3 Photometric;P_MODE;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Фотометрия: параметры режима / A / %T / E — 3-5-1-3-2 Photometry-parameters-mode-E-inputed gain;Photometry: mode parameters / A / %T / E — 3-5-1-3-2 Photometry-parameters-mode-E-inputed gain
+3_5_2_Photometry_parameters_parall_measurements;3-5-2 Photometry-parameters-parall measurements.png;3 Photometric/3-5-2 Photometry-parameters-parall measurements.png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2 Photometry-parameters-parall measurements;Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2 Photometry-parameters-parall measurements
+3_5_2_1_Photometry_parameters_parall_measurements_inputed;3-5-2-1 Photometry-parameters-parall measurements-inputed.png;3 Photometric/3-5-2-1 Photometry-parameters-parall measurements-inputed.png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputed;Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputed
+3_5_2_1_Photometry_parameters_parall_measurements_inputing;3-5-2-1 Photometry-parameters-parall measurements-inputing.png;3 Photometric/3-5-2-1 Photometry-parameters-parall measurements-inputing.png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputing;Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputing
+3_5_2_1_Photometry_parameters_parall_measurements_inputting_2_;3-5-2-1 Photometry-parameters-parall measurements-inputting (2).png;3 Photometric/3-5-2-1 Photometry-parameters-parall measurements-inputting (2).png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputting (2);Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputting (2)
+3_5_2_1_Photometry_parameters_parall_measurements_inputting;3-5-2-1 Photometry-parameters-parall measurements-inputting.png;3 Photometric/3-5-2-1 Photometry-parameters-parall measurements-inputting.png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputting;Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-1 Photometry-parameters-parall measurements-inputting
+3_5_2_2_Photometry_parameters_parall_measurements_inputed_2_;3-5-2-2 Photometry-parameters-parall measurements-inputed (2).png;3 Photometric/3-5-2-2 Photometry-parameters-parall measurements-inputed (2).png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-2 Photometry-parameters-parall measurements-inputed (2);Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-2 Photometry-parameters-parall measurements-inputed (2)
+3_5_2_2_Photometry_parameters_parall_measurements_inputed;3-5-2-2 Photometry-parameters-parall measurements-inputed.png;3 Photometric/3-5-2-2 Photometry-parameters-parall measurements-inputed.png;3 Photometric;P_PAR;photometry;photometry;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Фотометрия: число параллельных измерений / n = 1…6 / пример: n = 3 — 3-5-2-2 Photometry-parameters-parall measurements-inputed;Photometry: number of parallel measurements / n = 1…6 / example: n = 3 — 3-5-2-2 Photometry-parameters-parall measurements-inputed
+3_6_1_1_Photometry_A_n_1_measurement_not_fixed;3-6-1-1 Photometry-A-n-1-measurement-not fixed.png;3 Photometric/3-6-1-1 Photometry-A-n-1-measurement-not fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-1 Photometry-A-n-1-measurement-not fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-1 Photometry-A-n-1-measurement-not fixed
+3_6_1_2_Photometry_A_n_1_measurement_fixed;3-6-1-2 Photometry-A-n-1-measurement-fixed.png;3 Photometric/3-6-1-2 Photometry-A-n-1-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-2 Photometry-A-n-1-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-2 Photometry-A-n-1-measurement-fixed
+3_6_1_3_Photometry_A_n_2_measurement_fixed;3-6-1-3 Photometry-A-n-2-measurement-fixed.png;3 Photometric/3-6-1-3 Photometry-A-n-2-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-3 Photometry-A-n-2-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-3 Photometry-A-n-2-measurement-fixed
+3_6_1_4_Photometry_A_n_3_measurement_fixed;3-6-1-4 Photometry-A-n-3-measurement-fixed.png;3 Photometric/3-6-1-4 Photometry-A-n-3-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-4 Photometry-A-n-3-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-4 Photometry-A-n-3-measurement-fixed
+3_6_1_4_1_Photometry_A_n_3_measurement_fixed_selected;3-6-1-4-1 Photometry-A-n-3-measurement-fixed-selected.png;3 Photometric/3-6-1-4-1 Photometry-A-n-3-measurement-fixed-selected.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-4-1 Photometry-A-n-3-measurement-fixed-selected;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-4-1 Photometry-A-n-3-measurement-fixed-selected
+3_6_1_4_2_Photometry_A_n_9_measurement_fixed_selected;3-6-1-4-2 Photometry-A-n-9-measurement-fixed-selected.png;3 Photometric/3-6-1-4-2 Photometry-A-n-9-measurement-fixed-selected.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-1-4-2 Photometry-A-n-9-measurement-fixed-selected;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-1-4-2 Photometry-A-n-9-measurement-fixed-selected
+3_6_2_1_Photometry_T_n_1_measurement_not_fixed;3-6-2-1 Photometry-T-n-1-measurement-not fixed.png;3 Photometric/3-6-2-1 Photometry-T-n-1-measurement-not fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-2-1 Photometry-T-n-1-measurement-not fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-2-1 Photometry-T-n-1-measurement-not fixed
+3_6_2_2_Photometry_T_n_1_measurement_fixed;3-6-2-2 Photometry-T-n-1-measurement-fixed.png;3 Photometric/3-6-2-2 Photometry-T-n-1-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-2-2 Photometry-T-n-1-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-2-2 Photometry-T-n-1-measurement-fixed
+3_6_2_3_Photometry_T_n_2_measurement_fixed;3-6-2-3 Photometry-T-n-2-measurement-fixed.png;3 Photometric/3-6-2-3 Photometry-T-n-2-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-2-3 Photometry-T-n-2-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-2-3 Photometry-T-n-2-measurement-fixed
+3_6_2_4_Photometry_T_n_3_measurement_fixed;3-6-2-4 Photometry-T-n-3-measurement-fixed.png;3 Photometric/3-6-2-4 Photometry-T-n-3-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-2-4 Photometry-T-n-3-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-2-4 Photometry-T-n-3-measurement-fixed
+3_6_3_2_Photometry_E_n_1_measurement_fixed;3-6-3-2 Photometry-E-n-1-measurement-fixed.png;3 Photometric/3-6-3-2 Photometry-E-n-1-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-3-2 Photometry-E-n-1-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-3-2 Photometry-E-n-1-measurement-fixed
+3_6_3_3_Photometry_E_n_2_measurement_fixed;3-6-3-3 Photometry-E-n-2-measurement-fixed.png;3 Photometric/3-6-3-3 Photometry-E-n-2-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-3-3 Photometry-E-n-2-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-3-3 Photometry-E-n-2-measurement-fixed
+3_6_3_4_Photometry_E_n_3_measurement_fixed;3-6-3-4 Photometry-E-n-3-measurement-fixed.png;3 Photometric/3-6-3-4 Photometry-E-n-3-measurement-fixed.png;3 Photometric;P_MEAS;photometry;photometry;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Фотометрия: цикл измерений / i = 1…n / пример показан для n = 3 — 3-6-3-4 Photometry-E-n-3-measurement-fixed;Photometry: measurement loop / i = 1…n / example shown for n = 3 — 3-6-3-4 Photometry-E-n-3-measurement-fixed
+3_6_4_2_1_Photometry_n_9_measurement_selected_remeasure;3-6-4-2-1 Photometry-n-9-measurement-selected-remeasure.png;3 Photometric/3-6-4-2-1 Photometry-n-9-measurement-selected-remeasure.png;3 Photometric;P_ROW;photometry;photometry;3. Просмотр результатов измерений;3. Measurement result review;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";Фотометрия: выбранная запись / повторить / удалить / удалить всё — 3-6-4-2-1 Photometry-n-9-measurement-selected-remeasure;Photometry: selected record / re-measure / delete / delete all — 3-6-4-2-1 Photometry-n-9-measurement-selected-remeasure
+3_6_4_2_2_Photometry_n_9_measurement_selected_delete;3-6-4-2-2 Photometry-n-9-measurement-selected-delete.png;3 Photometric/3-6-4-2-2 Photometry-n-9-measurement-selected-delete.png;3 Photometric;P_ROW;photometry;photometry;3. Просмотр результатов измерений;3. Measurement result review;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";Фотометрия: выбранная запись / повторить / удалить / удалить всё — 3-6-4-2-2 Photometry-n-9-measurement-selected-delete;Photometry: selected record / re-measure / delete / delete all — 3-6-4-2-2 Photometry-n-9-measurement-selected-delete
+3_6_4_3_1_Photometry_n_9_measurement_selected_delete_all_no;3-6-4-3-1 Photometry-n-9-measurement-selected-delete_all-no.png;3 Photometric/3-6-4-3-1 Photometry-n-9-measurement-selected-delete_all-no.png;3 Photometric;P_ROW;photometry;photometry;3. Просмотр результатов измерений;3. Measurement result review;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";Фотометрия: выбранная запись / повторить / удалить / удалить всё — 3-6-4-3-1 Photometry-n-9-measurement-selected-delete_all-no;Photometry: selected record / re-measure / delete / delete all — 3-6-4-3-1 Photometry-n-9-measurement-selected-delete_all-no
+3_6_4_3_2_Photometry_n_9_measurement_selected_delete_all_yes;3-6-4-3-2 Photometry-n-9-measurement-selected-delete_all-yes.png;3 Photometric/3-6-4-3-2 Photometry-n-9-measurement-selected-delete_all-yes.png;3 Photometric;P_ROW;photometry;photometry;3. Просмотр результатов измерений;3. Measurement result review;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";Фотометрия: выбранная запись / повторить / удалить / удалить всё — 3-6-4-3-2 Photometry-n-9-measurement-selected-delete_all-yes;Photometry: selected record / re-measure / delete / delete all — 3-6-4-3-2 Photometry-n-9-measurement-selected-delete_all-yes
+3_6_5_1_1_Photometry_save_results_no;3-6-5-1-1 Photometry-save results-no.png;3 Photometric/3-6-5-1-1 Photometry-save results-no.png;3 Photometric;P_SAVE;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";Фотометрия: сохранить результаты? / да / нет — 3-6-5-1-1 Photometry-save results-no;Photometry: save results? / yes / no — 3-6-5-1-1 Photometry-save results-no
+3_6_5_1_2_Photometry_save_results_yes;3-6-5-1-2 Photometry-save results-yes.png;3 Photometric/3-6-5-1-2 Photometry-save results-yes.png;3 Photometric;P_SAVE;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";Фотометрия: сохранить результаты? / да / нет — 3-6-5-1-2 Photometry-save results-yes;Photometry: save results? / yes / no — 3-6-5-1-2 Photometry-save results-yes
+3_6_5_2_1_Photometry_storage_location_storage;3-6-5-2-1 Photometry-storage location-storage.png;3 Photometric/3-6-5-2-1 Photometry-storage location-storage.png;3 Photometric;P_STORE;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: место сохранения
+память / USB";"Photometry: storage location
+memory / USB";Фотометрия: место сохранения / память / USB — 3-6-5-2-1 Photometry-storage location-storage;Photometry: storage location / memory / USB — 3-6-5-2-1 Photometry-storage location-storage
+3_6_5_2_2_Photometry_storage_location_usb;3-6-5-2-2 Photometry-storage location-usb.png;3 Photometric/3-6-5-2-2 Photometry-storage location-usb.png;3 Photometric;P_STORE;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: место сохранения
+память / USB";"Photometry: storage location
+memory / USB";Фотометрия: место сохранения / память / USB — 3-6-5-2-2 Photometry-storage location-usb;Photometry: storage location / memory / USB — 3-6-5-2-2 Photometry-storage location-usb
+3_6_5_3_1_Photometry_naming_file;3-6-5-3-1 Photometry-naming_file.png;3 Photometric/3-6-5-3-1 Photometry-naming_file.png;3 Photometric;P_NAME;photometry;photometry;4. Сохранение результатов;4. Result saving;Фотометрия: имя файла;Photometry: file name;Фотометрия: имя файла — 3-6-5-3-1 Photometry-naming_file;Photometry: file name — 3-6-5-3-1 Photometry-naming_file
+3_6_5_3_2_Photometry_named_file;3-6-5-3-2 Photometry-named_file.png;3 Photometric/3-6-5-3-2 Photometry-named_file.png;3 Photometric;P_NAME;photometry;photometry;4. Сохранение результатов;4. Result saving;Фотометрия: имя файла;Photometry: file name;Фотометрия: имя файла — 3-6-5-3-2 Photometry-named_file;Photometry: file name — 3-6-5-3-2 Photometry-named_file
+3_6_5_4_1_Photometry_print_no;3-6-5-4-1 Photometry-print-no.png;3 Photometric/3-6-5-4-1 Photometry-print-no.png;3 Photometric;P_PRINT;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";Фотометрия: печать? / да / нет — 3-6-5-4-1 Photometry-print-no;Photometry: print? / yes / no — 3-6-5-4-1 Photometry-print-no
+3_6_5_4_1_Photometry_print_yes;3-6-5-4-1 Photometry-print-yes.png;3 Photometric/3-6-5-4-1 Photometry-print-yes.png;3 Photometric;P_PRINT;photometry;photometry;4. Сохранение результатов;4. Result saving;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";Фотометрия: печать? / да / нет — 3-6-5-4-1 Photometry-print-yes;Photometry: print? / yes / no — 3-6-5-4-1 Photometry-print-yes
+2_1_4_2_4_1_Kinetic_measurement_result_graphics_A_f_t_;2-1-4-2-4-1 Kinetic-measurement-result-graphics-A-f(t).png;4 Quantitative analysis/2-1-4-2-4-1 Kinetic-measurement-result-graphics-A-f(t).png;4 Quantitative analysis;K_GRAPH;kinetics;kinetics;3. Просмотр результатов измерений;3. Measurement result review;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);Кинетика: график A=f(t) / %T=f(t) — 2-1-4-2-4-1 Kinetic-measurement-result-graphics-A-f(t);Kinetics: plot A=f(t) / %T=f(t) — 2-1-4-2-4-1 Kinetic-measurement-result-graphics-A-f(t)
+2_1_4_2_4_2_Kinetic_measurement_result_graphics_T_f_t_;2-1-4-2-4-2 Kinetic-measurement-result-graphics-T-f(t).png;4 Quantitative analysis/2-1-4-2-4-2 Kinetic-measurement-result-graphics-T-f(t).png;4 Quantitative analysis;K_GRAPH;kinetics;kinetics;3. Просмотр результатов измерений;3. Measurement result review;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);Кинетика: график A=f(t) / %T=f(t) — 2-1-4-2-4-2 Kinetic-measurement-result-graphics-T-f(t);Kinetics: plot A=f(t) / %T=f(t) — 2-1-4-2-4-2 Kinetic-measurement-result-graphics-T-f(t)
+4_1_Quantitative_submode_curves;4-1 Quantitative-submode-curves.png;4 Quantitative analysis/4-1 Quantitative-submode-curves.png;4 Quantitative analysis;Q_MENU;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";Количественный анализ: выбор подрежима / Градуировочные кривые / Коэффициенты — 4-1 Quantitative-submode-curves;Quantitative analysis: submode selection / Calibration curves / Coefficients — 4-1 Quantitative-submode-curves
+4_1_1_Quantitative_submode_curves_new;4-1-1 Quantitative-submode-curves-new.png;4 Quantitative analysis/4-1-1 Quantitative-submode-curves-new.png;4 Quantitative analysis;Q_CURVES;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";Градуировочные кривые: / новая / загрузить — 4-1-1 Quantitative-submode-curves-new;Calibration curves: / new / load — 4-1-1 Quantitative-submode-curves-new
+4_1_1_1_Quantitative_submode_curves_new_wl;4-1-1-1 Quantitative-submode-curves-new-wl.png;4 Quantitative analysis/4-1-1-1 Quantitative-submode-curves-new-wl.png;4 Quantitative analysis;Q_NEW_WL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: λ;New curve: λ;Новая кривая: λ — 4-1-1-1 Quantitative-submode-curves-new-wl;New curve: λ — 4-1-1-1 Quantitative-submode-curves-new-wl
+4_1_1_1_1_Quantitative_submode_curves_new_inputing;4-1-1-1-1 Quantitative-submode-curves-new-inputing.png;4 Quantitative analysis/4-1-1-1-1 Quantitative-submode-curves-new-inputing.png;4 Quantitative analysis;Q_NEW_WL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: λ;New curve: λ;Новая кривая: λ — 4-1-1-1-1 Quantitative-submode-curves-new-inputing;New curve: λ — 4-1-1-1-1 Quantitative-submode-curves-new-inputing
+4_1_1_1_2_Quantitative_submode_curves_new_inputed;4-1-1-1-2 Quantitative-submode-curves-new-inputed.png;4 Quantitative analysis/4-1-1-1-2 Quantitative-submode-curves-new-inputed.png;4 Quantitative analysis;Q_NEW_WL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: λ;New curve: λ;Новая кривая: λ — 4-1-1-1-2 Quantitative-submode-curves-new-inputed;New curve: λ — 4-1-1-1-2 Quantitative-submode-curves-new-inputed
+4_1_1_10_1_Quantitative_submode_curves_new_analys_save_result_yes_storage;4-1-1-10-1 Quantitative-submode-curves-new-analys_save_result-yes-storage.png;4 Quantitative analysis/4-1-1-10-1 Quantitative-submode-curves-new-analys_save_result-yes-storage.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-10-1 Quantitative-submode-curves-new-analys_save_result-yes-storage;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-10-1 Quantitative-submode-curves-new-analys_save_result-yes-storage
+4_1_1_10_2_Quantitative_submode_curves_new_analys_save_result_yes_USB;4-1-1-10-2 Quantitative-submode-curves-new-analys_save_result-yes-USB.png;4 Quantitative analysis/4-1-1-10-2 Quantitative-submode-curves-new-analys_save_result-yes-USB.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-10-2 Quantitative-submode-curves-new-analys_save_result-yes-USB;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-10-2 Quantitative-submode-curves-new-analys_save_result-yes-USB
+4_1_1_11_1_Quantitative_submode_curves_new_analys_save_result_yes_storage_USB_naming;4-1-1-11-1 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-naming.png;4 Quantitative analysis/4-1-1-11-1 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-naming.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-11-1 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-naming;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-11-1 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-naming
+4_1_1_11_2_Quantitative_submode_curves_new_analys_save_result_yes_storage_USB_named;4-1-1-11-2 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-named.png;4 Quantitative analysis/4-1-1-11-2 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-named.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-11-2 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-named;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-11-2 Quantitative-submode-curves-new-analys_save_result-yes-storage_USB-named
+4_1_1_2_Quantitative_submode_curves_new_cuvette;4-1-1-2 Quantitative-submode-curves-new-cuvette.png;4 Quantitative analysis/4-1-1-2 Quantitative-submode-curves-new-cuvette.png;4 Quantitative analysis;Q_NEW_CUV;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: длина кюветы;New curve: cuvette path length;Новая кривая: длина кюветы — 4-1-1-2 Quantitative-submode-curves-new-cuvette;New curve: cuvette path length — 4-1-1-2 Quantitative-submode-curves-new-cuvette
+4_1_1_2_1_Quantitative_submode_curves_new_cuvette_inputing;4-1-1-2-1 Quantitative-submode-curves-new-cuvette-inputing.png;4 Quantitative analysis/4-1-1-2-1 Quantitative-submode-curves-new-cuvette-inputing.png;4 Quantitative analysis;Q_NEW_CUV;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: длина кюветы;New curve: cuvette path length;Новая кривая: длина кюветы — 4-1-1-2-1 Quantitative-submode-curves-new-cuvette-inputing;New curve: cuvette path length — 4-1-1-2-1 Quantitative-submode-curves-new-cuvette-inputing
+4_1_1_2_2_Quantitative_submode_curves_new_cuvette_inputed;4-1-1-2-2 Quantitative-submode-curves-new-cuvette-inputed.png;4 Quantitative analysis/4-1-1-2-2 Quantitative-submode-curves-new-cuvette-inputed.png;4 Quantitative analysis;Q_NEW_CUV;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: длина кюветы;New curve: cuvette path length;Новая кривая: длина кюветы — 4-1-1-2-2 Quantitative-submode-curves-new-cuvette-inputed;New curve: cuvette path length — 4-1-1-2-2 Quantitative-submode-curves-new-cuvette-inputed
+4_1_1_3_Quantitative_submode_curves_new_value;4-1-1-3 Quantitative-submode-curves-new-value.png;4 Quantitative analysis/4-1-1-3 Quantitative-submode-curves-new-value.png;4 Quantitative analysis;Q_NEW_VAL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";Новая кривая: измеряемая величина / A / %T — 4-1-1-3 Quantitative-submode-curves-new-value;New curve: measured value / A / %T — 4-1-1-3 Quantitative-submode-curves-new-value
+4_1_1_3_1_Quantitative_submode_curves_new_value_A;4-1-1-3-1 Quantitative-submode-curves-new-value-A.png;4 Quantitative analysis/4-1-1-3-1 Quantitative-submode-curves-new-value-A.png;4 Quantitative analysis;Q_NEW_VAL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";Новая кривая: измеряемая величина / A / %T — 4-1-1-3-1 Quantitative-submode-curves-new-value-A;New curve: measured value / A / %T — 4-1-1-3-1 Quantitative-submode-curves-new-value-A
+4_1_1_3_2_Quantitative_submode_curves_new_value_T;4-1-1-3-2 Quantitative-submode-curves-new-value-T.png;4 Quantitative analysis/4-1-1-3-2 Quantitative-submode-curves-new-value-T.png;4 Quantitative analysis;Q_NEW_VAL;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";Новая кривая: измеряемая величина / A / %T — 4-1-1-3-2 Quantitative-submode-curves-new-value-T;New curve: measured value / A / %T — 4-1-1-3-2 Quantitative-submode-curves-new-value-T
+4_1_1_4_Quantitative_submode_curves_new_standard_Copy;4-1-1-4 Quantitative-submode-curves-new-standard Copy.png;4 Quantitative analysis/4-1-1-4 Quantitative-submode-curves-new-standard Copy.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4 Quantitative-submode-curves-new-standard Copy;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4 Quantitative-submode-curves-new-standard Copy
+4_1_1_4_Quantitative_submode_curves_new_standard;4-1-1-4 Quantitative-submode-curves-new-standard.png;4 Quantitative analysis/4-1-1-4 Quantitative-submode-curves-new-standard.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4 Quantitative-submode-curves-new-standard;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4 Quantitative-submode-curves-new-standard
+4_1_1_4_1_Quantitative_submode_curves_new_standard_num_quantity;4-1-1-4-1 Quantitative-submode-curves-new-standard-num_quantity.png;4 Quantitative analysis/4-1-1-4-1 Quantitative-submode-curves-new-standard-num_quantity.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1 Quantitative-submode-curves-new-standard-num_quantity;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1 Quantitative-submode-curves-new-standard-num_quantity
+4_1_1_4_1_1_Quantitative_submode_curves_new_standard_num_quantity_inputting;4-1-1-4-1-1 Quantitative-submode-curves-new-standard-num_quantity-inputting.png;4 Quantitative analysis/4-1-1-4-1-1 Quantitative-submode-curves-new-standard-num_quantity-inputting.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-1 Quantitative-submode-curves-new-standard-num_quantity-inputting;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-1 Quantitative-submode-curves-new-standard-num_quantity-inputting
+4_1_1_4_1_2_Quantitative_submode_curves_new_standard_num_quantity_inputed;4-1-1-4-1-2 Quantitative-submode-curves-new-standard-num_quantity-inputed.png;4 Quantitative analysis/4-1-1-4-1-2 Quantitative-submode-curves-new-standard-num_quantity-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-2 Quantitative-submode-curves-new-standard-num_quantity-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-2 Quantitative-submode-curves-new-standard-num_quantity-inputed
+4_1_1_4_1_3_Quantitative_submode_curves_new_standard_U04211_inputting;4-1-1-4-1-3  Quantitative-submode-curves-new-standard-#U04211-inputting.png;4 Quantitative analysis/4-1-1-4-1-3  Quantitative-submode-curves-new-standard-#U04211-inputting.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-3  Quantitative-submode-curves-new-standard-#U04211-inputting;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-3  Quantitative-submode-curves-new-standard-#U04211-inputting
+4_1_1_4_1_4_Quantitative_submode_curves_new_standard_U04211_inputed;4-1-1-4-1-4  Quantitative-submode-curves-new-standard-#U04211-inputed.png;4 Quantitative analysis/4-1-1-4-1-4  Quantitative-submode-curves-new-standard-#U04211-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-4  Quantitative-submode-curves-new-standard-#U04211-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-4  Quantitative-submode-curves-new-standard-#U04211-inputed
+4_1_1_4_1_5_Quantitative_submode_curves_new_standard_U04212_inputed;4-1-1-4-1-5  Quantitative-submode-curves-new-standard-#U04212-inputed.png;4 Quantitative analysis/4-1-1-4-1-5  Quantitative-submode-curves-new-standard-#U04212-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-5  Quantitative-submode-curves-new-standard-#U04212-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-5  Quantitative-submode-curves-new-standard-#U04212-inputed
+4_1_1_4_1_6_Quantitative_submode_curves_new_standard_C3_inputed;4-1-1-4-1-6  Quantitative-submode-curves-new-standard-C3-inputed.png;4 Quantitative analysis/4-1-1-4-1-6  Quantitative-submode-curves-new-standard-C3-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-6  Quantitative-submode-curves-new-standard-C3-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-6  Quantitative-submode-curves-new-standard-C3-inputed
+4_1_1_4_1_7_Quantitative_submode_curves_new_standard_U04214_inputed;4-1-1-4-1-7  Quantitative-submode-curves-new-standard-#U04214-inputed.png;4 Quantitative analysis/4-1-1-4-1-7  Quantitative-submode-curves-new-standard-#U04214-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-1-7  Quantitative-submode-curves-new-standard-#U04214-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-1-7  Quantitative-submode-curves-new-standard-#U04214-inputed
+4_1_1_4_2_Quantitative_submode_curves_new_standard_num_parall;4-1-1-4-2 Quantitative-submode-curves-new-standard-num_parall.png;4 Quantitative analysis/4-1-1-4-2 Quantitative-submode-curves-new-standard-num_parall.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-2 Quantitative-submode-curves-new-standard-num_parall;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-2 Quantitative-submode-curves-new-standard-num_parall
+4_1_1_4_2_1_Quantitative_submode_curves_new_standard_num_parall_inputing;4-1-1-4-2-1 Quantitative-submode-curves-new-standard-num_parall-inputing.png;4 Quantitative analysis/4-1-1-4-2-1 Quantitative-submode-curves-new-standard-num_parall-inputing.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-2-1 Quantitative-submode-curves-new-standard-num_parall-inputing;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-2-1 Quantitative-submode-curves-new-standard-num_parall-inputing
+4_1_1_4_2_2_Quantitative_submode_curves_new_standard_num_parall_inputed;4-1-1-4-2-2 Quantitative-submode-curves-new-standard-num_parall-inputed.png;4 Quantitative analysis/4-1-1-4-2-2 Quantitative-submode-curves-new-standard-num_parall-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-2-2 Quantitative-submode-curves-new-standard-num_parall-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-2-2 Quantitative-submode-curves-new-standard-num_parall-inputed
+4_1_1_4_3_Quantitative_submode_curves_new_standard_unit;4-1-1-4-3 Quantitative-submode-curves-new-standard-unit.png;4 Quantitative analysis/4-1-1-4-3 Quantitative-submode-curves-new-standard-unit.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3 Quantitative-submode-curves-new-standard-unit;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3 Quantitative-submode-curves-new-standard-unit
+4_1_1_4_3_1_Quantitative_submode_curves_new_standard_unit_U043c_U043e_U043b_U044c_U043b;4-1-1-4-3-1 Quantitative-submode-curves-new-standard-unit-#U043c#U043e#U043b#U044c-#U043b.png;4 Quantitative analysis/4-1-1-4-3-1 Quantitative-submode-curves-new-standard-unit-#U043c#U043e#U043b#U044c-#U043b.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-1 Quantitative-submode-curves-new-standard-unit-#U043c#U043e#U043b#U044c-#U043b;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-1 Quantitative-submode-curves-new-standard-unit-#U043c#U043e#U043b#U044c-#U043b
+4_1_1_4_3_2_Quantitative_submode_curves_new_standard_unit_;4-1-1-4-3-2 Quantitative-submode-curves-new-standard-unit-%.png;4 Quantitative analysis/4-1-1-4-3-2 Quantitative-submode-curves-new-standard-unit-%.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-2 Quantitative-submode-curves-new-standard-unit-%;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-2 Quantitative-submode-curves-new-standard-unit-%
+4_1_1_4_3_3_Quantitative_submode_curves_new_standard_unit_U043c_U043a_U0433__U043b;4-1-1-4-3-3 Quantitative-submode-curves-new-standard-unit-#U043c#U043a#U0433_#U043b.png;4 Quantitative analysis/4-1-1-4-3-3 Quantitative-submode-curves-new-standard-unit-#U043c#U043a#U0433_#U043b.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-3 Quantitative-submode-curves-new-standard-unit-#U043c#U043a#U0433_#U043b;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-3 Quantitative-submode-curves-new-standard-unit-#U043c#U043a#U0433_#U043b
+4_1_1_4_3_4_Quantitative_submode_curves_new_standard_unit_U043c_U0433__U043b;4-1-1-4-3-4 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043b.png;4 Quantitative analysis/4-1-1-4-3-4 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043b.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-4 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043b;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-4 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043b
+4_1_1_4_3_5_Quantitative_submode_curves_new_standard_unit_U0423_U0415;4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U0423#U0415.png;4 Quantitative analysis/4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U0423#U0415.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U0423#U0415;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U0423#U0415
+4_1_1_4_3_5_Quantitative_submode_curves_new_standard_unit_U043c_U043b__U043b;4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U043c#U043b_#U043b.png;4 Quantitative analysis/4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U043c#U043b_#U043b.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U043c#U043b_#U043b;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-5 Quantitative-submode-curves-new-standard-unit-#U043c#U043b_#U043b
+4_1_1_4_3_6_Quantitative_submode_curves_new_standard_unit_U043c_U0433__U043c_U043b;4-1-1-4-3-6 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043c#U043b.png;4 Quantitative analysis/4-1-1-4-3-6 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043c#U043b.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-6 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043c#U043b;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-6 Quantitative-submode-curves-new-standard-unit-#U043c#U0433_#U043c#U043b
+4_1_1_4_3_7_Quantitative_submode_curves_new_standard_unit_U0433;4-1-1-4-3-7 Quantitative-submode-curves-new-standard-unit-#U0433.png;4 Quantitative analysis/4-1-1-4-3-7 Quantitative-submode-curves-new-standard-unit-#U0433.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-7 Quantitative-submode-curves-new-standard-unit-#U0433;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-7 Quantitative-submode-curves-new-standard-unit-#U0433
+4_1_1_4_3_8_Quantitative_submode_curves_new_standard_unit_TCU;4-1-1-4-3-8 Quantitative-submode-curves-new-standard-unit-TCU.png;4 Quantitative analysis/4-1-1-4-3-8 Quantitative-submode-curves-new-standard-unit-TCU.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-8 Quantitative-submode-curves-new-standard-unit-TCU;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-8 Quantitative-submode-curves-new-standard-unit-TCU
+4_1_1_4_3_9_Quantitative_submode_curves_new_standard_unit_U0443_U0441_U043b__U0435_U0434;4-1-1-4-3-9 Quantitative-submode-curves-new-standard-unit-#U0443#U0441#U043b_#U0435#U0434.png;4 Quantitative analysis/4-1-1-4-3-9 Quantitative-submode-curves-new-standard-unit-#U0443#U0441#U043b_#U0435#U0434.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-3-9 Quantitative-submode-curves-new-standard-unit-#U0443#U0441#U043b_#U0435#U0434;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-3-9 Quantitative-submode-curves-new-standard-unit-#U0443#U0441#U043b_#U0435#U0434
+4_1_1_4_4_Quantitative_submode_curves_new_standard_dilution;4-1-1-4-4 Quantitative-submode-curves-new-standard-dilution.png;4 Quantitative analysis/4-1-1-4-4 Quantitative-submode-curves-new-standard-dilution.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-4-4 Quantitative-submode-curves-new-standard-dilution;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-4-4 Quantitative-submode-curves-new-standard-dilution
+4_1_1_5_Quantitative_submode_curves_new_standard_calc_graphic;4-1-1-5 Quantitative-submode-curves-new-standard-calc_graphic.png;4 Quantitative analysis/4-1-1-5 Quantitative-submode-curves-new-standard-calc_graphic.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5 Quantitative-submode-curves-new-standard-calc_graphic;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5 Quantitative-submode-curves-new-standard-calc_graphic
+4_1_1_5_1_Quantitative_submode_curves_new_standard_calc_graphic_type_regression;4-1-1-5-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression.png;4 Quantitative analysis/4-1-1-5-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression
+4_1_1_5_1_1_Quantitative_submode_curves_new_standard_calc_graphic_type_regression_linear;4-1-1-5-1-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear.png;4 Quantitative analysis/4-1-1-5-1-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-1-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-1-1 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear
+4_1_1_5_1_2_Quantitative_submode_curves_new_standard_calc_graphic_type_regression_linear_0;4-1-1-5-1-2 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear_0.png;4 Quantitative analysis/4-1-1-5-1-2 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear_0.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-1-2 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear_0;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-1-2 Quantitative-submode-curves-new-standard-calc_graphic-type_regression-linear_0
+4_1_1_5_2_Quantitative_submode_curves_new_standard_calc_graphic_fuction_regression;4-1-1-5-2 Quantitative-submode-curves-new-standard-calc_graphic-fuction_regression.png;4 Quantitative analysis/4-1-1-5-2 Quantitative-submode-curves-new-standard-calc_graphic-fuction_regression.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-2 Quantitative-submode-curves-new-standard-calc_graphic-fuction_regression;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-2 Quantitative-submode-curves-new-standard-calc_graphic-fuction_regression
+4_1_1_5_2_1_Quantitative_submode_curves_new_standard_calc_graphic_function_regression_A_f_C_;4-1-1-5-2-1 Quantitative-submode-curves-new-standard-calc_graphic_function regression-A=f(C).png;4 Quantitative analysis/4-1-1-5-2-1 Quantitative-submode-curves-new-standard-calc_graphic_function regression-A=f(C).png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-2-1 Quantitative-submode-curves-new-standard-calc_graphic_function regression-A=f(C);New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-2-1 Quantitative-submode-curves-new-standard-calc_graphic_function regression-A=f(C)
+4_1_1_5_2_2_Quantitative_submode_curves_new_standard_calc_graphic_function_regression_C_f_A_;4-1-1-5-2-2 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(A).png;4 Quantitative analysis/4-1-1-5-2-2 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(A).png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-2-2 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(A);New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-2-2 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(A)
+4_1_1_5_2_3_Quantitative_submode_curves_new_standard_calc_graphic_function_regression_T_f_C_;4-1-1-5-2-3 Quantitative-submode-curves-new-standard-calc_graphic_function regression %T=f(C).png;4 Quantitative analysis/4-1-1-5-2-3 Quantitative-submode-curves-new-standard-calc_graphic_function regression %T=f(C).png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-2-3 Quantitative-submode-curves-new-standard-calc_graphic_function regression %T=f(C);New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-2-3 Quantitative-submode-curves-new-standard-calc_graphic_function regression %T=f(C)
+4_1_1_5_2_4_Quantitative_submode_curves_new_standard_calc_graphic_function_regression_C_f_T_;4-1-1-5-2-4 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(%T).png;4 Quantitative analysis/4-1-1-5-2-4 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(%T).png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-2-4 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(%T);New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-2-4 Quantitative-submode-curves-new-standard-calc_graphic_function regression C=f(%T)
+4_1_1_5_3_Quantitative_submode_curves_new_standard_calc_graphic_dilution;4-1-1-5-3 Quantitative-submode-curves-new-standard-calc_graphic-dilution.png;4 Quantitative analysis/4-1-1-5-3 Quantitative-submode-curves-new-standard-calc_graphic-dilution.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-3 Quantitative-submode-curves-new-standard-calc_graphic-dilution;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-3 Quantitative-submode-curves-new-standard-calc_graphic-dilution
+4_1_1_5_3_1_Quantitative_submode_curves_new_standard_calc_graphic_dilution_inputing;4-1-1-5-3-1 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputing.png;4 Quantitative analysis/4-1-1-5-3-1 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputing.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-3-1 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputing;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-3-1 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputing
+4_1_1_5_3_2_Quantitative_submode_curves_new_standard_calc_graphic_dilution_inputed;4-1-1-5-3-2 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputed.png;4 Quantitative analysis/4-1-1-5-3-2 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputed.png;4 Quantitative analysis;Q_STD_CFG;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Новая кривая: параметры стандартов / число стандартов m = 1…8 / параллели n = 1…6 / пример: m = 4, n = 3 / единицы / разведение — 4-1-1-5-3-2 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputed;New curve: standard settings / number of standards m = 1…8 / parallels n = 1…6 / example: m = 4, n = 3 / units / dilution — 4-1-1-5-3-2 Quantitative-submode-curves-new-standard-calc_graphic-dilution-inputed
+4_1_1_6_Quantitative_submode_curves_new_next;4-1-1-6 Quantitative-submode-curves-new-next.png;4 Quantitative analysis/4-1-1-6 Quantitative-submode-curves-new-next.png;4 Quantitative analysis;AUX_PANEL;aux;aux;Файлы и сервис;Files and service;Панель управления;Control panel;Панель управления — 4-1-1-6 Quantitative-submode-curves-new-next;Control panel — 4-1-1-6 Quantitative-submode-curves-new-next
+4_1_1_6_1_1_Quantitative_submode_curves_new_zeroing;4-1-1-6-1-1 Quantitative-submode-curves-new-zeroing.png;4 Quantitative analysis/4-1-1-6-1-1 Quantitative-submode-curves-new-zeroing.png;4 Quantitative analysis;Q_ZERO;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: обнуление;New curve: blanking / zeroing;Новая кривая: обнуление — 4-1-1-6-1-1 Quantitative-submode-curves-new-zeroing;New curve: blanking / zeroing — 4-1-1-6-1-1 Quantitative-submode-curves-new-zeroing
+4_1_1_6_1_10_Quantitative_submode_curves_new_st_1_par_3_meas;4-1-1-6-1-10 Quantitative-submode-curves-new-st_1-par_3-meas.png;4 Quantitative analysis/4-1-1-6-1-10 Quantitative-submode-curves-new-st_1-par_3-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-10 Quantitative-submode-curves-new-st_1-par_3-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-10 Quantitative-submode-curves-new-st_1-par_3-meas
+4_1_1_6_1_11_Quantitative_submode_curves_new_st_2_par_3_meas;4-1-1-6-1-11 Quantitative-submode-curves-new-st_2-par_3-meas.png;4 Quantitative analysis/4-1-1-6-1-11 Quantitative-submode-curves-new-st_2-par_3-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-11 Quantitative-submode-curves-new-st_2-par_3-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-11 Quantitative-submode-curves-new-st_2-par_3-meas
+4_1_1_6_1_12_Quantitative_submode_curves_new_st_3_par_3_meas;4-1-1-6-1-12 Quantitative-submode-curves-new-st_3-par_3-meas.png;4 Quantitative analysis/4-1-1-6-1-12 Quantitative-submode-curves-new-st_3-par_3-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-12 Quantitative-submode-curves-new-st_3-par_3-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-12 Quantitative-submode-curves-new-st_3-par_3-meas
+4_1_1_6_1_13_Quantitative_submode_curves_new_graphic_A_f_C_;4-1-1-6-1-13 Quantitative-submode-curves-new-graphic-A_f(C).png;4 Quantitative analysis/4-1-1-6-1-13 Quantitative-submode-curves-new-graphic-A_f(C).png;4 Quantitative analysis;Q_GRAPH;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Новая кривая: график градуировки;New curve: calibration plot;Новая кривая: график градуировки — 4-1-1-6-1-13 Quantitative-submode-curves-new-graphic-A_f(C);New curve: calibration plot — 4-1-1-6-1-13 Quantitative-submode-curves-new-graphic-A_f(C)
+4_1_1_6_1_14_Quantitative_submode_curves_new_st_2_par_4_meas_Copy;4-1-1-6-1-14 Quantitative-submode-curves-new-st_2-par_4-meas Copy.png;4 Quantitative analysis/4-1-1-6-1-14 Quantitative-submode-curves-new-st_2-par_4-meas Copy.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-14 Quantitative-submode-curves-new-st_2-par_4-meas Copy;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-14 Quantitative-submode-curves-new-st_2-par_4-meas Copy
+4_1_1_6_1_2_Quantitative_submode_curves_new_st_1_par_1_meas;4-1-1-6-1-2 Quantitative-submode-curves-new-st_1-par_1-meas.png;4 Quantitative analysis/4-1-1-6-1-2 Quantitative-submode-curves-new-st_1-par_1-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-2 Quantitative-submode-curves-new-st_1-par_1-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-2 Quantitative-submode-curves-new-st_1-par_1-meas
+4_1_1_6_1_3_Quantitative_submode_curves_new_st_2_par_1_meas;4-1-1-6-1-3 Quantitative-submode-curves-new-st_2-par_1-meas.png;4 Quantitative analysis/4-1-1-6-1-3 Quantitative-submode-curves-new-st_2-par_1-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-3 Quantitative-submode-curves-new-st_2-par_1-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-3 Quantitative-submode-curves-new-st_2-par_1-meas
+4_1_1_6_1_4_Quantitative_submode_curves_new_st_3_par_1_meas;4-1-1-6-1-4 Quantitative-submode-curves-new-st_3-par_1-meas.png;4 Quantitative analysis/4-1-1-6-1-4 Quantitative-submode-curves-new-st_3-par_1-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-4 Quantitative-submode-curves-new-st_3-par_1-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-4 Quantitative-submode-curves-new-st_3-par_1-meas
+4_1_1_6_1_5_Quantitative_submode_curves_new_st_4_par_1_meas;4-1-1-6-1-5 Quantitative-submode-curves-new-st_4-par_1-meas.png;4 Quantitative analysis/4-1-1-6-1-5 Quantitative-submode-curves-new-st_4-par_1-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-5 Quantitative-submode-curves-new-st_4-par_1-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-5 Quantitative-submode-curves-new-st_4-par_1-meas
+4_1_1_6_1_6_Quantitative_submode_curves_new_st_1_par_2_meas;4-1-1-6-1-6 Quantitative-submode-curves-new-st_1-par_2-meas.png;4 Quantitative analysis/4-1-1-6-1-6 Quantitative-submode-curves-new-st_1-par_2-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-6 Quantitative-submode-curves-new-st_1-par_2-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-6 Quantitative-submode-curves-new-st_1-par_2-meas
+4_1_1_6_1_7_Quantitative_submode_curves_new_st_2_par_2_meas;4-1-1-6-1-7 Quantitative-submode-curves-new-st_2-par_2-meas.png;4 Quantitative analysis/4-1-1-6-1-7 Quantitative-submode-curves-new-st_2-par_2-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-7 Quantitative-submode-curves-new-st_2-par_2-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-7 Quantitative-submode-curves-new-st_2-par_2-meas
+4_1_1_6_1_8_Quantitative_submode_curves_new_st_3_par_2_meas;4-1-1-6-1-8 Quantitative-submode-curves-new-st_3-par_2-meas.png;4 Quantitative analysis/4-1-1-6-1-8 Quantitative-submode-curves-new-st_3-par_2-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-8 Quantitative-submode-curves-new-st_3-par_2-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-8 Quantitative-submode-curves-new-st_3-par_2-meas
+4_1_1_6_1_9_Quantitative_submode_curves_new_st_4_par_2_meas;4-1-1-6-1-9 Quantitative-submode-curves-new-st_4-par_2-meas.png;4 Quantitative analysis/4-1-1-6-1-9 Quantitative-submode-curves-new-st_4-par_2-meas.png;4 Quantitative analysis;Q_STD_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Новая кривая: измерение стандартов / для j = 1…m, k = 1…n / пример: m = 4, n = 3 — 4-1-1-6-1-9 Quantitative-submode-curves-new-st_4-par_2-meas;New curve: standard measurement / for j = 1…m, k = 1…n / example: m = 4, n = 3 — 4-1-1-6-1-9 Quantitative-submode-curves-new-st_4-par_2-meas
+4_1_1_6_2_1_Quantitative_submode_curves_new_save_yes;4-1-1-6-2-1 Quantitative-submode-curves-new-save-yes.png;4 Quantitative analysis/4-1-1-6-2-1 Quantitative-submode-curves-new-save-yes.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-2-1 Quantitative-submode-curves-new-save-yes;New curve: save? / memory / USB / file name — 4-1-1-6-2-1 Quantitative-submode-curves-new-save-yes
+4_1_1_6_2_2_Quantitative_submode_curves_new_save_no;4-1-1-6-2-2 Quantitative-submode-curves-new-save-no.png;4 Quantitative analysis/4-1-1-6-2-2 Quantitative-submode-curves-new-save-no.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-2-2 Quantitative-submode-curves-new-save-no;New curve: save? / memory / USB / file name — 4-1-1-6-2-2 Quantitative-submode-curves-new-save-no
+4_1_1_6_3_1_Quantitative_submode_curves_new_save_yes_storage;4-1-1-6-3-1 Quantitative-submode-curves-new-save-yes-storage.png;4 Quantitative analysis/4-1-1-6-3-1 Quantitative-submode-curves-new-save-yes-storage.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-3-1 Quantitative-submode-curves-new-save-yes-storage;New curve: save? / memory / USB / file name — 4-1-1-6-3-1 Quantitative-submode-curves-new-save-yes-storage
+4_1_1_6_3_2_Quantitative_submode_curves_new_save_yes_USB;4-1-1-6-3-2 Quantitative-submode-curves-new-save-yes-USB.png;4 Quantitative analysis/4-1-1-6-3-2 Quantitative-submode-curves-new-save-yes-USB.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-3-2 Quantitative-submode-curves-new-save-yes-USB;New curve: save? / memory / USB / file name — 4-1-1-6-3-2 Quantitative-submode-curves-new-save-yes-USB
+4_1_1_6_4_1_Quantitative_submode_curves_new_save_yes_naming;4-1-1-6-4-1 Quantitative-submode-curves-new-save-yes-naming.png;4 Quantitative analysis/4-1-1-6-4-1 Quantitative-submode-curves-new-save-yes-naming.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-4-1 Quantitative-submode-curves-new-save-yes-naming;New curve: save? / memory / USB / file name — 4-1-1-6-4-1 Quantitative-submode-curves-new-save-yes-naming
+4_1_1_6_4_2_Quantitative_submode_curves_new_save_yes_named;4-1-1-6-4-2 Quantitative-submode-curves-new-save-yes-named.png;4 Quantitative analysis/4-1-1-6-4-2 Quantitative-submode-curves-new-save-yes-named.png;4 Quantitative analysis;Q_SAVE_CURVE;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Новая кривая: сохранить? / память / USB / имя файла — 4-1-1-6-4-2 Quantitative-submode-curves-new-save-yes-named;New curve: save? / memory / USB / file name — 4-1-1-6-4-2 Quantitative-submode-curves-new-save-yes-named
+4_1_1_7_1_1_Quantitative_submode_curves_new_analys_parameter_para_meas;4-1-1-7-1-1 Quantitative-submode-curves-new-analys_parameter_para-meas.png;4 Quantitative analysis/4-1-1-7-1-1 Quantitative-submode-curves-new-analys_parameter_para-meas.png;4 Quantitative analysis;Q_ANALYSIS_PARAM;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";Анализ по кривой: параметры / число параллелей n = 1…6 / пример: n = 3 — 4-1-1-7-1-1 Quantitative-submode-curves-new-analys_parameter_para-meas;Curve-based analysis: parameters / number of parallels n = 1…6 / example: n = 3 — 4-1-1-7-1-1 Quantitative-submode-curves-new-analys_parameter_para-meas
+4_1_1_7_2_1_Quantitative_submode_curves_new_analys_parameter_analys_result;4-1-1-7-2-1 Quantitative-submode-curves-new-analys_parameter_analys_result.png;4 Quantitative analysis/4-1-1-7-2-1 Quantitative-submode-curves-new-analys_parameter_analys_result.png;4 Quantitative analysis;Q_ANALYSIS_RES;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;Анализ по кривой: результат / статистика — 4-1-1-7-2-1 Quantitative-submode-curves-new-analys_parameter_analys_result;Curve-based analysis: result / statistics — 4-1-1-7-2-1 Quantitative-submode-curves-new-analys_parameter_analys_result
+4_1_1_7_2_2_Quantitative_submode_curves_new_analys_parameter_para_mea_inputing;4-1-1-7-2-2 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing.png;4 Quantitative analysis/4-1-1-7-2-2 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing.png;4 Quantitative analysis;Q_ANALYSIS_PARAM;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";Анализ по кривой: параметры / число параллелей n = 1…6 / пример: n = 3 — 4-1-1-7-2-2 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing;Curve-based analysis: parameters / number of parallels n = 1…6 / example: n = 3 — 4-1-1-7-2-2 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing
+4_1_1_7_2_3_Quantitative_submode_curves_new_analys_parameter_para_mea_inputing_Copy;4-1-1-7-2-3 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing Copy.png;4 Quantitative analysis/4-1-1-7-2-3 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing Copy.png;4 Quantitative analysis;Q_ANALYSIS_PARAM;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";Анализ по кривой: параметры / число параллелей n = 1…6 / пример: n = 3 — 4-1-1-7-2-3 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing Copy;Curve-based analysis: parameters / number of parallels n = 1…6 / example: n = 3 — 4-1-1-7-2-3 Quantitative-submode-curves-new-analys_parameter_para-mea-inputing Copy
+4_1_1_7_3_1_Quantitative_submode_curves_new_analys_parameter_analys_result_Copy;4-1-1-7-3-1 Quantitative-submode-curves-new-analys_parameter_analys_result Copy.png;4 Quantitative analysis/4-1-1-7-3-1 Quantitative-submode-curves-new-analys_parameter_analys_result Copy.png;4 Quantitative analysis;Q_ANALYSIS_RES;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;Анализ по кривой: результат / статистика — 4-1-1-7-3-1 Quantitative-submode-curves-new-analys_parameter_analys_result Copy;Curve-based analysis: result / statistics — 4-1-1-7-3-1 Quantitative-submode-curves-new-analys_parameter_analys_result Copy
+4_1_1_7_3_2_Quantitative_submode_curves_new_analys_parameter_analys_result_statis;4-1-1-7-3-2 Quantitative-submode-curves-new-analys_parameter_analys_result-statis.png;4 Quantitative analysis/4-1-1-7-3-2 Quantitative-submode-curves-new-analys_parameter_analys_result-statis.png;4 Quantitative analysis;Q_ANALYSIS_RES;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;Анализ по кривой: результат / статистика — 4-1-1-7-3-2 Quantitative-submode-curves-new-analys_parameter_analys_result-statis;Curve-based analysis: result / statistics — 4-1-1-7-3-2 Quantitative-submode-curves-new-analys_parameter_analys_result-statis
+4_1_1_7_3_3_Quantitative_submode_curves_new_analys_parameter_analys_result_no;4-1-1-7-3-3 Quantitative-submode-curves-new-analys_parameter_analys_result-no.png;4 Quantitative analysis/4-1-1-7-3-3 Quantitative-submode-curves-new-analys_parameter_analys_result-no.png;4 Quantitative analysis;Q_ANALYSIS_RES;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;Анализ по кривой: результат / статистика — 4-1-1-7-3-3 Quantitative-submode-curves-new-analys_parameter_analys_result-no;Curve-based analysis: result / statistics — 4-1-1-7-3-3 Quantitative-submode-curves-new-analys_parameter_analys_result-no
+4_1_1_8_1_Quantitative_submode_curves_new_analys_parameter_meas_zeroing;4-1-1-8-1 Quantitative-submode-curves-new-analys_parameter_meas_zeroing.png;4 Quantitative analysis/4-1-1-8-1 Quantitative-submode-curves-new-analys_parameter_meas_zeroing.png;4 Quantitative analysis;Q_ANALYSIS_ZERO;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Анализ по кривой: обнуление;Curve-based analysis: blanking / zeroing;Анализ по кривой: обнуление — 4-1-1-8-1 Quantitative-submode-curves-new-analys_parameter_meas_zeroing;Curve-based analysis: blanking / zeroing — 4-1-1-8-1 Quantitative-submode-curves-new-analys_parameter_meas_zeroing
+4_1_1_8_2_Quantitative_submode_curves_new_analys_parameter_meas_paral_1;4-1-1-8-2 Quantitative-submode-curves-new-analys_parameter_meas_paral-1.png;4 Quantitative analysis/4-1-1-8-2 Quantitative-submode-curves-new-analys_parameter_meas_paral-1.png;4 Quantitative analysis;Q_ANALYSIS_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";Анализ по кривой: измерение пробы / i = 1…n / пример: n = 3 — 4-1-1-8-2 Quantitative-submode-curves-new-analys_parameter_meas_paral-1;Curve-based analysis: sample measurement / i = 1…n / example: n = 3 — 4-1-1-8-2 Quantitative-submode-curves-new-analys_parameter_meas_paral-1
+4_1_1_8_3_Quantitative_submode_curves_new_analys_parameter_meas_par_2;4-1-1-8-3 Quantitative-submode-curves-new-analys_parameter_meas_par-2.png;4 Quantitative analysis/4-1-1-8-3 Quantitative-submode-curves-new-analys_parameter_meas_par-2.png;4 Quantitative analysis;Q_ANALYSIS_LOOP;quantitative;quant_curves;2. Выполнение измерений;2. Measurement execution;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";Анализ по кривой: измерение пробы / i = 1…n / пример: n = 3 — 4-1-1-8-3 Quantitative-submode-curves-new-analys_parameter_meas_par-2;Curve-based analysis: sample measurement / i = 1…n / example: n = 3 — 4-1-1-8-3 Quantitative-submode-curves-new-analys_parameter_meas_par-2
+4_1_1_9_1_Quantitative_submode_curves_new_analys_save_result_yes;4-1-1-9-1 Quantitative-submode-curves-new-analys_save_result-yes.png;4 Quantitative analysis/4-1-1-9-1 Quantitative-submode-curves-new-analys_save_result-yes.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-9-1 Quantitative-submode-curves-new-analys_save_result-yes;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-9-1 Quantitative-submode-curves-new-analys_save_result-yes
+4_1_1_9_2_Quantitative_submode_curves_new_analys_save_result_no;4-1-1-9-2 Quantitative-submode-curves-new-analys_save_result-no.png;4 Quantitative analysis/4-1-1-9-2 Quantitative-submode-curves-new-analys_save_result-no.png;4 Quantitative analysis;Q_SAVE_RES;quantitative;quant_curves;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Анализ по кривой: сохранить результат? / память / USB / имя файла — 4-1-1-9-2 Quantitative-submode-curves-new-analys_save_result-no;Curve-based analysis: save result? / memory / USB / file name — 4-1-1-9-2 Quantitative-submode-curves-new-analys_save_result-no
+4_1_2_Quantitative_submode_curves_load;4-1-2 Quantitative-submode-curves-load.png;4 Quantitative analysis/4-1-2 Quantitative-submode-curves-load.png;4 Quantitative analysis;Q_CURVES;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";Градуировочные кривые: / новая / загрузить — 4-1-2 Quantitative-submode-curves-load;Calibration curves: / new / load — 4-1-2 Quantitative-submode-curves-load
+4_1_2_1_1_Quantitative_submode_curves_load;4-1-2-1-1 Quantitative-submode-curves-load.png;4 Quantitative analysis/4-1-2-1-1 Quantitative-submode-curves-load.png;4 Quantitative analysis;Q_CURVES;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";Градуировочные кривые: / новая / загрузить — 4-1-2-1-1 Quantitative-submode-curves-load;Calibration curves: / new / load — 4-1-2-1-1 Quantitative-submode-curves-load
+4_1_2_1_2_Quantitative_submode_curves_load_Copy;4-1-2-1-2 Quantitative-submode-curves-load Copy.png;4 Quantitative analysis/4-1-2-1-2 Quantitative-submode-curves-load Copy.png;4 Quantitative analysis;Q_LOAD;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Градуировочные кривые: загрузка файла;Calibration curves: load file;Градуировочные кривые: загрузка файла — 4-1-2-1-2 Quantitative-submode-curves-load Copy;Calibration curves: load file — 4-1-2-1-2 Quantitative-submode-curves-load Copy
+4_1_2_2_Quantitative_submode_curves_load_graphic;4-1-2-2 Quantitative-submode-curves-load-graphic.png;4 Quantitative analysis/4-1-2-2 Quantitative-submode-curves-load-graphic.png;4 Quantitative analysis;Q_LOAD;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;Градуировочные кривые: загрузка файла;Calibration curves: load file;Градуировочные кривые: загрузка файла — 4-1-2-2 Quantitative-submode-curves-load-graphic;Calibration curves: load file — 4-1-2-2 Quantitative-submode-curves-load-graphic
+4_1_3_1_Quantitative_submode_curves_new_graphic_A_f_C_;4-1-3-1 Quantitative-submode-curves-new-graphic-A_f(C).png;4 Quantitative analysis/4-1-3-1 Quantitative-submode-curves-new-graphic-A_f(C).png;4 Quantitative analysis;Q_GRAPH;quantitative;quant_curves;3. Просмотр результатов измерений;3. Measurement result review;Новая кривая: график градуировки;New curve: calibration plot;Новая кривая: график градуировки — 4-1-3-1 Quantitative-submode-curves-new-graphic-A_f(C);New curve: calibration plot — 4-1-3-1 Quantitative-submode-curves-new-graphic-A_f(C)
+4_2_Quantitative_submode_coefficients;4-2 Quantitative-submode-coefficients.png;4 Quantitative analysis/4-2 Quantitative-submode-coefficients.png;4 Quantitative analysis;Q_MENU;quantitative;quant_curves;1. Определение параметров измерения;1. Measurement parameter definition;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";Количественный анализ: выбор подрежима / Градуировочные кривые / Коэффициенты — 4-2 Quantitative-submode-coefficients;Quantitative analysis: submode selection / Calibration curves / Coefficients — 4-2 Quantitative-submode-coefficients
+4_2_1_1_Quantitative_submode_coefficients_new;4-2-1-1 Quantitative-submode-coefficients-new.png;4 Quantitative analysis/4-2-1-1 Quantitative-submode-coefficients-new.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1 Quantitative-submode-coefficients-new;Coefficients: new / load — 4-2-1-1 Quantitative-submode-coefficients-new
+4_2_1_1_1_Quantitative_submode_coefficients_new_type_regression;4-2-1-1-1 Quantitative-submode-coefficients-new-type_regression.png;4 Quantitative analysis/4-2-1-1-1 Quantitative-submode-coefficients-new-type_regression.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-1 Quantitative-submode-coefficients-new-type_regression;Coefficients: new / load — 4-2-1-1-1 Quantitative-submode-coefficients-new-type_regression
+4_2_1_1_1_1_Quantitative_submode_coefficients_new_modes_linear;4-2-1-1-1-1 Quantitative-submode-coefficients-new-modes-linear.png;4 Quantitative analysis/4-2-1-1-1-1 Quantitative-submode-coefficients-new-modes-linear.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-1-1 Quantitative-submode-coefficients-new-modes-linear;Coefficients: new / load — 4-2-1-1-1-1 Quantitative-submode-coefficients-new-modes-linear
+4_2_1_1_1_2_Quantitative_submode_coefficients_new_modes_linear_0;4-2-1-1-1-2 Quantitative-submode-coefficients-new-modes-linear_0.png;4 Quantitative analysis/4-2-1-1-1-2 Quantitative-submode-coefficients-new-modes-linear_0.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-1-2 Quantitative-submode-coefficients-new-modes-linear_0;Coefficients: new / load — 4-2-1-1-1-2 Quantitative-submode-coefficients-new-modes-linear_0
+4_2_1_1_2_Quantitative_submode_coefficients_new_modes;4-2-1-1-2 Quantitative-submode-coefficients-new-modes.png;4 Quantitative analysis/4-2-1-1-2 Quantitative-submode-coefficients-new-modes.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-2 Quantitative-submode-coefficients-new-modes;Coefficients: new / load — 4-2-1-1-2 Quantitative-submode-coefficients-new-modes
+4_2_1_1_2_1_Quantitative_submode_coefficients_new_modes_A;4-2-1-1-2-1 Quantitative-submode-coefficients-new-modes-A.png;4 Quantitative analysis/4-2-1-1-2-1 Quantitative-submode-coefficients-new-modes-A.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-2-1 Quantitative-submode-coefficients-new-modes-A;Coefficients: new / load — 4-2-1-1-2-1 Quantitative-submode-coefficients-new-modes-A
+4_2_1_1_2_2_Quantitative_submode_coefficients_new_modes_T;4-2-1-1-2-2 Quantitative-submode-coefficients-new-modes-T.png;4 Quantitative analysis/4-2-1-1-2-2 Quantitative-submode-coefficients-new-modes-T.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-2-2 Quantitative-submode-coefficients-new-modes-T;Coefficients: new / load — 4-2-1-1-2-2 Quantitative-submode-coefficients-new-modes-T
+4_2_1_1_3_Quantitative_submode_coefficients_new_wl;4-2-1-1-3 Quantitative-submode-coefficients-new-wl.png;4 Quantitative analysis/4-2-1-1-3 Quantitative-submode-coefficients-new-wl.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-3 Quantitative-submode-coefficients-new-wl;Coefficients: new / load — 4-2-1-1-3 Quantitative-submode-coefficients-new-wl
+4_2_1_1_4_Quantitative_submode_coefficients_new_next;4-2-1-1-4 Quantitative-submode-coefficients-new-next.png;4 Quantitative analysis/4-2-1-1-4 Quantitative-submode-coefficients-new-next.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-1-4 Quantitative-submode-coefficients-new-next;Coefficients: new / load — 4-2-1-1-4 Quantitative-submode-coefficients-new-next
+4_2_1_2_1_1_Quantitative_submode_coefficients_inputing_coeff_A_linear;4-2-1-2-1-1 Quantitative-submode-coefficients-inputing_coeff-A-linear.png;4 Quantitative analysis/4-2-1-2-1-1 Quantitative-submode-coefficients-inputing_coeff-A-linear.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-1-1 Quantitative-submode-coefficients-inputing_coeff-A-linear;Coefficients: new / load — 4-2-1-2-1-1 Quantitative-submode-coefficients-inputing_coeff-A-linear
+4_2_1_2_1_2_Quantitative_submode_coefficients_inputed_coeff_A_linear;4-2-1-2-1-2 Quantitative-submode-coefficients-inputed_coeff-A-linear.png;4 Quantitative analysis/4-2-1-2-1-2 Quantitative-submode-coefficients-inputed_coeff-A-linear.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-1-2 Quantitative-submode-coefficients-inputed_coeff-A-linear;Coefficients: new / load — 4-2-1-2-1-2 Quantitative-submode-coefficients-inputed_coeff-A-linear
+4_2_1_2_2_1_Quantitative_submode_coefficients_inputing_coeff_T_linear;4-2-1-2-2-1 Quantitative-submode-coefficients-inputing_coeff-T-linear.png;4 Quantitative analysis/4-2-1-2-2-1 Quantitative-submode-coefficients-inputing_coeff-T-linear.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-2-1 Quantitative-submode-coefficients-inputing_coeff-T-linear;Coefficients: new / load — 4-2-1-2-2-1 Quantitative-submode-coefficients-inputing_coeff-T-linear
+4_2_1_2_2_2_Quantitative_submode_coefficients_inputed_coeff_T_linear_Copy;4-2-1-2-2-2 Quantitative-submode-coefficients-inputed_coeff-T-linear Copy.png;4 Quantitative analysis/4-2-1-2-2-2 Quantitative-submode-coefficients-inputed_coeff-T-linear Copy.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-2-2 Quantitative-submode-coefficients-inputed_coeff-T-linear Copy;Coefficients: new / load — 4-2-1-2-2-2 Quantitative-submode-coefficients-inputed_coeff-T-linear Copy
+4_2_1_2_3_1_Quantitative_submode_coefficients_inputing_coeff_A_linear_0;4-2-1-2-3-1 Quantitative-submode-coefficients-inputing_coeff-A-linear_0.png;4 Quantitative analysis/4-2-1-2-3-1 Quantitative-submode-coefficients-inputing_coeff-A-linear_0.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-3-1 Quantitative-submode-coefficients-inputing_coeff-A-linear_0;Coefficients: new / load — 4-2-1-2-3-1 Quantitative-submode-coefficients-inputing_coeff-A-linear_0
+4_2_1_2_3_2_Quantitative_submode_coefficients_inputed_coeff_A_linear_0;4-2-1-2-3-2 Quantitative-submode-coefficients-inputed_coeff-A-linear_0.png;4 Quantitative analysis/4-2-1-2-3-2 Quantitative-submode-coefficients-inputed_coeff-A-linear_0.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-2-3-2 Quantitative-submode-coefficients-inputed_coeff-A-linear_0;Coefficients: new / load — 4-2-1-2-3-2 Quantitative-submode-coefficients-inputed_coeff-A-linear_0
+4_2_1_3_1_Quantitative_submode_coefficients_parr_meas_inputing;4-2-1-3-1 Quantitative-submode-coefficients-parr_meas_inputing.png;4 Quantitative analysis/4-2-1-3-1 Quantitative-submode-coefficients-parr_meas_inputing.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-3-1 Quantitative-submode-coefficients-parr_meas_inputing;Coefficients: new / load — 4-2-1-3-1 Quantitative-submode-coefficients-parr_meas_inputing
+4_2_1_3_2_Quantitative_submode_coefficients_parr_meas_inputed;4-2-1-3-2 Quantitative-submode-coefficients-parr_meas_inputed.png;4 Quantitative analysis/4-2-1-3-2 Quantitative-submode-coefficients-parr_meas_inputed.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-1-3-2 Quantitative-submode-coefficients-parr_meas_inputed;Coefficients: new / load — 4-2-1-3-2 Quantitative-submode-coefficients-parr_meas_inputed
+4_2_2_Quantitative_submode_coefficients_load;4-2-2 Quantitative-submode-coefficients-load.png;4 Quantitative analysis/4-2-2 Quantitative-submode-coefficients-load.png;4 Quantitative analysis;QC_MENU;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Коэффициенты: новая / загрузить — 4-2-2 Quantitative-submode-coefficients-load;Coefficients: new / load — 4-2-2 Quantitative-submode-coefficients-load
+4_2_2_1_2_Quantitative_submode_coeff_load_Copy;4-2-2-1-2 Quantitative-submode-coeff-load Copy.png;4 Quantitative analysis/4-2-2-1-2 Quantitative-submode-coeff-load Copy.png;4 Quantitative analysis;QC_LOAD;quantitative;quant_coeff;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: загрузка файла;Coefficients: load file;Коэффициенты: загрузка файла — 4-2-2-1-2 Quantitative-submode-coeff-load Copy;Coefficients: load file — 4-2-2-1-2 Quantitative-submode-coeff-load Copy
+5_1_1_Kinetic_parameter_mode;5-1-1 Kinetic-parameter-mode.png;5 Kinetics/5-1-1 Kinetic-parameter-mode.png;5 Kinetics;K_MODE;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;Кинетика: режим A / %T / E — 5-1-1 Kinetic-parameter-mode;Kinetics: mode A / %T / E — 5-1-1 Kinetic-parameter-mode
+5_1_1_1_Kinetic_parameter_mode_A;5-1-1-1 Kinetic-parameter-mode-A.png;5 Kinetics/5-1-1-1 Kinetic-parameter-mode-A.png;5 Kinetics;K_MODE;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;Кинетика: режим A / %T / E — 5-1-1-1 Kinetic-parameter-mode-A;Kinetics: mode A / %T / E — 5-1-1-1 Kinetic-parameter-mode-A
+5_1_1_2_Kinetic_parameter_mode_T;5-1-1-2 Kinetic-parameter-mode-T.png;5 Kinetics/5-1-1-2 Kinetic-parameter-mode-T.png;5 Kinetics;K_MODE;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;Кинетика: режим A / %T / E — 5-1-1-2 Kinetic-parameter-mode-T;Kinetics: mode A / %T / E — 5-1-1-2 Kinetic-parameter-mode-T
+5_1_1_3_Kinetic_parameter_mode_E;5-1-1-3 Kinetic-parameter-mode-E.png;5 Kinetics/5-1-1-3 Kinetic-parameter-mode-E.png;5 Kinetics;K_MODE;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;Кинетика: режим A / %T / E — 5-1-1-3 Kinetic-parameter-mode-E;Kinetics: mode A / %T / E — 5-1-1-3 Kinetic-parameter-mode-E
+5_1_2_Kinetic_parameter_layers;5-1-2 Kinetic-parameter-layers.png;5 Kinetics/5-1-2 Kinetic-parameter-layers.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2 Kinetic-parameter-layers;Kinetics: upper / lower bounds — 5-1-2 Kinetic-parameter-layers
+5_1_2_1_1_Kinetic_parameter_layers_low_inputting_A;5-1-2-1-1 Kinetic-parameter-layers-low-inputting-A.png;5 Kinetics/5-1-2-1-1 Kinetic-parameter-layers-low-inputting-A.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-1 Kinetic-parameter-layers-low-inputting-A;Kinetics: upper / lower bounds — 5-1-2-1-1 Kinetic-parameter-layers-low-inputting-A
+5_1_2_1_2_Kinetic_parameter_layers_low_inputed_A;5-1-2-1-2 Kinetic-parameter-layers-low-inputed-A.png;5 Kinetics/5-1-2-1-2 Kinetic-parameter-layers-low-inputed-A.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-2 Kinetic-parameter-layers-low-inputed-A;Kinetics: upper / lower bounds — 5-1-2-1-2 Kinetic-parameter-layers-low-inputed-A
+5_1_2_1_2_1_Kinetic_parameter_layers_low_inputting_T;5-1-2-1-2-1 Kinetic-parameter-layers-low-inputting-%T.png;5 Kinetics/5-1-2-1-2-1 Kinetic-parameter-layers-low-inputting-%T.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-2-1 Kinetic-parameter-layers-low-inputting-%T;Kinetics: upper / lower bounds — 5-1-2-1-2-1 Kinetic-parameter-layers-low-inputting-%T
+5_1_2_1_2_2_Kinetic_parameter_layers_high_inputting_T;5-1-2-1-2-2 Kinetic-parameter-layers-high-inputting-%T.png;5 Kinetics/5-1-2-1-2-2 Kinetic-parameter-layers-high-inputting-%T.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-2-2 Kinetic-parameter-layers-high-inputting-%T;Kinetics: upper / lower bounds — 5-1-2-1-2-2 Kinetic-parameter-layers-high-inputting-%T
+5_1_2_1_2_3_Kinetic_parameter_layers_high_inputed_T;5-1-2-1-2-3 Kinetic-parameter-layers-high-inputed-%T.png;5 Kinetics/5-1-2-1-2-3 Kinetic-parameter-layers-high-inputed-%T.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-2-3 Kinetic-parameter-layers-high-inputed-%T;Kinetics: upper / lower bounds — 5-1-2-1-2-3 Kinetic-parameter-layers-high-inputed-%T
+5_1_2_1_3_Kinetic_parameter_layers_high_inputting_A;5-1-2-1-3 Kinetic-parameter-layers-high-inputting-A.png;5 Kinetics/5-1-2-1-3 Kinetic-parameter-layers-high-inputting-A.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-3 Kinetic-parameter-layers-high-inputting-A;Kinetics: upper / lower bounds — 5-1-2-1-3 Kinetic-parameter-layers-high-inputting-A
+5_1_2_1_3_1_Kinetic_parameter_layers_low_inputting_E;5-1-2-1-3-1 Kinetic-parameter-layers-low-inputting-E.png;5 Kinetics/5-1-2-1-3-1 Kinetic-parameter-layers-low-inputting-E.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-3-1 Kinetic-parameter-layers-low-inputting-E;Kinetics: upper / lower bounds — 5-1-2-1-3-1 Kinetic-parameter-layers-low-inputting-E
+5_1_2_1_3_2_Kinetic_parameter_layers_low_inputed_E;5-1-2-1-3-2 Kinetic-parameter-layers-low-inputed_E.png;5 Kinetics/5-1-2-1-3-2 Kinetic-parameter-layers-low-inputed_E.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-3-2 Kinetic-parameter-layers-low-inputed_E;Kinetics: upper / lower bounds — 5-1-2-1-3-2 Kinetic-parameter-layers-low-inputed_E
+5_1_2_1_3_3_Kinetic_parameter_layers_high_inputed_E;5-1-2-1-3-3 Kinetic-parameter-layers-high-inputed-E.png;5 Kinetics/5-1-2-1-3-3 Kinetic-parameter-layers-high-inputed-E.png;5 Kinetics;K_LAYERS;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Кинетика: верхняя / нижняя границы — 5-1-2-1-3-3 Kinetic-parameter-layers-high-inputed-E;Kinetics: upper / lower bounds — 5-1-2-1-3-3 Kinetic-parameter-layers-high-inputed-E
+5_1_3_Kinetic_parameter_time;5-1-3 Kinetic-parameter-time.png;5 Kinetics/5-1-3 Kinetic-parameter-time.png;5 Kinetics;K_TIME;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: шаг и общее время;Kinetics: interval and total time;Кинетика: шаг и общее время — 5-1-3 Kinetic-parameter-time;Kinetics: interval and total time — 5-1-3 Kinetic-parameter-time
+5_1_3_1_Kinetic_parameter_time_inputting_timestep;5-1-3-1 Kinetic-parameter-time-inputting-timestep.png;5 Kinetics/5-1-3-1 Kinetic-parameter-time-inputting-timestep.png;5 Kinetics;K_TIME;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: шаг и общее время;Kinetics: interval and total time;Кинетика: шаг и общее время — 5-1-3-1 Kinetic-parameter-time-inputting-timestep;Kinetics: interval and total time — 5-1-3-1 Kinetic-parameter-time-inputting-timestep
+5_1_3_2_Kinetic_parameter_time_inputed_timestep;5-1-3-2 Kinetic-parameter-time-inputed-timestep.png;5 Kinetics/5-1-3-2 Kinetic-parameter-time-inputed-timestep.png;5 Kinetics;K_TIME;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: шаг и общее время;Kinetics: interval and total time;Кинетика: шаг и общее время — 5-1-3-2 Kinetic-parameter-time-inputed-timestep;Kinetics: interval and total time — 5-1-3-2 Kinetic-parameter-time-inputed-timestep
+5_1_3_3_Kinetic_parameter_time_inputed_time_all;5-1-3-3 Kinetic-parameter-time-inputed-time_all.png;5 Kinetics/5-1-3-3 Kinetic-parameter-time-inputed-time_all.png;5 Kinetics;K_TIME;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: шаг и общее время;Kinetics: interval and total time;Кинетика: шаг и общее время — 5-1-3-3 Kinetic-parameter-time-inputed-time_all;Kinetics: interval and total time — 5-1-3-3 Kinetic-parameter-time-inputed-time_all
+5_1_4_Kinetic_parameter_next;5-1-4 Kinetic-parameter-next.png;5 Kinetics/5-1-4 Kinetic-parameter-next.png;5 Kinetics;K_NEXT;kinetics;kinetics;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: подтверждение параметров;Kinetics: confirm parameters;Кинетика: подтверждение параметров — 5-1-4 Kinetic-parameter-next;Kinetics: confirm parameters — 5-1-4 Kinetic-parameter-next
+5_3_2_Kinetic_measurement_result_table;5-3-2 Kinetic-measurement-result-table.png;5 Kinetics/5-3-2 Kinetic-measurement-result-table.png;5 Kinetics;K_TABLE;kinetics;kinetics;3. Просмотр результатов измерений;3. Measurement result review;Кинетика: таблица результатов;Kinetics: results table;Кинетика: таблица результатов — 5-3-2 Kinetic-measurement-result-table;Kinetics: results table — 5-3-2 Kinetic-measurement-result-table
+6_1_1_Mutliwavelength_parameter_mode;6-1-1 Mutliwavelength-parameter-mode.png;6 Multiwavelength/6-1-1 Mutliwavelength-parameter-mode.png;6 Multiwavelength;MW_MODE;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";Многоволновый режим: выбор величины / A / %T / E — 6-1-1 Mutliwavelength-parameter-mode;Multiwavelength mode: quantity selection / A / %T / E — 6-1-1 Mutliwavelength-parameter-mode
+6_1_1_1_Mutliwavelength_parameter_mode_A;6-1-1-1 Mutliwavelength-parameter-mode-A.png;6 Multiwavelength/6-1-1-1 Mutliwavelength-parameter-mode-A.png;6 Multiwavelength;MW_MODE;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";Многоволновый режим: выбор величины / A / %T / E — 6-1-1-1 Mutliwavelength-parameter-mode-A;Multiwavelength mode: quantity selection / A / %T / E — 6-1-1-1 Mutliwavelength-parameter-mode-A
+6_1_1_2_Mutliwavelength_parameter_mode_T;6-1-1-2 Mutliwavelength-parameter-mode-%T.png;6 Multiwavelength/6-1-1-2 Mutliwavelength-parameter-mode-%T.png;6 Multiwavelength;MW_MODE;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";Многоволновый режим: выбор величины / A / %T / E — 6-1-1-2 Mutliwavelength-parameter-mode-%T;Multiwavelength mode: quantity selection / A / %T / E — 6-1-1-2 Mutliwavelength-parameter-mode-%T
+6_1_1_3_Mutliwavelength_parameter_mode_E;6-1-1-3 Mutliwavelength-parameter-mode_E.png;6 Multiwavelength/6-1-1-3 Mutliwavelength-parameter-mode_E.png;6 Multiwavelength;MW_MODE;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";Многоволновый режим: выбор величины / A / %T / E — 6-1-1-3 Mutliwavelength-parameter-mode_E;Multiwavelength mode: quantity selection / A / %T / E — 6-1-1-3 Mutliwavelength-parameter-mode_E
+6_1_2_Mutliwavelength_parameter_number_wl;6-1-2 Mutliwavelength-parameter-number_wl.png;6 Multiwavelength/6-1-2 Mutliwavelength-parameter-number_wl.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2 Mutliwavelength-parameter-number_wl;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2 Mutliwavelength-parameter-number_wl
+6_1_2_1_1_Mutliwavelength_parameter_number_wl_inputing;6-1-2-1-1 Mutliwavelength-parameter-number_wl-inputing.png;6 Multiwavelength/6-1-2-1-1 Mutliwavelength-parameter-number_wl-inputing.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-1-1 Mutliwavelength-parameter-number_wl-inputing;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-1-1 Mutliwavelength-parameter-number_wl-inputing
+6_1_2_1_2_Mutliwavelength_parameter_number_wl_inputed;6-1-2-1-2 Mutliwavelength-parameter-number_wl-inputed.png;6 Multiwavelength/6-1-2-1-2 Mutliwavelength-parameter-number_wl-inputed.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-1-2 Mutliwavelength-parameter-number_wl-inputed;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-1-2 Mutliwavelength-parameter-number_wl-inputed
+6_1_2_2_1_Mutliwavelength_parameter_number_wl_inputed_1;6-1-2-2-1 Mutliwavelength-parameter-number_wl-inputed_1.png;6 Multiwavelength/6-1-2-2-1 Mutliwavelength-parameter-number_wl-inputed_1.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-1 Mutliwavelength-parameter-number_wl-inputed_1;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-1 Mutliwavelength-parameter-number_wl-inputed_1
+6_1_2_2_1_1_Mutliwavelength_parameter_number_wl_inputing_wl;6-1-2-2-1-1 Mutliwavelength-parameter-number_wl-inputing_wl.png;6 Multiwavelength/6-1-2-2-1-1 Mutliwavelength-parameter-number_wl-inputing_wl.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-1-1 Mutliwavelength-parameter-number_wl-inputing_wl;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-1-1 Mutliwavelength-parameter-number_wl-inputing_wl
+6_1_2_2_1_2_Mutliwavelength_parameter_number_wl_inputed_wl;6-1-2-2-1-2 Mutliwavelength-parameter-number_wl-inputed_wl.png;6 Multiwavelength/6-1-2-2-1-2 Mutliwavelength-parameter-number_wl-inputed_wl.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-1-2 Mutliwavelength-parameter-number_wl-inputed_wl;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-1-2 Mutliwavelength-parameter-number_wl-inputed_wl
+6_1_2_2_2_Mutliwavelength_parameter_number_wl_inputed_2;6-1-2-2-2 Mutliwavelength-parameter-number_wl-inputed_2.png;6 Multiwavelength/6-1-2-2-2 Mutliwavelength-parameter-number_wl-inputed_2.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-2 Mutliwavelength-parameter-number_wl-inputed_2;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-2 Mutliwavelength-parameter-number_wl-inputed_2
+6_1_2_2_3_Mutliwavelength_parameter_number_wl_inputed_3;6-1-2-2-3 Mutliwavelength-parameter-number_wl-inputed_3.png;6 Multiwavelength/6-1-2-2-3 Mutliwavelength-parameter-number_wl-inputed_3.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-3 Mutliwavelength-parameter-number_wl-inputed_3;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-3 Mutliwavelength-parameter-number_wl-inputed_3
+6_1_2_2_4_Mutliwavelength_parameter_number_wl_inputed_4;6-1-2-2-4 Mutliwavelength-parameter-number_wl-inputed_4.png;6 Multiwavelength/6-1-2-2-4 Mutliwavelength-parameter-number_wl-inputed_4.png;6 Multiwavelength;MW_NUM;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Многоволновый режим: число длин волн / p = 1…4 / пример: p = 4 — 6-1-2-2-4 Mutliwavelength-parameter-number_wl-inputed_4;Multiwavelength mode: number of wavelengths / p = 1…4 / example: p = 4 — 6-1-2-2-4 Mutliwavelength-parameter-number_wl-inputed_4
+6_1_3_Mutliwavelength_parameter_next;6-1-3 Mutliwavelength-parameter-next.png;6 Multiwavelength/6-1-3 Mutliwavelength-parameter-next.png;6 Multiwavelength;MW_NEXT;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: подтверждение параметров;Multiwavelength mode: confirm parameters;Многоволновый режим: подтверждение параметров — 6-1-3 Mutliwavelength-parameter-next;Multiwavelength mode: confirm parameters — 6-1-3 Mutliwavelength-parameter-next
+6_2_1_Mutliwavelength_measurement_zero_262_2;6-2-1 Mutliwavelength-measurement_zero_262.2.png;6 Multiwavelength/6-2-1 Mutliwavelength-measurement_zero_262.2.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-1 Mutliwavelength-measurement_zero_262.2;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-1 Mutliwavelength-measurement_zero_262.2
+6_2_10_Mutliwavelength_measurement_meas_685_5;6-2-10 Mutliwavelength-measurement_meas 685,5.png;6 Multiwavelength/6-2-10 Mutliwavelength-measurement_meas 685,5.png;6 Multiwavelength;MW_MEAS;multiwavelength;multiwavelength;2. Выполнение измерений;2. Measurement execution;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";Многоволновый режим: измерение по λ1…λp / пример: p = 4 — 6-2-10 Mutliwavelength-measurement_meas 685,5;Multiwavelength mode: measurement at λ1…λp / example: p = 4 — 6-2-10 Mutliwavelength-measurement_meas 685,5
+6_2_2_Mutliwavelength_measurement_zero_set_wl;6-2-2 Mutliwavelength-measurement_zero_set wl.png;6 Multiwavelength/6-2-2 Mutliwavelength-measurement_zero_set wl.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-2 Mutliwavelength-measurement_zero_set wl;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-2 Mutliwavelength-measurement_zero_set wl
+6_2_3_Mutliwavelength_measurement_zero_431_4;6-2-3 Mutliwavelength-measurement_zero_431.4.png;6 Multiwavelength/6-2-3 Mutliwavelength-measurement_zero_431.4.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-3 Mutliwavelength-measurement_zero_431.4;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-3 Mutliwavelength-measurement_zero_431.4
+6_2_4_Mutliwavelength_measurement_zero_585_6;6-2-4 Mutliwavelength-measurement_zero_585.6.png;6 Multiwavelength/6-2-4 Mutliwavelength-measurement_zero_585.6.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-4 Mutliwavelength-measurement_zero_585.6;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-4 Mutliwavelength-measurement_zero_585.6
+6_2_5_Mutliwavelength_measurement_zero_685_5;6-2-5 Mutliwavelength-measurement_zero_685.5.png;6 Multiwavelength/6-2-5 Mutliwavelength-measurement_zero_685.5.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-5 Mutliwavelength-measurement_zero_685.5;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-5 Mutliwavelength-measurement_zero_685.5
+6_2_6_Mutliwavelength_measurement_meas_262_2;6-2-6 Mutliwavelength-measurement_meas_262.2.png;6 Multiwavelength/6-2-6 Mutliwavelength-measurement_meas_262.2.png;6 Multiwavelength;MW_MEAS;multiwavelength;multiwavelength;2. Выполнение измерений;2. Measurement execution;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";Многоволновый режим: измерение по λ1…λp / пример: p = 4 — 6-2-6 Mutliwavelength-measurement_meas_262.2;Multiwavelength mode: measurement at λ1…λp / example: p = 4 — 6-2-6 Mutliwavelength-measurement_meas_262.2
+6_2_7_Mutliwavelength_measurement_zero_wl_transit;6-2-7 Mutliwavelength-measurement_zero_wl_transit.png;6 Multiwavelength/6-2-7 Mutliwavelength-measurement_zero_wl_transit.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-7 Mutliwavelength-measurement_zero_wl_transit;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-7 Mutliwavelength-measurement_zero_wl_transit
+6_2_9_Mutliwavelength_measurement_585_5_meas;6-2-9 Mutliwavelength-measurement_585.5_meas.png;6 Multiwavelength/6-2-9 Mutliwavelength-measurement_585.5_meas.png;6 Multiwavelength;MW_MEAS;multiwavelength;multiwavelength;2. Выполнение измерений;2. Measurement execution;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";Многоволновый режим: измерение по λ1…λp / пример: p = 4 — 6-2-9 Mutliwavelength-measurement_585.5_meas;Multiwavelength mode: measurement at λ1…λp / example: p = 4 — 6-2-9 Mutliwavelength-measurement_585.5_meas
+6_2_9_Mutliwavelength_measurement_zero_685_5_Copy_Copy_Copy_Copy_Copy;6-2-9 Mutliwavelength-measurement_zero_685.5 Copy Copy Copy Copy Copy.png;6 Multiwavelength/6-2-9 Mutliwavelength-measurement_zero_685.5 Copy Copy Copy Copy Copy.png;6 Multiwavelength;MW_ZERO;multiwavelength;multiwavelength;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Многоволновый режим: обнуление по λ1…λp — 6-2-9 Mutliwavelength-measurement_zero_685.5 Copy Copy Copy Copy Copy;Multiwavelength mode: blanking / zeroing for λ1…λp — 6-2-9 Mutliwavelength-measurement_zero_685.5 Copy Copy Copy Copy Copy
+7_1_1_Settings_Dark_current;7-1-1 Settings-Dark_current.png;7 Settings/7-1-1 Settings-Dark_current.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1 Settings-Dark_current;Settings: dark current / screen / process / results — 7-1-1 Settings-Dark_current
+7_1_1_1_Settings_Dark_current_measur_process;7-1-1-1 Settings-Dark_current_measur_process.png;7 Settings/7-1-1-1 Settings-Dark_current_measur_process.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-1 Settings-Dark_current_measur_process;Settings: dark current / screen / process / results — 7-1-1-1 Settings-Dark_current_measur_process
+7_1_1_2_Settings_Dark_current_measured;7-1-1-2 Settings-Dark_current_measured.png;7 Settings/7-1-1-2 Settings-Dark_current_measured.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-2 Settings-Dark_current_measured;Settings: dark current / screen / process / results — 7-1-1-2 Settings-Dark_current_measured
+7_1_1_3_Settings_Dark_current_measured_Copy;7-1-1-3 Settings-Dark_current_measured Copy.png;7 Settings/7-1-1-3 Settings-Dark_current_measured Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-3 Settings-Dark_current_measured Copy;Settings: dark current / screen / process / results — 7-1-1-3 Settings-Dark_current_measured Copy
+7_1_1_4_Settings_Dark_current_measured_Copy_Copy;7-1-1-4 Settings-Dark_current_measured Copy Copy.png;7 Settings/7-1-1-4 Settings-Dark_current_measured Copy Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-4 Settings-Dark_current_measured Copy Copy;Settings: dark current / screen / process / results — 7-1-1-4 Settings-Dark_current_measured Copy Copy
+7_1_1_5_Settings_Dark_current_measured_Copy_Copy_Copy;7-1-1-5 Settings-Dark_current_measured Copy Copy Copy.png;7 Settings/7-1-1-5 Settings-Dark_current_measured Copy Copy Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-5 Settings-Dark_current_measured Copy Copy Copy;Settings: dark current / screen / process / results — 7-1-1-5 Settings-Dark_current_measured Copy Copy Copy
+7_1_1_6_Settings_Dark_current_measured_Copy_Copy_Copy_Copy;7-1-1-6 Settings-Dark_current_measured Copy Copy Copy Copy.png;7 Settings/7-1-1-6 Settings-Dark_current_measured Copy Copy Copy Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-6 Settings-Dark_current_measured Copy Copy Copy Copy;Settings: dark current / screen / process / results — 7-1-1-6 Settings-Dark_current_measured Copy Copy Copy Copy
+7_1_1_7_Settings_Dark_current_measured_Copy_Copy_Copy_Copy_Copy_Copy;7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy Copy.png;7 Settings/7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy Copy;Settings: dark current / screen / process / results — 7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy Copy
+7_1_1_7_Settings_Dark_current_measured_Copy_Copy_Copy_Copy_Copy;7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy.png;7 Settings/7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy.png;7 Settings;S_DARK;settings;settings;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Настройки: тёмный ток / экран / процесс / результаты — 7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy;Settings: dark current / screen / process / results — 7-1-1-7 Settings-Dark_current_measured Copy Copy Copy Copy Copy
+7_1_2_Settings_W_lamp;7-1-2 Settings-W_lamp.png;7 Settings/7-1-2 Settings-W_lamp.png;7 Settings;S_W;settings;settings;Файлы и сервис;Files and service;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";Настройки: W-лампа / вкл / выкл — 7-1-2 Settings-W_lamp;Settings: W lamp / on / off — 7-1-2 Settings-W_lamp
+7_1_2_1_Settings_W_lamp_off;7-1-2-1 Settings-W_lamp-off.png;7 Settings/7-1-2-1 Settings-W_lamp-off.png;7 Settings;S_W;settings;settings;Файлы и сервис;Files and service;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";Настройки: W-лампа / вкл / выкл — 7-1-2-1 Settings-W_lamp-off;Settings: W lamp / on / off — 7-1-2-1 Settings-W_lamp-off
+7_1_2_1_Settings_W_lamp_on;7-1-2-1 Settings-W_lamp-on.png;7 Settings/7-1-2-1 Settings-W_lamp-on.png;7 Settings;S_W;settings;settings;Файлы и сервис;Files and service;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";Настройки: W-лампа / вкл / выкл — 7-1-2-1 Settings-W_lamp-on;Settings: W lamp / on / off — 7-1-2-1 Settings-W_lamp-on
+7_1_3_Settings_D2_lamp;7-1-3 Settings-D2_lamp.png;7 Settings/7-1-3 Settings-D2_lamp.png;7 Settings;S_D2;settings;settings;Файлы и сервис;Files and service;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";Настройки: D2-лампа / вкл / выкл — 7-1-3 Settings-D2_lamp;Settings: D2 lamp / on / off — 7-1-3 Settings-D2_lamp
+7_1_3_1_Settings_D2_lamp_on;7-1-3-1 Settings-D2_lamp-on.png;7 Settings/7-1-3-1 Settings-D2_lamp-on.png;7 Settings;S_D2;settings;settings;Файлы и сервис;Files and service;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";Настройки: D2-лампа / вкл / выкл — 7-1-3-1 Settings-D2_lamp-on;Settings: D2 lamp / on / off — 7-1-3-1 Settings-D2_lamp-on
+7_1_3_2_Settings_D2_lamp_off;7-1-3-2 Settings-D2_lamp-off.png;7 Settings/7-1-3-2 Settings-D2_lamp-off.png;7 Settings;S_D2;settings;settings;Файлы и сервис;Files and service;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";Настройки: D2-лампа / вкл / выкл — 7-1-3-2 Settings-D2_lamp-off;Settings: D2 lamp / on / off — 7-1-3-2 Settings-D2_lamp-off
+7_1_4_Settings_Files_system;7-1-4 Settings-Files_system.png;7 Settings/7-1-4 Settings-Files_system.png;7 Settings;S_FILES;settings;settings;Файлы и сервис;Files and service;Настройки: файловая система;Settings: file system;Настройки: файловая система — 7-1-4 Settings-Files_system;Settings: file system — 7-1-4 Settings-Files_system
+7_1_4_1_Settings_Files_system;7-1-4-1 Settings-Files_system.png;7 Settings/7-1-4-1 Settings-Files_system.png;7 Settings;S_FILES;settings;settings;Файлы и сервис;Files and service;Настройки: файловая система;Settings: file system;Настройки: файловая система — 7-1-4-1 Settings-Files_system;Settings: file system — 7-1-4-1 Settings-Files_system
+7_1_5_Settings_Change_lamp;7-1-5 Settings-Change_lamp.png;7 Settings/7-1-5 Settings-Change_lamp.png;7 Settings;S_CHANGE;settings;settings;Файлы и сервис;Files and service;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;Настройки: длина волны смены ламп — 7-1-5 Settings-Change_lamp;Settings: lamp switching wavelength — 7-1-5 Settings-Change_lamp
+7_1_5_1_Settings_Change_lamp_inputing;7-1-5-1 Settings-Change_lamp-inputing.png;7 Settings/7-1-5-1 Settings-Change_lamp-inputing.png;7 Settings;S_CHANGE;settings;settings;Файлы и сервис;Files and service;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;Настройки: длина волны смены ламп — 7-1-5-1 Settings-Change_lamp-inputing;Settings: lamp switching wavelength — 7-1-5-1 Settings-Change_lamp-inputing
+7_1_5_2_Settings_Change_lamp_inputed;7-1-5-2 Settings-Change_lamp-inputed.png;7 Settings/7-1-5-2 Settings-Change_lamp-inputed.png;7 Settings;S_CHANGE;settings;settings;Файлы и сервис;Files and service;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;Настройки: длина волны смены ламп — 7-1-5-2 Settings-Change_lamp-inputed;Settings: lamp switching wavelength — 7-1-5-2 Settings-Change_lamp-inputed
+7_1_6_Settings_Data_Time;7-1-6 Settings-Data_Time.png;7 Settings/7-1-6 Settings-Data_Time.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6 Settings-Data_Time;Settings: date / time / weekday — 7-1-6 Settings-Data_Time
+7_1_6_1_Settings_Data_Time_inputing_monday;7-1-6-1 Settings-Data_Time-inputing-monday.png;7 Settings/7-1-6-1 Settings-Data_Time-inputing-monday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-1 Settings-Data_Time-inputing-monday;Settings: date / time / weekday — 7-1-6-1 Settings-Data_Time-inputing-monday
+7_1_6_2_Settings_Data_Time_inputing_tuesday;7-1-6-2 Settings-Data_Time-inputing-tuesday.png;7 Settings/7-1-6-2 Settings-Data_Time-inputing-tuesday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-2 Settings-Data_Time-inputing-tuesday;Settings: date / time / weekday — 7-1-6-2 Settings-Data_Time-inputing-tuesday
+7_1_6_3_Settings_Data_Time_inputing_wesnesday;7-1-6-3 Settings-Data_Time-inputing-wesnesday.png;7 Settings/7-1-6-3 Settings-Data_Time-inputing-wesnesday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-3 Settings-Data_Time-inputing-wesnesday;Settings: date / time / weekday — 7-1-6-3 Settings-Data_Time-inputing-wesnesday
+7_1_6_4_Settings_Data_Time_inputing_thursday;7-1-6-4 Settings-Data_Time-inputing-thursday.png;7 Settings/7-1-6-4 Settings-Data_Time-inputing-thursday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-4 Settings-Data_Time-inputing-thursday;Settings: date / time / weekday — 7-1-6-4 Settings-Data_Time-inputing-thursday
+7_1_6_5_Settings_Data_Time_inputing_friday;7-1-6-5 Settings-Data_Time-inputing-friday.png;7 Settings/7-1-6-5 Settings-Data_Time-inputing-friday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-5 Settings-Data_Time-inputing-friday;Settings: date / time / weekday — 7-1-6-5 Settings-Data_Time-inputing-friday
+7_1_6_6_Settings_Data_Time_inputing_saturday;7-1-6-6 Settings-Data_Time-inputing-saturday.png;7 Settings/7-1-6-6 Settings-Data_Time-inputing-saturday.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-6 Settings-Data_Time-inputing-saturday;Settings: date / time / weekday — 7-1-6-6 Settings-Data_Time-inputing-saturday
+7_1_6_7_Settings_Data_Time_inputing_Copy_Copy_Copy_Copy_Copy_Copy;7-1-6-7 Settings-Data_Time-inputing Copy Copy Copy Copy Copy Copy.png;7 Settings/7-1-6-7 Settings-Data_Time-inputing Copy Copy Copy Copy Copy Copy.png;7 Settings;S_TIME;settings;settings;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройки: дата / время / день недели — 7-1-6-7 Settings-Data_Time-inputing Copy Copy Copy Copy Copy Copy;Settings: date / time / weekday — 7-1-6-7 Settings-Data_Time-inputing Copy Copy Copy Copy Copy Copy
+7_1_7_Settings_Calibration__U03bb;7-1-7 Settings-Calibration_#U03bb.png;7 Settings/7-1-7 Settings-Calibration_#U03bb.png;7 Settings;S_CAL;settings;settings;Файлы и сервис;Files and service;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";Настройки: калибровка λ / процесс / успех / ошибка — 7-1-7 Settings-Calibration_#U03bb;Settings: λ calibration / process / success / error — 7-1-7 Settings-Calibration_#U03bb
+7_1_7_1_Settings_Calibration__U03bb_process;7-1-7-1 Settings-Calibration_#U03bb-process.png;7 Settings/7-1-7-1 Settings-Calibration_#U03bb-process.png;7 Settings;S_CAL;settings;settings;Файлы и сервис;Files and service;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";Настройки: калибровка λ / процесс / успех / ошибка — 7-1-7-1 Settings-Calibration_#U03bb-process;Settings: λ calibration / process / success / error — 7-1-7-1 Settings-Calibration_#U03bb-process
+7_1_7_2_Settings_Calibration__U03bb_success;7-1-7-2 Settings-Calibration_#U03bb-success.png;7 Settings/7-1-7-2 Settings-Calibration_#U03bb-success.png;7 Settings;S_CAL;settings;settings;Файлы и сервис;Files and service;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";Настройки: калибровка λ / процесс / успех / ошибка — 7-1-7-2 Settings-Calibration_#U03bb-success;Settings: λ calibration / process / success / error — 7-1-7-2 Settings-Calibration_#U03bb-success
+7_1_7_3_Settings_Calibration__U03bb_mistake;7-1-7-3 Settings-Calibration_#U03bb-mistake.png;7 Settings/7-1-7-3 Settings-Calibration_#U03bb-mistake.png;7 Settings;S_CAL;settings;settings;Файлы и сервис;Files and service;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";Настройки: калибровка λ / процесс / успех / ошибка — 7-1-7-3 Settings-Calibration_#U03bb-mistake;Settings: λ calibration / process / success / error — 7-1-7-3 Settings-Calibration_#U03bb-mistake
+7_1_8_Settings_System_Default;7-1-8 Settings-System_Default.png;7 Settings/7-1-8 Settings-System_Default.png;7 Settings;S_DEFAULT;settings;settings;Файлы и сервис;Files and service;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";Настройки: заводские настройки / подтвердить / отменить — 7-1-8 Settings-System_Default;Settings: factory settings / confirm / cancel — 7-1-8 Settings-System_Default
+7_1_8_1_Settings_System_Default_yes;7-1-8-1 Settings-System_Default_yes.png;7 Settings/7-1-8-1 Settings-System_Default_yes.png;7 Settings;S_DEFAULT;settings;settings;Файлы и сервис;Files and service;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";Настройки: заводские настройки / подтвердить / отменить — 7-1-8-1 Settings-System_Default_yes;Settings: factory settings / confirm / cancel — 7-1-8-1 Settings-System_Default_yes
+7_1_8_2_Settings_System_Default_yes_Copy;7-1-8-2 Settings-System_Default_yes Copy.png;7 Settings/7-1-8-2 Settings-System_Default_yes Copy.png;7 Settings;S_DEFAULT;settings;settings;Файлы и сервис;Files and service;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";Настройки: заводские настройки / подтвердить / отменить — 7-1-8-2 Settings-System_Default_yes Copy;Settings: factory settings / confirm / cancel — 7-1-8-2 Settings-System_Default_yes Copy
+7_1_9_Settings_About_system;7-1-9 Settings-About_system.png;7 Settings/7-1-9 Settings-About_system.png;7 Settings;S_ABOUT;settings;settings;Файлы и сервис;Files and service;Настройки: о системе;Settings: about system;Настройки: о системе — 7-1-9 Settings-About_system;Settings: about system — 7-1-9 Settings-About_system
+7_1_9_1_Settings_About_system;7-1-9-1 Settings-About_system.png;7 Settings/7-1-9-1 Settings-About_system.png;7 Settings;S_ABOUT;settings;settings;Файлы и сервис;Files and service;Настройки: о системе;Settings: about system;Настройки: о системе — 7-1-9-1 Settings-About_system;Settings: about system — 7-1-9-1 Settings-About_system
+8_1_File_group_Photometry;8-1 File_group-Photometry.png;8 Files/8-1 File_group-Photometry.png;8 Files;F_PH_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";Файлы: фотометрия / Mn / water … — 8-1 File_group-Photometry;Files: photometry / Mn / water … — 8-1 File_group-Photometry
+8_1_1_File_group_Photometry_Mn_select;8-1-1 File_group-Photometry-Mn-select.png;8 Files/8-1-1 File_group-Photometry-Mn-select.png;8 Files;F_PH_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";Файлы: фотометрия / Mn / water … — 8-1-1 File_group-Photometry-Mn-select;Files: photometry / Mn / water … — 8-1-1 File_group-Photometry-Mn-select
+8_1_1_1_File_Photometry_Mn_open;8-1-1-1 File_Photometry_Mn_open.png;8 Files/8-1-1-1 File_Photometry_Mn_open.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-1 File_Photometry_Mn_open;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-1 File_Photometry_Mn_open
+8_1_1_2_File_Photometry_Mn_rename;8-1-1-2 File_Photometry_Mn_rename.png;8 Files/8-1-1-2 File_Photometry_Mn_rename.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-2 File_Photometry_Mn_rename;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-2 File_Photometry_Mn_rename
+8_1_1_2_1_File_Photometry_Mn_renaiming;8-1-1-2-1 File_Photometry_Mn_renaiming.png;8 Files/8-1-1-2-1 File_Photometry_Mn_renaiming.png;8 Files;F_PH_RENAME;files;files;Файлы и сервис;Files and service;Файл фотометрии: переименование;Photometry file: rename;Файл фотометрии: переименование — 8-1-1-2-1 File_Photometry_Mn_renaiming;Photometry file: rename — 8-1-1-2-1 File_Photometry_Mn_renaiming
+8_1_1_2_2_File_Photometry_Mn_renaimed;8-1-1-2-2 File_Photometry_Mn_renaimed.png;8 Files/8-1-1-2-2 File_Photometry_Mn_renaimed.png;8 Files;F_PH_RENAME;files;files;Файлы и сервис;Files and service;Файл фотометрии: переименование;Photometry file: rename;Файл фотометрии: переименование — 8-1-1-2-2 File_Photometry_Mn_renaimed;Photometry file: rename — 8-1-1-2-2 File_Photometry_Mn_renaimed
+8_1_1_3_File_Photometry_Mn_delete;8-1-1-3 File_Photometry_Mn_delete.png;8 Files/8-1-1-3 File_Photometry_Mn_delete.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-3 File_Photometry_Mn_delete;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-3 File_Photometry_Mn_delete
+8_1_1_3_1_File_Photometry_Mn_deleting_No;8-1-1-3-1 File_Photometry_Mn_deleting-No.png;8 Files/8-1-1-3-1 File_Photometry_Mn_deleting-No.png;8 Files;F_PH_DELETE;files;files;Файлы и сервис;Files and service;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";Файл фотометрии: удалить? / да / нет — 8-1-1-3-1 File_Photometry_Mn_deleting-No;Photometry file: delete? / yes / no — 8-1-1-3-1 File_Photometry_Mn_deleting-No
+8_1_1_3_2_File_Photometry_Mn_deleting_Yes;8-1-1-3-2 File_Photometry_Mn_deleting-Yes.png;8 Files/8-1-1-3-2 File_Photometry_Mn_deleting-Yes.png;8 Files;F_PH_DELETE;files;files;Файлы и сервис;Files and service;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";Файл фотометрии: удалить? / да / нет — 8-1-1-3-2 File_Photometry_Mn_deleting-Yes;Photometry file: delete? / yes / no — 8-1-1-3-2 File_Photometry_Mn_deleting-Yes
+8_1_1_4_File_Photometry_Mn_export_USB_Copy;8-1-1-4 File_Photometry_Mn_export-USB Copy.png;8 Files/8-1-1-4 File_Photometry_Mn_export-USB Copy.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-4 File_Photometry_Mn_export-USB Copy;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-4 File_Photometry_Mn_export-USB Copy
+8_1_1_5_File_Photometry_Mn_info;8-1-1-5 File_Photometry_Mn_info.png;8 Files/8-1-1-5 File_Photometry_Mn_info.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-5 File_Photometry_Mn_info;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-5 File_Photometry_Mn_info
+8_1_1_6_File_Photometry_Mn_import;8-1-1-6 File_Photometry_Mn_import.png;8 Files/8-1-1-6 File_Photometry_Mn_import.png;8 Files;F_PH_MENU;files;files;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Файл фотометрии: меню / открыть / переименовать / удалить / / экспорт USB / инфо / импорт — 8-1-1-6 File_Photometry_Mn_import;Photometry file: menu / open / rename / delete / / USB export / info / import — 8-1-1-6 File_Photometry_Mn_import
+8_1_1_edit_File_group_Photometry_Mn_select;8-1-1-edit File_group-Photometry-Mn-select.png;8 Files/8-1-1-edit File_group-Photometry-Mn-select.png;8 Files;F_PH_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";Файлы: фотометрия / Mn / water … — 8-1-1-edit File_group-Photometry-Mn-select;Files: photometry / Mn / water … — 8-1-1-edit File_group-Photometry-Mn-select
+8_1_2_File_group_Photometry_water_select;8-1-2 File_group-Photometry-water-select.png;8 Files/8-1-2 File_group-Photometry-water-select.png;8 Files;F_PH_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";Файлы: фотометрия / Mn / water … — 8-1-2 File_group-Photometry-water-select;Files: photometry / Mn / water … — 8-1-2 File_group-Photometry-water-select
+8_2_File_group_Quantitative_analysis;8-2 File_group-Quantitative_analysis.png;8 Files/8-2 File_group-Quantitative_analysis.png;8 Files;F_Q_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";Файлы: количественный анализ / кривые / результаты / коэффициенты — 8-2 File_group-Quantitative_analysis;Files: quantitative analysis / curves / results / coefficients — 8-2 File_group-Quantitative_analysis
+8_2_1_File_group_Quantitative_analysis_curves;8-2-1 File_group-Quantitative_analysis-curves.png;8 Files/8-2-1 File_group-Quantitative_analysis-curves.png;8 Files;F_Q_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";Файлы: количественный анализ / кривые / результаты / коэффициенты — 8-2-1 File_group-Quantitative_analysis-curves;Files: quantitative analysis / curves / results / coefficients — 8-2-1 File_group-Quantitative_analysis-curves
+8_2_2_File_group_Quantitative_analysis_results;8-2-2 File_group-Quantitative_analysis-results.png;8 Files/8-2-2 File_group-Quantitative_analysis-results.png;8 Files;F_Q_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";Файлы: количественный анализ / кривые / результаты / коэффициенты — 8-2-2 File_group-Quantitative_analysis-results;Files: quantitative analysis / curves / results / coefficients — 8-2-2 File_group-Quantitative_analysis-results
+8_2_3_File_group_Quantitative_analysis_coefficients;8-2-3 File_group-Quantitative_analysis-coefficients.png;8 Files/8-2-3 File_group-Quantitative_analysis-coefficients.png;8 Files;F_Q_GROUP;files;files;Файлы и сервис;Files and service;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";Файлы: количественный анализ / кривые / результаты / коэффициенты — 8-2-3 File_group-Quantitative_analysis-coefficients;Files: quantitative analysis / curves / results / coefficients — 8-2-3 File_group-Quantitative_analysis-coefficients
+8_3_File_group_Multiwavelength;8-3 File_group-Multiwavelength.png;8 Files/8-3 File_group-Multiwavelength.png;8 Files;F_MW_GROUP;files;files;Файлы и сервис;Files and service;Файлы: многоволновый режим;Files: multiwavelength mode;Файлы: многоволновый режим — 8-3 File_group-Multiwavelength;Files: multiwavelength mode — 8-3 File_group-Multiwavelength
+8_4_File_group_Kinetics;8-4 File_group-Kinetics.png;8 Files/8-4 File_group-Kinetics.png;8 Files;F_K_GROUP;files;files;Файлы и сервис;Files and service;Файлы: кинетика;Files: kinetics;Файлы: кинетика — 8-4 File_group-Kinetics;Files: kinetics — 8-4 File_group-Kinetics
+8_5_File_group_Corr__U03bb;8-5 File_group-Corr_#U03bb.png;8 Files/8-5 File_group-Corr_#U03bb.png;8 Files;F_CORR_GROUP;files;files;Файлы и сервис;Files and service;Файлы: коррекция λ;Files: λ correction;Файлы: коррекция λ — 8-5 File_group-Corr_#U03bb;Files: λ correction — 8-5 File_group-Corr_#U03bb
+8_Files_storage_navigator;8-Files-storage navigator.png;8 Files/8-Files-storage navigator.png;8 Files;F_ROOT;files;files;Файлы и сервис;Files and service;Файлы: навигатор носителей;Files: storage navigator;Файлы: навигатор носителей — 8-Files-storage navigator;Files: storage navigator — 8-Files-storage navigator
+PC_connected;PC connected.png;PC connected.png;.;AUX_PC_CONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: ПК подключен;External state: PC connected;Внешнее состояние: ПК подключен — PC connected;External state: PC connected — PC connected
+PC_disconnected;PC disconnected.png;PC disconnected.png;.;AUX_PC_DISCONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: ПК отключен;External state: PC disconnected;Внешнее состояние: ПК отключен — PC disconnected;External state: PC disconnected — PC disconnected
+Printer_connected;Printer connected.png;Printer connected.png;.;AUX_PRN_CONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: принтер подключен;External state: printer connected;Внешнее состояние: принтер подключен — Printer connected;External state: printer connected — Printer connected
+Printer_disconnected;Printer disconnected.png;Printer disconnected.png;.;AUX_PRN_DISCONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: принтер отключен;External state: printer disconnected;Внешнее состояние: принтер отключен — Printer disconnected;External state: printer disconnected — Printer disconnected
+Printer_not_connected;Printer not connected.png;Printer not connected.png;.;AUX_PRN_NOT_CONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: принтер не подключен;External state: printer not connected;Внешнее состояние: принтер не подключен — Printer not connected;External state: printer not connected — Printer not connected
+USB_storage_connected;USB-storage connected.png;USB-storage connected.png;.;AUX_USB_CONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: USB-носитель подключен;External state: USB storage connected;Внешнее состояние: USB-носитель подключен — USB-storage connected;External state: USB storage connected — USB-storage connected
+USB_storage_disconnected;USB-storage disconnected.png;USB-storage disconnected.png;.;AUX_USB_DISCONNECTED;aux;aux;Файлы и сервис;Files and service;Внешнее состояние: USB-носитель отключен;External state: USB storage disconnected;Внешнее состояние: USB-носитель отключен — USB-storage disconnected;External state: USB storage disconnected — USB-storage disconnected
+control_panel;control panel.png;control panel.png;.;AUX_PANEL;aux;aux;Файлы и сервис;Files and service;Панель управления;Control panel;Панель управления — control panel;Control panel — control panel

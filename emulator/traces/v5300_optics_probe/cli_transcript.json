@@ -1,0 +1,48 @@
+{
+  "firmware_sha256": "4922ba369b98fc968f2365a16921e4a7b51c011cb51fa1b0405d3a454c27cfb5",
+  "machine_reached_main_loop": true,
+  "command_input": "guest completed-line buffer after UART receive",
+  "reply_output": "emulated USART1 transmitted bytes",
+  "usart_input_probe": {
+    "command": "company\\r",
+    "reply": "",
+    "reply_hex": ""
+  },
+  "commands": [
+    {
+      "command": "connect",
+      "reply": "ok.\r\n>",
+      "reply_hex": "6f 6b 2e 0d 0a 3e"
+    },
+    {
+      "command": "getsn",
+      "reply": "SN26040011024\r\n>",
+      "reply_hex": "53 4e 32 36 30 34 30 30 31 31 30 32 34 0d 0a 3e"
+    },
+    {
+      "command": "getdark",
+      "reply": "10\r\n20\r\n40\r\n80\r\n160\r\n320\r\n640\r\n1280\r\n\r\n>",
+      "reply_hex": "31 30 0d 0a 32 30 0d 0a 34 30 0d 0a 38 30 0d 0a 31 36 30 0d 0a 33 32 30 0d 0a 36 34 30 0d 0a 31 32 38 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "ge",
+      "reply": "\r\n>",
+      "reply_hex": "0d 0a 3e"
+    },
+    {
+      "command": "resetdark",
+      "reply": "0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "rezero",
+      "reply": "0\r\n8\r\n\r\n>",
+      "reply_hex": "30 0d 0a 38 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "getsoftver",
+      "reply": "V1.0.16\r\n>",
+      "reply_hex": "56 31 2e 30 2e 31 36 0d 0a 3e"
+    }
+  ]
+}

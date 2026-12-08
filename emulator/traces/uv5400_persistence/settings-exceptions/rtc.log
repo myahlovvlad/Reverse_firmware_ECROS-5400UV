@@ -1,0 +1,78 @@
+before
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x40002818
+
+0x00000000
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+before
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x4000281c
+
+0x0000A924
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+after cancellation
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x40002818
+
+0x00000000
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+after cancellation
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x4000281c
+
+0x0000A92B
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+after confirmation
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x40002818
+
+0x000030E9
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+
+after confirmation
+
+
+(ecros_5400uv) 
+
+(ecros_5400uv) sysbus ReadDoubleWord 0x4000281c
+
+0x00001EB2
+
+(ecros_5400uv) 
+
+(ecros_5400uv) echo "RENODE_ACTION_COMPLETE"
+

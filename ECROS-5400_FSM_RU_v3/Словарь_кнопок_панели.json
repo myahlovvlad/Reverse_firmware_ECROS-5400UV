@@ -1,0 +1,117 @@
+[
+  {
+    "EN": "FILE",
+    "RU": "ФАЙЛ",
+    "Gloss": "FILE"
+  },
+  {
+    "EN": "CLEAR",
+    "RU": "ОЧИСТИТЬ",
+    "Gloss": "CLEAR"
+  },
+  {
+    "EN": "PRINT",
+    "RU": "ПЕЧАТЬ",
+    "Gloss": "PRINT"
+  },
+  {
+    "EN": "PARAMETER",
+    "RU": "ПАРАМЕТР",
+    "Gloss": "PARAMETER"
+  },
+  {
+    "EN": "SET λ",
+    "RU": "λ",
+    "Gloss": "SET λ"
+  },
+  {
+    "EN": "ZERO",
+    "RU": "НОЛЬ",
+    "Gloss": "ZERO"
+  },
+  {
+    "EN": "START/STOP",
+    "RU": "СТАРТ/СТОП",
+    "Gloss": "START/STOP"
+  },
+  {
+    "EN": "ENTER",
+    "RU": "ВВОД",
+    "Gloss": "ENTER"
+  },
+  {
+    "EN": "ESC",
+    "RU": "ВЫХОД",
+    "Gloss": "ESC"
+  },
+  {
+    "EN": "1",
+    "RU": "1",
+    "Gloss": "1"
+  },
+  {
+    "EN": "2 ABC",
+    "RU": "2 ABC",
+    "Gloss": "2 ABC"
+  },
+  {
+    "EN": "3 DEF",
+    "RU": "3 DEF",
+    "Gloss": "3 DEF"
+  },
+  {
+    "EN": "4 GHI",
+    "RU": "4 GHI",
+    "Gloss": "4 GHI"
+  },
+  {
+    "EN": "5 JKL",
+    "RU": "5 JKL",
+    "Gloss": "5 JKL"
+  },
+  {
+    "EN": "6 MNO",
+    "RU": "6 MNO",
+    "Gloss": "6 MNO"
+  },
+  {
+    "EN": "7 PQRS",
+    "RU": "7 PQRS",
+    "Gloss": "7 PQRS"
+  },
+  {
+    "EN": "8 TUV",
+    "RU": "8 TUV",
+    "Gloss": "8 TUV"
+  },
+  {
+    "EN": "9 WXYZ",
+    "RU": "9 WXYZ",
+    "Gloss": "9 WXYZ"
+  },
+  {
+    "EN": "0",
+    "RU": "0",
+    "Gloss": "0"
+  },
+  {
+    "EN": "↑",
+    "RU": "↑",
+    "Gloss": "↑"
+  },
+  {
+    "EN": "↓",
+    "RU": "↓",
+    "Gloss": "↓"
+  },
+  {
+    "EN": ".",
+    "RU": ".",
+    "Gloss": "."
+  },
+  {
+    "EN": "-",
+    "RU": "-",
+    "Gloss": "-"
+  }
+]

@@ -1,0 +1,64 @@
+16:13:54.0381 [INFO] Loaded monitor commands from: C:\Program Files\Renode\scripts/monitor.py
+Renode, version 1.16.0 (20ad06d9-202508030343)
+
+(monitor) include @C:/Users/Miakhlov/AppData/Local/Temp/ecros-v5300-k5dwna7c/probe.resc;  quit
+16:13:54.1011 [INFO] Including script: C:\Users\Miakhlov\AppData\Local\Temp\ecros-v5300-k5dwna7c\probe.resc
+16:13:54.1322 [INFO] System bus created.
+16:13:55.4308 [INFO] sysbus: Loading block of 36840 bytes length at 0x8000000.
+ORIGINAL RESET VECTOR
+0x20002000
+0x080051C9
+16:13:56.0278 [INFO] cpu: Setting initial values: PC = 0x80051C9, SP = 0x20002000.
+16:13:56.0318 [INFO] ecros_5300vi: Machine started.
+16:13:56.0878 [INFO] cpu: V5300_REACHED_RESET
+16:13:56.0928 [INFO] cpu: V5300_REACHED_APPLICATION
+16:13:56.2245 [WARNING] gpioPortC: Unhandled write to offset 0x4. Unhandled bits: [13] when writing value 0x2000. Tags: OT13 (0x1).
+16:13:56.2285 [WARNING] gpioPortC: Unhandled write to offset 0x4. Unhandled bits: [14] when writing value 0x4000. Tags: OT14 (0x1).
+16:13:56.2285 [WARNING] gpioPortC: Unhandled write to offset 0x4. Unhandled bits: [15] when writing value 0x8000. Tags: OT15 (0x1).
+16:13:56.2295 [WARNING] gpioPortA: Unhandled write to offset 0x4. Unhandled bits: [1] when writing value 0x2. Tags: OT1 (0x1).
+16:13:56.2415 [WARNING] usart1: Unhandled write to offset 0x8. Unhandled bits: [0] when writing value 0x1. Tags: EIE (0x1).
+16:13:56.2425 [WARNING] usart1: Unhandled write to offset 0x20. Unhandled bits: [4] when writing value 0x10. Tags: IDLECF (0x1).
+16:13:56.2425 [WARNING] usart1: Unhandled write to offset 0x0. Unhandled bits: [4] when writing value 0x1D. Tags: IDLEIE (0x1).
+16:13:56.3765 [INFO] ecros_5300vi: Machine paused.
+PC AFTER VIRTUAL 30 MS
+0x80052bc
+SP AFTER VIRTUAL 30 MS
+0x20001fd0
+FIRST INITIALIZED RAM WORD
+0x02DC6C00
+16:13:56.3945 [INFO] ecros_5300vi: Machine resumed.
+16:13:58.1329 [INFO] cpu: V5300_REACHED_MAIN_LOOP
+16:14:02.5785 [INFO] ecros_5300vi: Machine paused.
+0x8004296
+16:14:02.6425 [INFO] ecros_5300vi: Machine resumed.
+16:14:03.1693 [INFO] ecros_5300vi: Machine paused.
+16:14:03.4338 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.4971 [INFO] ecros_5300vi: Machine paused.
+16:14:04.5021 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.6543 [INFO] ecros_5300vi: Machine paused.
+16:14:04.6593 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.7313 [INFO] ecros_5300vi: Machine paused.
+16:14:04.7363 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.8133 [INFO] ecros_5300vi: Machine paused.
+16:14:04.8193 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.8893 [INFO] ecros_5300vi: Machine paused.
+16:14:04.8983 [INFO] ecros_5300vi: Machine resumed.
+16:14:04.9703 [INFO] ecros_5300vi: Machine paused.
+16:14:04.9763 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.0553 [INFO] ecros_5300vi: Machine paused.
+16:14:05.0623 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.1383 [INFO] ecros_5300vi: Machine paused.
+16:14:05.1423 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.2145 [INFO] ecros_5300vi: Machine paused.
+16:14:05.2190 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.2920 [INFO] ecros_5300vi: Machine paused.
+16:14:05.2960 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.3680 [INFO] ecros_5300vi: Machine paused.
+16:14:05.3760 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.4477 [INFO] ecros_5300vi: Machine paused.
+16:14:05.4527 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.5287 [INFO] ecros_5300vi: Machine paused.
+16:14:05.5347 [INFO] ecros_5300vi: Machine resumed.
+16:14:05.6087 [INFO] ecros_5300vi: Machine paused.
+Renode is quitting
+16:14:05.6277 [INFO] ecros_5300vi: Disposed.

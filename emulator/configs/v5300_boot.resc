@@ -1,0 +1,18 @@
+mach create "ecros_5300vi"
+machine LoadPlatformDescription @emulator/configs/stm32f030c8_clock_model.repl
+sysbus LoadHEX @source_firmware/V5300.v1.0.16.hex
+echo "ORIGINAL RESET VECTOR"
+sysbus ReadDoubleWord 0x0
+sysbus ReadDoubleWord 0x4
+cpu AddHook 0x080051C8 "cpu.InfoLog('V5300_REACHED_RESET')"
+cpu AddHook 0x08005200 "cpu.InfoLog('V5300_UNEXPECTED_LITERAL_EXECUTION')"
+cpu AddHook 0x08004E34 "cpu.InfoLog('V5300_REACHED_APPLICATION')"
+cpu AddHook 0x08004E5A "cpu.InfoLog('V5300_REACHED_MAIN_LOOP'); cpu.RemoveHooksAt(0x08004E5A)"
+cpu AddHook 0x08004EA6 "cpu.InfoLog('V5300_HARDFAULT_HANDLER')"
+emulation RunFor "0.03"
+echo "PC AFTER VIRTUAL 30 MS"
+cpu PC
+echo "SP AFTER VIRTUAL 30 MS"
+cpu GetRegister 13
+echo "FIRST INITIALIZED RAM WORD"
+sysbus ReadDoubleWord 0x20000000

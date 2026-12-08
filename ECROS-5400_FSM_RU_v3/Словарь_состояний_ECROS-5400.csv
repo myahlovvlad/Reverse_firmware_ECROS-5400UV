@@ -1,0 +1,207 @@
+﻿state_id;cluster_ru;cluster_en;mode;stage_code;macrostage_ru;macrostage_en;title_ru;title_en;desc_ru;desc_en;image_count;buttons_ru
+START;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;Включение прибора;Power on;Исходная точка запуска прибора.;Initial power-on state.;0;
+DIAG_FILTER;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";Проверка блока фильтров при запуске.;Filter unit check during startup.;3;
+DIAG_LAMPS;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";Общая проверка ламп.;General lamp check.;3;
+DIAG_DETECTOR;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";Проверка детектора при старте.;Detector check at startup.;3;
+DIAG_W;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";Проверка вольфрамовой лампы.;Tungsten lamp check.;3;
+DIAG_D2;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";Проверка дейтериевой лампы.;Deuterium lamp check.;3;
+DIAG_WL;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";Проверка / калибровка длины волны при старте.;Wavelength check / calibration during startup.;3;
+DIAG_SYSTEM;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";Проверка системных подсистем.;System subsystem check.;3;
+DIAG_DARK;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";Проверка темнового тока.;Dark current check.;3;
+WARM;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;Прогрев;Warm-up;Экран прогрева прибора.;Instrument warm-up screen.;1;
+WAIT;Запуск и главное меню;Startup and main menu;startup;S0;Служебный процесс;Service process;Ожидание завершения запуска;Waiting for startup completion;Ожидание перехода в главное меню.;Waiting before entering the main menu.;1;
+MAIN;Запуск и главное меню;Startup and main menu;main;S0;Служебный процесс;Service process;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";Главное меню с выбором режима.;Main menu for mode selection.;5;↑, ↓, ВВОД
+P_MAIN;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";Основной экран режима фотометрии.;Main photometry screen.;5;НОЛЬ, λ, ПАРАМЕТР, СТАРТ/СТОП, ФАЙЛ, ПЕЧАТЬ, ВЫХОД
+P_ZERO;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";Экран и подэтапы обнуления.;Zeroing screen and substeps.;7;НОЛЬ, ВЫХОД
+P_WL;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;Фотометрия: ввод λ;Photometry: λ input;Ввод длины волны.;Wavelength input.;2;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+P_MODE;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";Выбор измеряемой величины.;Selection of measured quantity.;6;↑, ↓, ВВОД, ВЫХОД
+P_GAIN;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: ввод Gain
+(для режима E)";"Photometry: Gain input
+(for E mode)";Ввод коэффициента Gain для режима E.;Gain coefficient input for E mode.;0;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+P_PAR;Фотометрия;Photometry;photometry;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";Настройка числа параллельных измерений.;Set number of parallel measurements.;7;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, ВВОД, ВЫХОД
+P_MEAS;Фотометрия;Photometry;photometry;S2;2. Выполнение измерений;2. Measurement execution;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";Последовательное выполнение параллельных измерений.;Sequential execution of parallel measurements.;13;СТАРТ/СТОП, ↑, ↓, ВВОД, ФАЙЛ, ПЕЧАТЬ, ВЫХОД
+P_ROW;Фотометрия;Photometry;photometry;S3;3. Просмотр результатов измерений;3. Measurement result review;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";Действия над выбранной записью результата.;Actions for a selected result record.;4;↑, ↓, ВВОД, ОЧИСТИТЬ, ВЫХОД
+P_SAVE;Фотометрия;Photometry;photometry;S4;4. Сохранение результатов;4. Result saving;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";Подтверждение сохранения.;Save confirmation.;2;↑, ↓, ВВОД, ВЫХОД
+P_STORE;Фотометрия;Photometry;photometry;S4;4. Сохранение результатов;4. Result saving;"Фотометрия: место сохранения
+память / USB";"Photometry: storage location
+memory / USB";Выбор места сохранения.;Choose storage location.;2;↑, ↓, ВВОД, ВЫХОД
+P_NAME;Фотометрия;Photometry;photometry;S4;4. Сохранение результатов;4. Result saving;Фотометрия: имя файла;Photometry: file name;Ввод имени файла.;File name input.;2;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+P_PRINT;Фотометрия;Photometry;photometry;S4;4. Сохранение результатов;4. Result saving;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";Подтверждение печати.;Print confirmation.;2;↑, ↓, ВВОД, ВЫХОД
+Q_MENU;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";Выбор ветви количественного анализа.;Selection of a quantitative-analysis branch.;2;↑, ↓, ВВОД, ВЫХОД
+Q_CURVES;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";Выбор: создать новую кривую или загрузить существующую.;Choose to create a new curve or load an existing one.;3;↑, ↓, ВВОД, ВЫХОД
+Q_NEW_WL;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: λ;New curve: λ;Задание длины волны.;Set wavelength.;3;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+Q_NEW_CUV;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: длина кюветы;New curve: cuvette path length;Ввод длины кюветы.;Enter cuvette path length.;3;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+Q_NEW_VAL;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";Выбор измеряемой величины.;Choose the measured quantity.;3;↑, ↓, ВВОД, ВЫХОД
+Q_STD_CFG;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";Конфигурирование числа стандартов, параллелей, единиц и разведения.;Configure standards, parallels, units and dilution.;37;↑, ↓, 0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, ВВОД, ВЫХОД
+Q_REG_CFG;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Новая кривая: расчёт графика
+тип регрессии / функция
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+разведение";"New curve: graph calculation
+regression type / function
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+dilution";Настройки регрессии и функции градуировки.;Regression and calibration-function settings.;0;↑, ↓, 0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+Q_ZERO;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Новая кривая: обнуление;New curve: blanking / zeroing;Обнуление перед измерением стандартов.;Zeroing before measuring standards.;1;НОЛЬ, ВЫХОД
+Q_STD_LOOP;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S2;2. Выполнение измерений;2. Measurement execution;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";Последовательное измерение стандартов и параллелей.;Sequential measurement of standards and parallels.;12;СТАРТ/СТОП, ВВОД, ФАЙЛ, ПЕЧАТЬ, ВЫХОД
+Q_GRAPH;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S3;3. Просмотр результатов измерений;3. Measurement result review;Новая кривая: график градуировки;New curve: calibration plot;Просмотр построенной градуировочной кривой.;View the generated calibration curve.;2;ФАЙЛ, ПЕЧАТЬ, ВВОД, ВЫХОД
+Q_SAVE_CURVE;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S4;4. Сохранение результатов;4. Result saving;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";Сохранение новой кривой.;Save the new curve.;6;↑, ↓, ВВОД, ВЫХОД
+Q_LOAD;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Градуировочные кривые: загрузка файла;Calibration curves: load file;Выбор сохранённой кривой.;Select a saved curve.;2;↑, ↓, ВВОД, ВЫХОД
+Q_LOAD_GRAPH;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S3;3. Просмотр результатов измерений;3. Measurement result review;Загруженная кривая: просмотр графика;Loaded curve: plot view;Просмотр загруженной кривой.;View a loaded curve.;0;ВВОД, ВЫХОД
+Q_ANALYSIS_PARAM;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";Параметры анализа по готовой кривой.;Parameters for analysis using an existing curve.;3;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, ВВОД, ВЫХОД
+Q_ANALYSIS_ZERO;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Анализ по кривой: обнуление;Curve-based analysis: blanking / zeroing;Обнуление перед анализом проб.;Zeroing before sample analysis.;1;НОЛЬ, ВЫХОД
+Q_ANALYSIS_LOOP;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S2;2. Выполнение измерений;2. Measurement execution;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";Измерение исследуемой пробы.;Sample measurement.;2;СТАРТ/СТОП, ВВОД, ФАЙЛ, ПЕЧАТЬ, ВЫХОД
+Q_ANALYSIS_RES;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S3;3. Просмотр результатов измерений;3. Measurement result review;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;Просмотр результата и статистики.;View result and statistics.;4;ФАЙЛ, ПЕЧАТЬ, ВЫХОД
+Q_SAVE_RES;Количественный анализ — кривые;Quantitative analysis — curves;quantitative;S4;4. Сохранение результатов;4. Result saving;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";Сохранение результата анализа.;Save the analysis result.;6;↑, ↓, ВВОД, ВЫХОД
+QC_MENU;Количественный анализ — коэффициенты;Quantitative analysis — coefficients;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: новая / загрузить;Coefficients: new / load;Выбор создания или загрузки коэффициентов.;Choose to create or load coefficients.;18;↑, ↓, ВВОД, ВЫХОД
+QC_NEW_CFG;Количественный анализ — коэффициенты;Quantitative analysis — coefficients;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Коэффициенты: настройки
+тип регрессии
+режим A / %T
+λ";"Coefficients: settings
+regression type
+mode A / %T
+λ";Настройки метода с коэффициентами.;Coefficient-method settings.;0;↑, ↓, 0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+QC_INPUT;Количественный анализ — коэффициенты;Quantitative analysis — coefficients;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Коэффициенты: ввод K, B
+(и связанных коэффициентов)";"Coefficients: enter K, B
+(and related coefficients)";Ввод коэффициентов пересчёта.;Input conversion coefficients.;0;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+QC_PAR;Количественный анализ — коэффициенты;Quantitative analysis — coefficients;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Коэффициенты: число параллелей
+n = 1…6
+пример: n = 3";"Coefficients: number of parallels
+n = 1…6
+example: n = 3";Настройка параллельных измерений для метода с коэффициентами.;Parallel measurement setup for the coefficient method.;0;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, ВВОД, ВЫХОД
+QC_LOAD;Количественный анализ — коэффициенты;Quantitative analysis — coefficients;quantitative;S1;1. Определение параметров измерения;1. Measurement parameter definition;Коэффициенты: загрузка файла;Coefficients: load file;Выбор файла коэффициентов.;Select coefficient file.;1;↑, ↓, ВВОД, ВЫХОД
+MW_MODE;Многоволновый режим;Multiwavelength mode;multiwavelength;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";Выбор измеряемой величины.;Choose measured quantity.;4;↑, ↓, ВВОД, ВЫХОД
+MW_NUM;Многоволновый режим;Multiwavelength mode;multiwavelength;S1;1. Определение параметров измерения;1. Measurement parameter definition;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";Задание числа длин волн.;Set number of wavelengths.;9;0, 1, 2 ABC, 3 DEF, 4 GHI, ВВОД, ВЫХОД
+MW_WL;Многоволновый режим;Multiwavelength mode;multiwavelength;S1;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: ввод λ1…λp;Multiwavelength mode: enter λ1…λp;Ввод списка длин волн.;Enter list of wavelengths.;0;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+MW_NEXT;Многоволновый режим;Multiwavelength mode;multiwavelength;S1;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: подтверждение параметров;Multiwavelength mode: confirm parameters;Итоговое подтверждение параметров.;Final parameter confirmation.;1;ВВОД, ВЫХОД
+MW_ZERO;Многоволновый режим;Multiwavelength mode;multiwavelength;S1;1. Определение параметров измерения;1. Measurement parameter definition;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;Обнуление по заданным длинам волн.;Zeroing at the specified wavelengths.;7;НОЛЬ, ВЫХОД
+MW_MEAS;Многоволновый режим;Multiwavelength mode;multiwavelength;S2;2. Выполнение измерений;2. Measurement execution;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";Измерения на нескольких длинах волн.;Measurements at multiple wavelengths.;3;СТАРТ/СТОП, ВЫХОД
+K_MODE;Кинетика;Kinetics;kinetics;S1;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;Выбор режима кинетики.;Kinetics mode selection.;4;↑, ↓, ВВОД, ВЫХОД
+K_LAYERS;Кинетика;Kinetics;kinetics;S1;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;Задание границ шкалы.;Set display range bounds.;10;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+K_TIME;Кинетика;Kinetics;kinetics;S1;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: шаг и общее время;Kinetics: interval and total time;Настройка шага и общего времени.;Set interval and total time.;4;0, 1, 2 ABC, 3 DEF, 4 GHI, 5 JKL, 6 MNO, 7 PQRS, 8 TUV, 9 WXYZ, ., -, ВВОД, ВЫХОД
+K_NEXT;Кинетика;Kinetics;kinetics;S1;1. Определение параметров измерения;1. Measurement parameter definition;Кинетика: подтверждение параметров;Kinetics: confirm parameters;Подтверждение параметров перед измерением.;Confirm parameters before measurement.;1;ВВОД, ВЫХОД
+K_GRAPH;Кинетика;Kinetics;kinetics;S3;3. Просмотр результатов измерений;3. Measurement result review;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);Графическое представление кинетики.;Graphical kinetics view.;2;СТАРТ/СТОП, ВВОД, ПЕЧАТЬ, ВЫХОД
+K_TABLE;Кинетика;Kinetics;kinetics;S3;3. Просмотр результатов измерений;3. Measurement result review;Кинетика: таблица результатов;Kinetics: results table;Табличное представление результатов.;Tabular results view.;1;ВВОД, ПЕЧАТЬ, ВЫХОД
+S_DARK;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";Измерение и просмотр темнового тока.;Measure and view dark current.;9;
+S_W;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";Управление W-лампой.;W lamp control.;3;
+S_D2;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";Управление D2-лампой.;D2 lamp control.;3;
+S_FILES;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;Настройки: файловая система;Settings: file system;Переход к файловой системе.;Access file system.;2;
+S_CHANGE;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;Ввод длины волны смены ламп.;Input lamp-switching wavelength.;3;
+S_TIME;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;Настройки: дата / время / день недели;Settings: date / time / weekday;Настройка даты, времени и дня недели.;Set date, time and weekday.;8;
+S_CAL;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";Калибровка длины волны из меню настроек.;Wavelength calibration from settings.;4;
+S_DEFAULT;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";Сброс к заводским установкам.;Reset to factory settings.;3;
+S_ABOUT;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;Настройки: о системе;Settings: about system;Информация о системе.;System information.;2;
+S_MENU;Настройки;Settings;settings;SF;Файлы и сервис;Files and service;Настройки: список функций;Settings: function list;Меню настроек.;Settings menu.;0;↑, ↓, ВВОД, ВЫХОД
+F_ROOT;Файлы;Files;files;SF;Файлы и сервис;Files and service;Файлы: навигатор носителей;Files: storage navigator;Верхний уровень файлового менеджера.;Top-level file manager view.;1;↑, ↓, ВВОД, ВЫХОД
+F_PH_GROUP;Файлы;Files;files;SF;Файлы и сервис;Files and service;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";Группа файлов фотометрии.;Photometry file group.;4;
+F_PH_MENU;Файлы;Files;files;SF;Файлы и сервис;Files and service;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";Операции с файлом фотометрии.;Operations on a photometry file.;6;
+F_PH_RENAME;Файлы;Files;files;SF;Файлы и сервис;Files and service;Файл фотометрии: переименование;Photometry file: rename;Переименование файла.;Rename file.;2;
+F_PH_DELETE;Файлы;Files;files;SF;Файлы и сервис;Files and service;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";Подтверждение удаления файла.;File deletion confirmation.;2;
+F_Q_GROUP;Файлы;Files;files;SF;Файлы и сервис;Files and service;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";Группа файлов количественного анализа.;Quantitative-analysis file group.;4;
+F_MW_GROUP;Файлы;Files;files;SF;Файлы и сервис;Files and service;Файлы: многоволновый режим;Files: multiwavelength mode;Файлы многоволнового режима.;Multiwavelength mode files.;1;
+F_K_GROUP;Файлы;Files;files;SF;Файлы и сервис;Files and service;Файлы: кинетика;Files: kinetics;Файлы кинетики.;Kinetics files.;1;
+F_CORR_GROUP;Файлы;Files;files;SF;Файлы и сервис;Files and service;Файлы: коррекция λ;Files: λ correction;Файлы коррекции длины волны.;Wavelength-correction files.;1;
+AUX_PC_CONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: ПК подключен;External state: PC connected;Сервисный индикатор подключения ПК.;Service indicator: PC connected.;1;
+AUX_PC_DISCONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: ПК отключен;External state: PC disconnected;Сервисный индикатор отключения ПК.;Service indicator: PC disconnected.;1;
+AUX_PRN_CONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: принтер подключен;External state: printer connected;Индикатор подключения принтера.;Printer connected indicator.;1;
+AUX_PRN_DISCONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: принтер отключен;External state: printer disconnected;Индикатор отключения принтера.;Printer disconnected indicator.;1;
+AUX_PRN_NOT_CONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: принтер не подключен;External state: printer not connected;Индикатор отсутствия подключения принтера.;Indicator that printer is not connected.;1;
+AUX_USB_CONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: USB-носитель подключен;External state: USB storage connected;Индикатор подключения USB-носителя.;USB storage connected indicator.;1;
+AUX_USB_DISCONNECTED;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Внешнее состояние: USB-носитель отключен;External state: USB storage disconnected;Индикатор отключения USB-носителя.;USB storage disconnected indicator.;1;
+AUX_PANEL;Сервисные изображения и внешние состояния;Auxiliary images and external states;aux;SF;Файлы и сервис;Files and service;Панель управления;Control panel;Фотография русскоязычной панели управления.;Photo of the Russian-labeled control panel.;2;

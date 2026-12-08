@@ -1,0 +1,499 @@
+﻿source_id;source_title_ru;source_title_en;event_ru;event_en;target_id;target_title_ru;target_title_en;style
+START;Включение прибора;Power on;авто: запуск;auto: startup;DIAG_FILTER;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";direct
+DIAG_FILTER;"Диагностика фильтра
+процесс / успех / ошибка";"Filter diagnostics
+process / success / error";авто: этап 2;auto: step 2;DIAG_LAMPS;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";direct
+DIAG_LAMPS;"Диагностика ламп
+процесс / успех / ошибка";"Lamp diagnostics
+process / success / error";авто: этап 3;auto: step 3;DIAG_DETECTOR;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";direct
+DIAG_DETECTOR;"Диагностика детектора
+процесс / успех / ошибка";"Detector diagnostics
+process / success / error";авто: этап 4;auto: step 4;DIAG_W;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";direct
+DIAG_W;"Диагностика W-лампы
+процесс / успех / ошибка";"W lamp diagnostics
+process / success / error";авто: этап 5;auto: step 5;DIAG_D2;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";direct
+DIAG_D2;"Диагностика D2-лампы
+процесс / успех / ошибка";"D2 lamp diagnostics
+process / success / error";авто: этап 6;auto: step 6;DIAG_WL;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";direct
+DIAG_WL;"Диагностика / калибровка λ
+процесс / успех / ошибка";"λ diagnostics / calibration
+process / success / error";авто: этап 7;auto: step 7;DIAG_SYSTEM;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";direct
+DIAG_SYSTEM;"Диагностика системы
+процесс / успех / ошибка";"System diagnostics
+process / success / error";авто: этап 8;auto: step 8;DIAG_DARK;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";direct
+DIAG_DARK;"Диагностика тёмного тока
+процесс / успех / ошибка";"Dark current diagnostics
+process / success / error";авто: далее;auto: next;WARM;Прогрев;Warm-up;direct
+WARM;Прогрев;Warm-up;таймер: прогрев завершён;timer: warm-up complete;WAIT;Ожидание завершения запуска;Waiting for startup completion;direct
+WAIT;Ожидание завершения запуска;Waiting for startup completion;авто: вход в меню;auto: enter menu;MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ВВОД: Фотометрия;ВВОД (ENTER): Photometry;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ВВОД: Колич. анализ;ВВОД (ENTER): Quantitative;Q_MENU;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ВВОД: Многоволновый;ВВОД (ENTER): Multiwavelength;MW_MODE;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ВВОД: Кинетика;ВВОД (ENTER): Kinetics;K_MODE;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ВВОД: Настройки;ВВОД (ENTER): Settings;S_MENU;Настройки: список функций;Settings: function list;direct
+MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";ФАЙЛ;ФАЙЛ (FILE);F_ROOT;Файлы: навигатор носителей;Files: storage navigator;direct
+P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";НОЛЬ;НОЛЬ (ZERO);P_ZERO;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";direct
+P_ZERO;"Фотометрия: обнуление
+до / процесс / выполнено";"Photometry: blanking / zeroing
+before / process / done";авто: обнуление завершено;auto: zeroing complete;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";λ;λ (SET λ);P_WL;Фотометрия: ввод λ;Photometry: λ input;direct
+P_WL;Фотометрия: ввод λ;Photometry: λ input;ВВОД: принять λ;ВВОД (ENTER): accept λ;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";ПАРАМЕТР: режим;ПАРАМЕТР (PARAMETER): mode;P_MODE;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";direct
+P_MODE;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";ВВОД: режим E;ВВОД (ENTER): mode E;P_GAIN;"Фотометрия: ввод Gain
+(для режима E)";"Photometry: Gain input
+(for E mode)";inferred
+P_MODE;"Фотометрия: параметры режима
+A / %T / E";"Photometry: mode parameters
+A / %T / E";ВВОД: принять режим;ВВОД (ENTER): accept mode;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+P_GAIN;"Фотометрия: ввод Gain
+(для режима E)";"Photometry: Gain input
+(for E mode)";ВВОД: принять Gain;ВВОД (ENTER): accept Gain;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";ПАРАМЕТР: параллели;ПАРАМЕТР (PARAMETER): parallels;P_PAR;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";direct
+P_PAR;"Фотометрия: число параллельных измерений
+n = 1…6
+пример: n = 3";"Photometry: number of parallel measurements
+n = 1…6
+example: n = 3";ВВОД: принять n;ВВОД (ENTER): accept n;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";СТАРТ/СТОП;СТАРТ/СТОП (START/STOP);P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";direct
+P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";СТАРТ/СТОП: следующее измерение i+1;СТАРТ/СТОП (START/STOP): next measurement i+1;P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";loop
+P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";↑/↓, ВВОД: выбрать запись;UP/DOWN, ENTER: select record;P_ROW;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";inferred
+P_ROW;"Фотометрия: выбранная запись
+повторить / удалить / удалить всё";"Photometry: selected record
+re-measure / delete / delete all";ВВОД / ОЧИСТИТЬ: действие;ВВОД (ENTER)/ОЧИСТИТЬ (CLEAR): action;P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";return
+P_MEAS;"Фотометрия: цикл измерений
+i = 1…n
+пример показан для n = 3";"Photometry: measurement loop
+i = 1…n
+example shown for n = 3";ФАЙЛ;ФАЙЛ (FILE);P_SAVE;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";direct
+P_SAVE;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";ВВОД: да;ВВОД (ENTER): yes;P_STORE;"Фотометрия: место сохранения
+память / USB";"Photometry: storage location
+memory / USB";direct
+P_SAVE;"Фотометрия: сохранить результаты?
+да / нет";"Photometry: save results?
+yes / no";ВВОД: нет;ВВОД (ENTER): no;P_PRINT;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";inferred
+P_STORE;"Фотометрия: место сохранения
+память / USB";"Photometry: storage location
+memory / USB";ВВОД: память / USB;ВВОД (ENTER): memory / USB;P_NAME;Фотометрия: имя файла;Photometry: file name;direct
+P_NAME;Фотометрия: имя файла;Photometry: file name;ВВОД: имя принято;ВВОД (ENTER): file name accepted;P_PRINT;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";direct
+P_PRINT;"Фотометрия: печать?
+да / нет";"Photometry: print?
+yes / no";ПЕЧАТЬ / ВЫХОД: завершить;ПЕЧАТЬ (PRINT)/ВЫХОД (ESC): finish;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";return
+Q_MENU;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";ВВОД: Градуировочные кривые;ВВОД (ENTER): Calibration curves;Q_CURVES;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";direct
+Q_MENU;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";ВВОД: Коэффициенты;ВВОД (ENTER): Coefficients;QC_MENU;Коэффициенты: новая / загрузить;Coefficients: new / load;direct
+Q_CURVES;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";ВВОД: Новая;ВВОД (ENTER): New;Q_NEW_WL;Новая кривая: λ;New curve: λ;direct
+Q_CURVES;"Градуировочные кривые:
+новая / загрузить";"Calibration curves:
+new / load";ВВОД: Загрузить;ВВОД (ENTER): Load;Q_LOAD;Градуировочные кривые: загрузка файла;Calibration curves: load file;direct
+Q_NEW_WL;Новая кривая: λ;New curve: λ;ВВОД: далее;ВВОД (ENTER): next;Q_NEW_CUV;Новая кривая: длина кюветы;New curve: cuvette path length;direct
+Q_NEW_CUV;Новая кривая: длина кюветы;New curve: cuvette path length;ВВОД: далее;ВВОД (ENTER): next;Q_NEW_VAL;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";direct
+Q_NEW_VAL;"Новая кривая: измеряемая величина
+A / %T";"New curve: measured value
+A / %T";ВВОД: далее;ВВОД (ENTER): next;Q_STD_CFG;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";direct
+Q_STD_CFG;"Новая кривая: параметры стандартов
+число стандартов m = 1…8
+параллели n = 1…6
+пример: m = 4, n = 3
+единицы / разведение";"New curve: standard settings
+number of standards m = 1…8
+parallels n = 1…6
+example: m = 4, n = 3
+units / dilution";ВВОД: далее;ВВОД (ENTER): next;Q_REG_CFG;"Новая кривая: расчёт графика
+тип регрессии / функция
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+разведение";"New curve: graph calculation
+regression type / function
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+dilution";direct
+Q_REG_CFG;"Новая кривая: расчёт графика
+тип регрессии / функция
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+разведение";"New curve: graph calculation
+regression type / function
+A=f(C), C=f(A), %T=f(C), C=f(%T)
+dilution";ВВОД: далее;ВВОД (ENTER): next;Q_ZERO;Новая кривая: обнуление;New curve: blanking / zeroing;direct
+Q_ZERO;Новая кривая: обнуление;New curve: blanking / zeroing;авто: обнуление завершено;auto: zeroing complete;Q_STD_LOOP;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";direct
+Q_STD_LOOP;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";СТАРТ/СТОП: следующий стандарт / параллель;СТАРТ/СТОП (START/STOP): next standard / parallel;Q_STD_LOOP;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";loop
+Q_STD_LOOP;"Новая кривая: измерение стандартов
+для j = 1…m, k = 1…n
+пример: m = 4, n = 3";"New curve: standard measurement
+for j = 1…m, k = 1…n
+example: m = 4, n = 3";авто: все стандарты измерены;auto: all standards measured;Q_GRAPH;Новая кривая: график градуировки;New curve: calibration plot;direct
+Q_GRAPH;Новая кривая: график градуировки;New curve: calibration plot;ФАЙЛ;ФАЙЛ (FILE);Q_SAVE_CURVE;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";direct
+Q_GRAPH;Новая кривая: график градуировки;New curve: calibration plot;ВВОД: анализ по кривой;ВВОД (ENTER): analysis by curve;Q_ANALYSIS_PARAM;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";direct
+Q_SAVE_CURVE;"Новая кривая: сохранить?
+память / USB / имя файла";"New curve: save?
+memory / USB / file name";ВВОД: сохранить и продолжить;ВВОД (ENTER): save and continue;Q_ANALYSIS_PARAM;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";return
+Q_LOAD;Градуировочные кривые: загрузка файла;Calibration curves: load file;ВВОД: выбрать файл;ВВОД (ENTER): select file;Q_LOAD_GRAPH;Загруженная кривая: просмотр графика;Loaded curve: plot view;direct
+Q_LOAD_GRAPH;Загруженная кривая: просмотр графика;Loaded curve: plot view;ВВОД: перейти к анализу;ВВОД (ENTER): go to analysis;Q_ANALYSIS_PARAM;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";return
+Q_ANALYSIS_PARAM;"Анализ по кривой: параметры
+число параллелей n = 1…6
+пример: n = 3";"Curve-based analysis: parameters
+number of parallels n = 1…6
+example: n = 3";ВВОД: далее;ВВОД (ENTER): next;Q_ANALYSIS_ZERO;Анализ по кривой: обнуление;Curve-based analysis: blanking / zeroing;direct
+Q_ANALYSIS_ZERO;Анализ по кривой: обнуление;Curve-based analysis: blanking / zeroing;авто: обнуление завершено;auto: zeroing complete;Q_ANALYSIS_LOOP;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";direct
+Q_ANALYSIS_LOOP;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";СТАРТ/СТОП: следующее измерение i+1;СТАРТ/СТОП (START/STOP): next measurement i+1;Q_ANALYSIS_LOOP;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";loop
+Q_ANALYSIS_LOOP;"Анализ по кривой: измерение пробы
+i = 1…n
+пример: n = 3";"Curve-based analysis: sample measurement
+i = 1…n
+example: n = 3";авто: все n измерений выполнены;auto: all n measurements done;Q_ANALYSIS_RES;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;direct
+Q_ANALYSIS_RES;Анализ по кривой: результат / статистика;Curve-based analysis: result / statistics;ФАЙЛ;ФАЙЛ (FILE);Q_SAVE_RES;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";direct
+Q_SAVE_RES;"Анализ по кривой: сохранить результат?
+память / USB / имя файла";"Curve-based analysis: save result?
+memory / USB / file name";ВЫХОД: завершить;ВЫХОД (ESC): finish;Q_MENU;"Количественный анализ: выбор подрежима
+Градуировочные кривые / Коэффициенты";"Quantitative analysis: submode selection
+Calibration curves / Coefficients";return
+QC_MENU;Коэффициенты: новая / загрузить;Coefficients: new / load;ВВОД: Новая;ВВОД (ENTER): New;QC_NEW_CFG;"Коэффициенты: настройки
+тип регрессии
+режим A / %T
+λ";"Coefficients: settings
+regression type
+mode A / %T
+λ";direct
+QC_MENU;Коэффициенты: новая / загрузить;Coefficients: new / load;ВВОД: Загрузить;ВВОД (ENTER): Load;QC_LOAD;Коэффициенты: загрузка файла;Coefficients: load file;direct
+QC_NEW_CFG;"Коэффициенты: настройки
+тип регрессии
+режим A / %T
+λ";"Coefficients: settings
+regression type
+mode A / %T
+λ";ВВОД: далее;ВВОД (ENTER): next;QC_INPUT;"Коэффициенты: ввод K, B
+(и связанных коэффициентов)";"Coefficients: enter K, B
+(and related coefficients)";direct
+QC_INPUT;"Коэффициенты: ввод K, B
+(и связанных коэффициентов)";"Coefficients: enter K, B
+(and related coefficients)";ВВОД: коэффициенты введены;ВВОД (ENTER): coefficients entered;QC_PAR;"Коэффициенты: число параллелей
+n = 1…6
+пример: n = 3";"Coefficients: number of parallels
+n = 1…6
+example: n = 3";direct
+QC_PAR;"Коэффициенты: число параллелей
+n = 1…6
+пример: n = 3";"Coefficients: number of parallels
+n = 1…6
+example: n = 3";ВВОД: перейти к измерению;ВВОД (ENTER): go to measurement;Q_ANALYSIS_ZERO;Анализ по кривой: обнуление;Curve-based analysis: blanking / zeroing;inferred
+QC_LOAD;Коэффициенты: загрузка файла;Coefficients: load file;ВВОД: выбрать файл;ВВОД (ENTER): select file;QC_PAR;"Коэффициенты: число параллелей
+n = 1…6
+пример: n = 3";"Coefficients: number of parallels
+n = 1…6
+example: n = 3";inferred
+MW_MODE;"Многоволновый режим: выбор величины
+A / %T / E";"Multiwavelength mode: quantity selection
+A / %T / E";ВВОД: далее;ВВОД (ENTER): next;MW_NUM;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";direct
+MW_NUM;"Многоволновый режим: число длин волн
+p = 1…4
+пример: p = 4";"Multiwavelength mode: number of wavelengths
+p = 1…4
+example: p = 4";ВВОД: p принято;ВВОД (ENTER): p accepted;MW_WL;Многоволновый режим: ввод λ1…λp;Multiwavelength mode: enter λ1…λp;direct
+MW_WL;Многоволновый режим: ввод λ1…λp;Multiwavelength mode: enter λ1…λp;ВВОД: все λ введены;ВВОД (ENTER): all λ values entered;MW_NEXT;Многоволновый режим: подтверждение параметров;Multiwavelength mode: confirm parameters;direct
+MW_NEXT;Многоволновый режим: подтверждение параметров;Multiwavelength mode: confirm parameters;ВВОД: далее;ВВОД (ENTER): next;MW_ZERO;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;direct
+MW_ZERO;Многоволновый режим: обнуление по λ1…λp;Multiwavelength mode: blanking / zeroing for λ1…λp;авто: обнуление по λ1…λp;auto: zeroing for λ1…λp;MW_MEAS;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";direct
+MW_MEAS;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";СТАРТ/СТОП: следующая λ / следующее измерение;СТАРТ/СТОП (START/STOP): next λ / next measurement;MW_MEAS;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";loop
+MW_MEAS;"Многоволновый режим: измерение по λ1…λp
+пример: p = 4";"Multiwavelength mode: measurement at λ1…λp
+example: p = 4";ВЫХОД: завершить;ВЫХОД (ESC): finish;MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";return
+K_MODE;Кинетика: режим A / %T / E;Kinetics: mode A / %T / E;ВВОД: далее;ВВОД (ENTER): next;K_LAYERS;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;direct
+K_LAYERS;Кинетика: верхняя / нижняя границы;Kinetics: upper / lower bounds;ВВОД: далее;ВВОД (ENTER): next;K_TIME;Кинетика: шаг и общее время;Kinetics: interval and total time;direct
+K_TIME;Кинетика: шаг и общее время;Kinetics: interval and total time;ВВОД: далее;ВВОД (ENTER): next;K_NEXT;Кинетика: подтверждение параметров;Kinetics: confirm parameters;direct
+K_NEXT;Кинетика: подтверждение параметров;Kinetics: confirm parameters;СТАРТ/СТОП;СТАРТ/СТОП (START/STOP);K_GRAPH;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);direct
+K_GRAPH;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);ВВОД: таблица;ВВОД (ENTER): table;K_TABLE;Кинетика: таблица результатов;Kinetics: results table;direct
+K_TABLE;Кинетика: таблица результатов;Kinetics: results table;ВВОД: график;ВВОД (ENTER): plot;K_GRAPH;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);return
+K_GRAPH;Кинетика: график A=f(t) / %T=f(t);Kinetics: plot A=f(t) / %T=f(t);ВЫХОД: завершить;ВЫХОД (ESC): finish;MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";return
+K_TABLE;Кинетика: таблица результатов;Kinetics: results table;ВЫХОД: завершить;ВЫХОД (ESC): finish;MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";return
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: Тёмный ток;UP/DOWN, ВВОД (ENTER): Dark current;S_DARK;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: W-лампа;UP/DOWN, ВВОД (ENTER): W lamp;S_W;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: D2-лампа;UP/DOWN, ВВОД (ENTER): D2 lamp;S_D2;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: Смена ламп;UP/DOWN, ВВОД (ENTER): Lamp switching;S_CHANGE;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: Дата / время;UP/DOWN, ВВОД (ENTER): Date / time;S_TIME;Настройки: дата / время / день недели;Settings: date / time / weekday;direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: Калибровка λ;UP/DOWN, ВВОД (ENTER): λ calibration;S_CAL;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: Заводские установки;UP/DOWN, ВВОД (ENTER): Factory settings;S_DEFAULT;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";direct
+S_MENU;Настройки: список функций;Settings: function list;↑/↓, ВВОД: О системе;UP/DOWN, ВВОД (ENTER): About system;S_ABOUT;Настройки: о системе;Settings: about system;direct
+S_DARK;"Настройки: тёмный ток
+экран / процесс / результаты";"Settings: dark current
+screen / process / results";ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_W;"Настройки: W-лампа
+вкл / выкл";"Settings: W lamp
+on / off";ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_D2;"Настройки: D2-лампа
+вкл / выкл";"Settings: D2 lamp
+on / off";ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_CHANGE;Настройки: длина волны смены ламп;Settings: lamp switching wavelength;ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_TIME;Настройки: дата / время / день недели;Settings: date / time / weekday;ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_CAL;"Настройки: калибровка λ
+процесс / успех / ошибка";"Settings: λ calibration
+process / success / error";ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_DEFAULT;"Настройки: заводские настройки
+подтвердить / отменить";"Settings: factory settings
+confirm / cancel";ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+S_ABOUT;Настройки: о системе;Settings: about system;ВЫХОД: назад;ВЫХОД (ESC): back;S_MENU;Настройки: список функций;Settings: function list;return
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;ВЫХОД: назад;ВЫХОД (ESC): back;MAIN;"Главное меню
+Фотометрия / Колич. анализ /
+Многоволновый / Кинетика / Настройки";"Main menu
+Photometry / Quantitative /
+Multiwavelength / Kinetics / Settings";return
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;↑/↓, ВВОД: Фотометрия;UP/DOWN, ВВОД (ENTER): Photometry;F_PH_GROUP;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";direct
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;↑/↓, ВВОД: Колич. анализ;UP/DOWN, ВВОД (ENTER): Quantitative;F_Q_GROUP;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";direct
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;↑/↓, ВВОД: Многоволновый;UP/DOWN, ВВОД (ENTER): Multiwavelength;F_MW_GROUP;Файлы: многоволновый режим;Files: multiwavelength mode;direct
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;↑/↓, ВВОД: Кинетика;UP/DOWN, ВВОД (ENTER): Kinetics;F_K_GROUP;Файлы: кинетика;Files: kinetics;direct
+F_ROOT;Файлы: навигатор носителей;Files: storage navigator;↑/↓, ВВОД: Коррекция λ;UP/DOWN, ВВОД (ENTER): λ correction;F_CORR_GROUP;Файлы: коррекция λ;Files: λ correction;direct
+F_PH_GROUP;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";ВВОД: выбрать файл;ВВОД (ENTER): select file;F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";direct
+F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";ВВОД: Открыть;ВВОД (ENTER): Open;P_MAIN;"Фотометрия: главный экран
+режим A / %T / E";"Photometry: main screen
+mode A / %T / E";inferred
+F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";ВВОД: Переименовать;ВВОД (ENTER): Rename;F_PH_RENAME;Файл фотометрии: переименование;Photometry file: rename;direct
+F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";ВВОД: Удалить;ВВОД (ENTER): Delete;F_PH_DELETE;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";direct
+F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";ВВОД: Экспорт / импорт / инфо;ВВОД (ENTER): Export / import / info;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;inferred
+F_PH_RENAME;Файл фотометрии: переименование;Photometry file: rename;ВВОД: имя принято;ВВОД (ENTER): name accepted;F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";return
+F_PH_DELETE;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";ВВОД: нет;ВВОД (ENTER): no;F_PH_MENU;"Файл фотометрии: меню
+открыть / переименовать / удалить /
+экспорт USB / инфо / импорт";"Photometry file: menu
+open / rename / delete /
+USB export / info / import";return
+F_PH_DELETE;"Файл фотометрии: удалить?
+да / нет";"Photometry file: delete?
+yes / no";ВВОД: да;ВВОД (ENTER): yes;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;direct
+F_Q_GROUP;"Файлы: количественный анализ
+кривые / результаты / коэффициенты";"Files: quantitative analysis
+curves / results / coefficients";ВЫХОД: назад;ВЫХОД (ESC): back;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;return
+F_MW_GROUP;Файлы: многоволновый режим;Files: multiwavelength mode;ВЫХОД: назад;ВЫХОД (ESC): back;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;return
+F_K_GROUP;Файлы: кинетика;Files: kinetics;ВЫХОД: назад;ВЫХОД (ESC): back;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;return
+F_CORR_GROUP;Файлы: коррекция λ;Files: λ correction;ВЫХОД: назад;ВЫХОД (ESC): back;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;return
+F_PH_GROUP;"Файлы: фотометрия
+Mn / water …";"Files: photometry
+Mn / water …";ВЫХОД: назад;ВЫХОД (ESC): back;F_ROOT;Файлы: навигатор носителей;Files: storage navigator;return

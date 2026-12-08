@@ -1,0 +1,21 @@
+{
+  "firmware_sha256": "36811a747abd5aaae96daf57ad8eb10fe6fbb67d546f0548d9cd2f895b248192",
+  "received": {
+    "photo-single": {
+      "bytes": 136,
+      "rows": 1
+    },
+    "photo-multi": {
+      "bytes": 232,
+      "rows": 4
+    },
+    "quantitative": {
+      "bytes": 1276,
+      "rows": 1
+    },
+    "kinetics": {
+      "bytes": 1471,
+      "rows": 11
+    }
+  }
+}

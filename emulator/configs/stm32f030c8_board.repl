@@ -1,0 +1,41 @@
+using "./stm32f030c8_clock_model.repl"
+
+usart1: @ none
+DMA: @ none
+timer3: @ none
+timer6: @ none
+flashAccess: @ none
+
+flash:
+    size: 0xFC00
+
+configPage: V5300.ConfigPage @ { sysbus 0x0000FC00; sysbus 0x0800FC00 }
+
+configFlash: V5300.ConfigFlash @ sysbus 0x40022000
+    page: configPage
+
+timerUpdate3: V5300.UpdateTimer @ sysbus 0x40000400
+    frequency: 48000000
+    IRQ -> nvic@16
+
+timerUpdate6: V5300.UpdateTimer @ sysbus 0x40001000
+    frequency: 48000000
+    IRQ -> nvic@17
+
+dmaWire: V5300.ReceiveDma @ sysbus 0x40020000
+    IRQ -> nvic@10
+
+usartWire: V5300.Usart @ sysbus 0x40013800
+    dma: dmaWire
+    IRQ -> nvicInput27@1
+
+// Read-only diagnostic windows for Monitor access. Neither is used by the guest.
+lcdWire: V5300.Lcd @ sysbus 0x60000000
+
+adcWire: V5300.DetectorAdc @ sysbus 0x60001000
+    gpioPortA: gpioPortA
+    gpioPortB: gpioPortB
+
+gpioPortB:
+    [5-9] -> lcdWire@[0-4]
+    [1, 11, 10, 2] -> adcWire@[0-3]

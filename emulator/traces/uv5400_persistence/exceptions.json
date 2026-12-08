@@ -1,0 +1,11 @@
+{
+  "initial_empty_and_regular_snapshot": true,
+  "exclusive_lease_and_image_isolation": true,
+  "failed_replace_preserves_previous_image": true,
+  "corrupt_payload_rejected_unchanged": true,
+  "truncated_snapshot_rejected": true,
+  "lease_released_for_recovery": true,
+  "killed_renode_keeps_last_snapshot": true,
+  "panel_reset_commits_and_restores_snapshot": true,
+  "corrupt_profile_stops_boot_without_replacing_file": true
+}

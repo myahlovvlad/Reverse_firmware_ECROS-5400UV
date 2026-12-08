@@ -55,9 +55,9 @@ rtc: Uv5400.Rtc @ sysbus 0x40002800
 backupRegisters: Memory.MappedMemory @ sysbus 0x40006C00
     size: 0x400
 
-// Preserve UART receive DMA configuration during cold boot.
-dma1Registers: Memory.MappedMemory @ sysbus 0x40020000
-    size: 0x400
+// USART3 RX uses the DMA channel configured by this image.
+dma1Registers: V5300.ReceiveDma @ sysbus 0x40020000
+    IRQ -> nvic@13
 
 afio: Memory.MappedMemory @ sysbus 0x40010000
     size: 0x400
@@ -133,24 +133,28 @@ usart1: UART.STM32_UART @ sysbus <0x40013800, +0x100>
 usart2: UART.STM32_UART @ sysbus <0x40004400, +0x100>
     -> nvic@38
 
-usart3: UART.STM32_UART @ sysbus <0x40004800, +0x100>
-    -> nvic@39
+usart3: Uv5400.Uart @ sysbus 0x40004800
+    dma: dma1Registers
+    IRQ -> nvic@39
 
 uart4: UART.STM32_UART @ sysbus <0x40004C00, +0x100>
     -> nvic@52
 
 spi2: SPI.STM32SPI @ sysbus 0x40003800
+    // STM32F107 has one receive data register. HAL discards one byte after transmit-only transfers.
+    bufferCapacity: 1
     IRQ -> nvic@36
 
-spiFlashMemory: Memory.MappedMemory @ none
-    size: 0x200000
+// The monitor uses this mapping to snapshot the flash backing the SPI device.
+spiFlashMemory: Memory.MappedMemory @ sysbus 0x61000000
+    size: 0x800000
     ResetByte: 0xff
 
 spiFlash: SPI.GenericSpiFlash @ spi2
     underlyingMemory: spiFlashMemory
     manufacturerId: 0xef
-    memoryType: 0x30
-    capacityCode: 0x15
+    memoryType: 0x40
+    capacityCode: 0x17
 
 // USB OTG_FS with no cable or attached device. Complete core reset and FIFO flush
 // immediately and reflect the forced host/device mode in GINTSTS.

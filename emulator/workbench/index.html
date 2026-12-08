@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПЭ-5300ВИ · Виртуальная фотометрия</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="workbench.mjs"></script>
+  <script type="module" src="serial-dialog.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div><p class="device">ЭКРОС · ПЭ-5300ВИ</p><h1>Виртуальная фотометрия</h1></div>
+      <div class="actions top-actions">
+        <a class="quiet" href="renode.html">Панель Renode</a>
+        <button id="demo" class="quiet" type="button">Загрузить демоданные</button>
+        <button id="device" class="primary" type="button">Подключение к прибору</button>
+      </div>
+    </header>
+
+    <div class="work-area">
+      <section class="panel screen-panel" aria-labelledby="display-title">
+        <div class="section-top"><h2 id="display-title">LCD</h2><span class="resolution">128 × 64</span></div>
+        <div class="tabs" aria-label="Источник изображения">
+          <button type="button" id="original-mode" aria-pressed="true">Кадр V5300</button>
+          <button type="button" id="calculated-mode" aria-pressed="false">Виртуальный прибор</button>
+        </div>
+        <div class="mode-buttons" role="group" aria-label="Режим прибора">
+          <button type="button" data-lcd-mode="T" aria-pressed="false" title="Пропускание">T</button>
+          <button type="button" data-lcd-mode="A" aria-pressed="false" title="Оптическая плотность">A</button>
+          <button type="button" data-lcd-mode="C" aria-pressed="false" title="Концентрация">C</button>
+          <button type="button" data-lcd-mode="F" aria-pressed="false" title="Редактор режима C">F</button>
+        </div>
+        <div class="bezel"><canvas id="lcd" width="128" height="64" aria-label="Монохромный дисплей 128 на 64 пикселя"></canvas></div>
+        <p id="lcd-status" class="caption" aria-live="polite">Загрузка кадра Renode…</p>
+        <dl class="results" aria-label="Результат измерения">
+          <div><dt>Пропускание</dt><dd id="transmission">—</dd></div>
+          <div><dt>Оптическая плотность</dt><dd id="absorbance">—</dd></div>
+          <div><dt>Концентрация</dt><dd id="concentration">—</dd></div>
+        </dl>
+      </section>
+
+      <form class="panel" id="workbench">
+        <section aria-labelledby="capture-title">
+          <div class="section-top"><h2 id="capture-title">Отсчёты АЦП</h2><label class="upload quiet">Импорт CSV или журнала<input id="capture-file" type="file" accept=".csv,.txt,.log,text/plain,text/csv"></label></div>
+          <label class="field">Источник данных<input id="source" placeholder="Файл регистрации или серия измерений" maxlength="160" required></label>
+          <div class="fields two">
+            <label class="field">Длина волны, нм<input id="wavelength" type="number" min="1" step="any" placeholder="Если известна"></label>
+            <label class="field">Усиление<select id="gain"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+          </div>
+          <div class="fields three">
+            <label class="field">Темновые<input id="dark" inputmode="numeric" placeholder="100, 102" required></label>
+            <label class="field">Опорные<input id="reference" inputmode="numeric" placeholder="10100, 10110" required></label>
+            <label class="field">Образец<input id="sample" inputmode="numeric" placeholder="5100, 5110" required></label>
+          </div>
+          <p class="caption">Целые отсчёты через запятую. Укажите одну длину волны и одно усиление для серии.</p>
+        </section>
+
+        <section class="calibration" id="calibration-editor" aria-labelledby="calibration-title">
+          <div class="section-top"><h2 id="calibration-title">F · редактор режима C</h2><label class="upload quiet">Загрузить JSON<input id="curve-file" type="file" accept=".json,application/json"></label></div>
+          <div class="fields two">
+            <label class="field">Модель<select id="mode"><option value="factor">C = m·A·F</option><option value="linear" selected>C = (m·A + k)·F</option><option value="quadratic">C = (Q·A² + m·A + k)·F</option></select></label>
+            <label class="field">Ед. концентрации<input id="unit" value="мг/л" maxlength="24" required></label>
+          </div>
+          <div class="fields coefficients">
+            <label class="field">m<input id="k" type="number" step="any" value="1" required></label>
+            <label class="field" id="b-field">k<input id="b" type="number" step="any" value="0" required></label>
+            <label class="field" id="q-field" hidden>Q<input id="q" type="number" step="any" value="0" required></label>
+            <label class="field">F<input id="multiplier" type="number" step="any" min="0" value="1" required></label>
+            <label class="field">L, мм<input id="path-length" type="number" step="any" min="0" placeholder="Если известна"></label>
+            <label class="field">n · повторы<input id="replicates" type="number" min="1" max="200" placeholder="По отсчётам"></label>
+            <label class="field">Длина волны кривой, нм<input id="curve-wave" type="number" step="any" min="1" placeholder="По желанию"></label>
+          </div>
+          <details>
+            <summary>Подобрать коэффициенты по стандартам</summary>
+            <label class="field">Оптическая плотность и концентрация через точку с запятой<textarea id="standards" rows="3" placeholder="0.10;3.0&#10;0.20;4.0&#10;0.30;5.0"></textarea></label>
+            <button type="button" id="fit" class="quiet">Подобрать</button><output id="fit-result" aria-live="polite"></output>
+          </details>
+        </section>
+
+        <div class="actions">
+          <button type="submit" class="primary">Рассчитать</button>
+          <button type="button" id="apply-to-c" class="quiet">Применить к C</button>
+          <button type="button" id="save" class="quiet">Сохранить градуировку</button>
+        </div>
+        <p id="form-status" class="caption" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <dialog id="serial-dialog" aria-labelledby="serial-title">
+    <form id="serial-form">
+      <div class="section-top"><h2 id="serial-title">Подключение к прибору</h2><button id="serial-dismiss" class="quiet" type="button">Закрыть</button></div>
+      <label class="field serial-port">Порт<select id="serial-port" required></select></label>
+      <div class="fields two">
+        <label class="field">Бит в секунду<select id="baudrate"><option>9600</option><option>19200</option><option>38400</option><option>57600</option><option selected>115200</option><option>230400</option></select></label>
+        <label class="field">Биты данных<select id="bytesize"><option>7</option><option selected>8</option></select></label>
+        <label class="field">Чётность<select id="parity"><option value="N">Нет</option><option value="E">Чётная</option><option value="O">Нечётная</option></select></label>
+        <label class="field">Стоп-биты<select id="stopbits"><option selected>1</option><option>1.5</option><option>2</option></select></label>
+      </div>
+      <label class="field serial-port">Управление потоком<select id="flow"><option value="none">Нет</option><option value="xonxoff">XON/XOFF</option><option value="rtscts">RTS/CTS</option><option value="dsrdtr">DSR/DTR</option></select></label>
+      <div class="actions">
+        <button id="serial-detect" class="quiet" type="button">Автоопределение порта и параметров подключения</button>
+        <button id="serial-open" class="primary" type="submit">Подключить</button>
+        <button id="serial-close" class="quiet" type="button" hidden>Отключить</button>
+      </div>
+      <p class="caption" id="serial-status" role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>

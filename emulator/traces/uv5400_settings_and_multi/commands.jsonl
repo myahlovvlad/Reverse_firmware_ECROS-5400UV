@@ -1,0 +1,11 @@
+{"label": "main-menu", "commands": ["emulation RunFor \"92\"", "uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 3}
+{"label": "settings", "commands": ["uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"down\"", "uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "settings-selection-2", "commands": ["uv5400_key \"down\"", "uv5400_key \"down\""], "expected": null}
+{"label": "date-and-time", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 65}
+{"label": "back-from-date-and-time", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "settings-selection-3", "commands": ["uv5400_key \"down\""], "expected": null}
+{"label": "dark-current", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 66}
+{"label": "back-from-dark-current", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 62}
+{"label": "settings-selection-4", "commands": ["uv5400_key \"down\""], "expected": null}
+{"label": "wavelength-calibration", "commands": ["uv5400_key \"enter\"", "emulation RunFor \"1\""], "expected": 67}
+{"label": "back-from-wavelength-calibration", "commands": ["uv5400_key \"esc\"", "emulation RunFor \"1\""], "expected": 62}

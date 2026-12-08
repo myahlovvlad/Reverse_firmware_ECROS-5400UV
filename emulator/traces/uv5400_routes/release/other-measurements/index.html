@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECROS-5400UV · Предпросмотр печати</title>
+<style>
+body{max-width:61rem;margin:auto;padding:1.5rem;font:16px/1.5 system-ui;background:#eef2f6;color:#182b3b}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:1rem}
+section{padding:1rem;background:white;overflow:auto} h2{font-size:1.1rem}
+pre{line-height:1.35;margin:.25rem 0} img{max-width:100%;image-rendering:pixelated}
+</style>
+<h1>ECROS-5400UV · Предпросмотр печати</h1>
+<p>Поток USART2 из прогона Renode. Значения получены от виртуального оптического тракта.
+CSV сформирован из полученных строк. В количественном анализе `nan` сохранён из ответа прибора.</p>
+<main><section><h2>Фотометрия · одна длина волны</h2><pre>Фотометрия
+2000-01-01  12:01
+Ном     Дл. волны  A      %T
+ 1     656.1    0.000      0.0 
+--- Конец ---
+.</pre><p><a href="photo-single.csv" download>CSV</a> · <a href="photo-single.txt" download>Текст</a> · <a href="photo-single.bin" download>ESC/POS</a></p></section><section><h2>Количественный анализ</h2><pre>Градуировка
+2000-01-01  12:02
+Длина волны = 546.0 нм
+1.   A=0.000   C=1.000 
+2.   A=0.000   C=2.000 
+График:
+</pre><img src="quantitative-graph-1.png" alt="График из потока ESC/POS"><pre>
+A = 0.000 x C + 0.000 
+R = 1.000 
+Ном       A         Конц.
+ 1       0.000         nan 
+--- Конец ---
+.</pre><p><a href="quantitative.csv" download>CSV</a> · <a href="quantitative.txt" download>Текст</a> · <a href="quantitative.bin" download>ESC/POS</a></p></section><section><h2>Кинетика</h2><pre>Кинетика
+2000-01-01  12:03
+Длина волны = 546.0 нм
+График:
+</pre><img src="kinetics-graph-1.png" alt="График из потока ESC/POS"><pre>
+Время      A           %T
+   0      0.000        0.0 
+   1      0.000        0.0 
+   2      0.000        0.0 
+   3      0.000        0.0 
+   4      0.000        0.0 
+   5      0.000        0.0 
+   6      0.000        0.0 
+   7      0.000        0.0 
+   8      0.000        0.0 
+   9      0.000        0.0 
+  10      0.000        0.0 
+--- Конец ---
+.</pre><p><a href="kinetics.csv" download>CSV</a> · <a href="kinetics.txt" download>Текст</a> · <a href="kinetics.bin" download>ESC/POS</a></p></section></main>

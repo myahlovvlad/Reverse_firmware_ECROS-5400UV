@@ -1,0 +1,63 @@
+{
+  "firmware_sha256": "4922ba369b98fc968f2365a16921e4a7b51c011cb51fa1b0405d3a454c27cfb5",
+  "machine_reached_main_loop": true,
+  "command_input": "guest completed-line buffer after UART receive",
+  "reply_output": "emulated USART1 transmitted bytes",
+  "usart_input_probe": {
+    "command": "company\\r",
+    "reply": "",
+    "reply_hex": ""
+  },
+  "commands": [
+    {
+      "command": "connect",
+      "reply": "ok.\r\n>",
+      "reply_hex": "6f 6b 2e 0d 0a 3e"
+    },
+    {
+      "command": "ge 1",
+      "reply": "0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "ge 3",
+      "reply": "0\r\n0\r\n0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 30 0d 0a 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "ge 0",
+      "reply": "\r\n>",
+      "reply_hex": "0d 0a 3e"
+    },
+    {
+      "command": "ge 101",
+      "reply": "0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "rezero",
+      "reply": "0\r\n8\r\n\r\n>",
+      "reply_hex": "30 0d 0a 38 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "ga",
+      "reply": "8\r\n\r\n>",
+      "reply_hex": "38 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "getdark",
+      "reply": "10\r\n20\r\n40\r\n80\r\n160\r\n320\r\n640\r\n1280\r\n\r\n>",
+      "reply_hex": "31 30 0d 0a 32 30 0d 0a 34 30 0d 0a 38 30 0d 0a 31 36 30 0d 0a 33 32 30 0d 0a 36 34 30 0d 0a 31 32 38 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "resetdark",
+      "reply": "0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 0d 0a 3e"
+    },
+    {
+      "command": "getdark",
+      "reply": "0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n0\r\n\r\n>",
+      "reply_hex": "30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 30 0d 0a 0d 0a 3e"
+    }
+  ]
+}

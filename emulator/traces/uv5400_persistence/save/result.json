@@ -1,0 +1,8 @@
+{
+  "pid": 21648,
+  "phase": "save",
+  "rows": {},
+  "passed": false,
+  "firmware_sha256": "d1b0ff9e4ce991772d54f62004a12437a02fc16199b9b1694fc041083a34daae",
+  "error": "photo-cancel-save-prompt: expected LCD state 15, got 5"
+}

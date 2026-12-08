@@ -1,0 +1,8 @@
+{
+  "schema": "ecros-5400uv-ru-v1",
+  "firmware_sha256": "fbd207a9910e86908a19fba3ce16f1f0e494e6a6e8b16c2e4bed1daa6549962b",
+  "strings": [
+    { "id": 18, "en": "Single-λ", "ru": "Одна λ" },
+    { "id": 19, "en": "Multi-λ", "ru": "Несколько λ" }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "frames": 83,
+  "errors": {
+    "kinetics": "kinetic-from-mode: expected LCD state 49, got 48"
+  }
+}

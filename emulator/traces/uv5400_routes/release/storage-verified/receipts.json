@@ -1,0 +1,10 @@
+{
+  "firmware_sha256": "d1b0ff9e4ce991772d54f62004a12437a02fc16199b9b1694fc041083a34daae",
+  "received": {
+    "photo-multi": {
+      "bytes": 232,
+      "rows": 4,
+      "storage_error": "Unexpected LCD state after saving photometry: 16"
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "uart": [
+    {
+      "command": "gettype",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "gettype\r\n"
+    },
+    {
+      "dma_bytes": 3,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "rx_hex": "636f6e",
+      "tx": "con"
+    },
+    {
+      "dma_bytes": 6,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "rx_hex": "6e6563740d0a",
+      "tx": "nect\r\nok.\r\n>"
+    },
+    {
+      "command": "connect",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "connect\r\n"
+    },
+    {
+      "command": "gettype",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "gettype\r\nPE-5300VI\r\n>"
+    },
+    {
+      "command": "getsoftver",
+      "dma_bytes": 11,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getsoftver\r\nV1.0.16\r\n>"
+    },
+    {
+      "command": "resetdark",
+      "dma_bytes": 10,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "resetdark\r\n10\r\n20\r\n40\r\n80\r\n160\r\n320\r\n640\r\n1280\r\n\r\n>"
+    },
+    {
+      "command": "getdark",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getdark\r\n10\r\n20\r\n40\r\n80\r\n160\r\n320\r\n640\r\n1280\r\n\r\n>"
+    },
+    {
+      "command": "rezero",
+      "dma_bytes": 7,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "rezero\r\n32000\r\n1\r\n\r\n>"
+    },
+    {
+      "command": "ge 3",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "ge 3\r\n16128\r\n16128\r\n16128\r\n\r\n>"
+    },
+    {
+      "command": "quit",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "quit\r\n\r\n>"
+    },
+    {
+      "command": "company",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "company\r\nEcros Group\r\n>"
+    },
+    {
+      "command": "help",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "help\r\nCommand List:\r\nconnect\r\nquit\r\nrezero\r\ngetdark\r\nresetdark\r\nge\r\nsa\r\nga\r\ngettype\r\ngetsoftver\r\nhelp\r\ncompany\r\ngetslit\r\ngetsample\r\nboot\r\ngetslip\r\nud\r\ngetsn\r\nsetsn\r\n>"
+    },
+    {
+      "command": "connect",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "connect\r\nok.\r\n>"
+    },
+    {
+      "command": "sa 3",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "sa 3\r\n\r\n>"
+    },
+    {
+      "command": "ga",
+      "dma_bytes": 3,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "ga\r\n3\r\n\r\n>"
+    },
+    {
+      "command": "getslit",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getslit\r\n4\r\n>"
+    },
+    {
+      "command": "getslip",
+      "dma_bytes": 8,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getslip\r\n4\r\n>"
+    },
+    {
+      "command": "getsample",
+      "dma_bytes": 10,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getsample\r\n0\r\n>"
+    },
+    {
+      "command": "boot",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "boot\r\nNot Supported! Please Power Off!\r\n>"
+    },
+    {
+      "command": "ud",
+      "dma_bytes": 3,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "ud\r\nNot Supported!\r\n>"
+    },
+    {
+      "command": "getsn",
+      "dma_bytes": 6,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getsn\r\nSN26040011024\r\n>"
+    },
+    {
+      "command": "setsn SN00000000001",
+      "dma_bytes": 20,
+      "dma_half_events": 1,
+      "idle_events": 1,
+      "tx": "setsn SN00000000setsn SN00000000001\r\nInvalid Command.\r\n>"
+    },
+    {
+      "command": "getsn",
+      "dma_bytes": 6,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getsn\r\nSN26040011024\r\n>"
+    },
+    {
+      "dma_bytes": 6,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "rx_hex": "736574736e20",
+      "tx": "setsn "
+    },
+    {
+      "dma_bytes": 14,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "rx_hex": "534e30303030303030303030310d",
+      "tx": "SN00000000001\r\n\r\n>"
+    },
+    {
+      "command": "getsn",
+      "dma_bytes": 6,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "getsn\r\nSN00000000001\r\n>"
+    },
+    {
+      "command": "quit",
+      "dma_bytes": 5,
+      "dma_half_events": 0,
+      "idle_events": 1,
+      "tx": "quit\r\n\r\n>"
+    }
+  ],
+  "keys": [
+    {
+      "key": "mode",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": "wl=320\tT=50.4\tA=0.298\t\r\n"
+    },
+    {
+      "key": "mode",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": "wl=320\tT=50.4\tA=0.298\t\r\n"
+    },
+    {
+      "key": "mode",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": "wl=320\tT=50.4\tA=0.298\tp=1\t#=0\ta=001.000000\tb=000.000000\tC=0.2977\r\n"
+    },
+    {
+      "key": "mode",
+      "tx": ""
+    },
+    {
+      "key": "up",
+      "tx": ""
+    },
+    {
+      "key": "down",
+      "tx": ""
+    },
+    {
+      "key": "down",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": ""
+    },
+    {
+      "key": "enter",
+      "tx": ""
+    },
+    {
+      "key": "mode",
+      "tx": ""
+    }
+  ]
+}

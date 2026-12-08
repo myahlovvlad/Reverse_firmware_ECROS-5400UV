@@ -1,0 +1,6 @@
+:name: ECROS-5300VI STM32F103 reconstructed firmware
+:description: F103 simulation build with GPIO LCD, EEPROM, ADC and CDC byte-stream fixture.
+
+include @emulator/configs/v5300_f103_platform.resc
+sysbus LoadELF @.toolchain/v5300-f103/v5300_f103_renode.elf
+emulation RunFor "3"

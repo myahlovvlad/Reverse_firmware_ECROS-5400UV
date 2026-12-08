@@ -1,0 +1,287 @@
+[
+  {
+    "command": "connect",
+    "help_en": "Establish connection with the device",
+    "handler": "0x08004EF8"
+  },
+  {
+    "command": "quit",
+    "help_en": "Terminate current connection",
+    "handler": "0x08004F58"
+  },
+  {
+    "command": "rezero",
+    "help_en": "Perform  100.0 T%% calibration",
+    "handler": "0x08004F9C"
+  },
+  {
+    "command": "getdark",
+    "help_en": "Retrieve dark current values",
+    "handler": "0x08005024"
+  },
+  {
+    "command": "resetdark",
+    "help_en": "Reset dark current calibration",
+    "handler": "0x08005068"
+  },
+  {
+    "command": "ge",
+    "help_en": "Perform measurement (with parameter 1~40)",
+    "handler": "0x080051C4"
+  },
+  {
+    "command": "swl",
+    "help_en": "Set wavelength (with parameter)",
+    "handler": "0x08005234"
+  },
+  {
+    "command": "getwl",
+    "help_en": "Get current wavelength",
+    "handler": "0x080052EC"
+  },
+  {
+    "command": "sa",
+    "help_en": "Set amplifier A (with parameter)",
+    "handler": "0x08005354"
+  },
+  {
+    "command": "ga",
+    "help_en": "Get amplifier A setting",
+    "handler": "0x080053D0"
+  },
+  {
+    "command": "sr",
+    "help_en": "Set amplifier R (with parameter)",
+    "handler": "0x08005414"
+  },
+  {
+    "command": "gr",
+    "help_en": "Get amplifier R setting",
+    "handler": "0x08005490"
+  },
+  {
+    "command": "setlampwl",
+    "help_en": "Set lamp wavelength (with parameter)",
+    "handler": "0x080054D4"
+  },
+  {
+    "command": "wuon",
+    "help_en": "Turn on WU lamp",
+    "handler": "0x08005554"
+  },
+  {
+    "command": "wuoff",
+    "help_en": "Turn off WU lamp",
+    "handler": "0x08005590"
+  },
+  {
+    "command": "d2on",
+    "help_en": "Turn on D2 lamp",
+    "handler": "0x080055CC"
+  },
+  {
+    "command": "d2off",
+    "help_en": "Turn off D2 lamp",
+    "handler": "0x08005608"
+  },
+  {
+    "command": "gettype",
+    "help_en": "Get device type",
+    "handler": "0x08005644"
+  },
+  {
+    "command": "setfilter",
+    "help_en": "Set filter position (with parameter)",
+    "handler": "0x080056A8"
+  },
+  {
+    "command": "setlamp",
+    "help_en": "Set lamp position (with parameter)",
+    "handler": "0x08005724"
+  },
+  {
+    "command": "getlampwl",
+    "help_en": "Get lamp wavelength setting",
+    "handler": "0x080057A0"
+  },
+  {
+    "command": "getd2",
+    "help_en": "Get D2 lamp status",
+    "handler": "0x08005810"
+  },
+  {
+    "command": "getwu",
+    "help_en": "Get WU lamp status",
+    "handler": "0x0800584C"
+  },
+  {
+    "command": "getsoftver",
+    "help_en": "Get software version",
+    "handler": "0x08005888"
+  },
+  {
+    "command": "gethardver",
+    "help_en": "Get hardware version",
+    "handler": "0x080058C0"
+  },
+  {
+    "command": "swm",
+    "help_en": "Set measurement mode (with parameter)",
+    "handler": "0x080058F4"
+  },
+  {
+    "command": "adjustwl",
+    "help_en": "Perform wavelength adjustment",
+    "handler": "0x080059AC"
+  },
+  {
+    "command": "startwl",
+    "help_en": "Get start wavelength",
+    "handler": "0x080059E8"
+  },
+  {
+    "command": "endwl",
+    "help_en": "Get end wavelength",
+    "handler": "0x08005A34"
+  },
+  {
+    "command": "getslit",
+    "help_en": "Get slit position",
+    "handler": "0x08005A68"
+  },
+  {
+    "command": "getsampler",
+    "help_en": "Get sampler position",
+    "handler": "0x08005AC0"
+  },
+  {
+    "command": "setslit",
+    "help_en": "Set slit position (with parameter)",
+    "handler": "0x08005B18"
+  },
+  {
+    "command": "setsampler",
+    "help_en": "Set sampler position (with parameter)",
+    "handler": "0x08005BA8"
+  },
+  {
+    "command": "getslittype",
+    "help_en": "Get slit type.",
+    "handler": "0x08005C88"
+  },
+  {
+    "command": "getsamplertype",
+    "help_en": "Get cell holder type",
+    "handler": "0x08005CC4"
+  },
+  {
+    "command": "setsn",
+    "help_en": "Get serial number",
+    "handler": "0x08005D00"
+  },
+  {
+    "command": "getsn",
+    "help_en": "Set serial number",
+    "handler": "0x08005D58"
+  },
+  {
+    "command": "setsettings",
+    "help_en": "Set System Settings(00-01-01)",
+    "handler": "0x08005D90"
+  },
+  {
+    "command": "getsettings",
+    "help_en": "Get System Settings",
+    "handler": "0x08005E34"
+  },
+  {
+    "command": "opto",
+    "help_en": "Goto Optocoupler point",
+    "handler": "0x08005E80"
+  },
+  {
+    "command": "zeroorder",
+    "help_en": "Goto zero-order point",
+    "handler": "0x08005ED0"
+  },
+  {
+    "command": "movemotor",
+    "help_en": "Move WLmotor step (with parameter 40)",
+    "handler": "0x08005F08"
+  },
+  {
+    "command": "getfilter",
+    "help_en": "Get filter position",
+    "handler": "0x08005F98"
+  },
+  {
+    "command": "setslittype",
+    "help_en": "Set slit type.",
+    "handler": "0x08005FF0"
+  },
+  {
+    "command": "getwloffset",
+    "help_en": "Get wavelength offset with filter.",
+    "handler": "0x08006060"
+  },
+  {
+    "command": "setwloffset",
+    "help_en": "Set wavelength offset. (with parameter -1.0~1.0)",
+    "handler": "0x08006124"
+  },
+  {
+    "command": "getwulife",
+    "help_en": "Get Wu Lamp life",
+    "handler": "0x080061E4"
+  },
+  {
+    "command": "getd2life",
+    "help_en": "Get D2 Lamp life",
+    "handler": "0x08006238"
+  },
+  {
+    "command": "setwulife",
+    "help_en": "Set Wu Lamp life (0001-59-59)",
+    "handler": "0x0800628C"
+  },
+  {
+    "command": "setd2life",
+    "help_en": "Set D2 Lamp life (0001-59-59)",
+    "handler": "0x0800633C"
+  },
+  {
+    "command": "getxelife",
+    "help_en": "Get Xe Lamp life",
+    "handler": "0x080063EC"
+  },
+  {
+    "command": "setxelife",
+    "help_en": "Set Xe Lamp life (0001-59-59)",
+    "handler": "0x08006420"
+  },
+  {
+    "command": "udb",
+    "help_en": "upgrade Resource File with USB.",
+    "handler": "0x080064A8"
+  },
+  {
+    "command": "cap",
+    "help_en": "Capture measurement data",
+    "handler": "0x080064DC"
+  },
+  {
+    "command": "help",
+    "help_en": "Show available commands",
+    "handler": "0x08006510"
+  },
+  {
+    "command": "company",
+    "help_en": "Show company information",
+    "handler": "0x08006554"
+  },
+  {
+    "command": "boot",
+    "help_en": "Reboot device",
+    "handler": "0x0800658C"
+  }
+]

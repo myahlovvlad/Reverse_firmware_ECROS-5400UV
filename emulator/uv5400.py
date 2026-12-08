@@ -2,20 +2,25 @@
 
 import argparse
 import base64
+from contextlib import ExitStack
 from hashlib import sha256
 import json
 from pathlib import Path
+import shutil
 import struct
 import subprocess
+from tempfile import TemporaryDirectory
 import zlib
 
-from .renode_monitor import RenodeMonitor, checked_frame, evidence, renode_console
+from .renode_monitor import RenodeMonitor, checked_frame, evidence, prepare_config, renode_console
+from .uv5400_storage import FlashState
 
 
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE = ROOT / "UV5400V0.5.07_RTC.hex"
 IMAGE_SHA256 = "fbd207a9910e86908a19fba3ce16f1f0e494e6a6e8b16c2e4bed1daa6549962b"
 BOOT = "emulator/configs/uv5400_boot.resc"
+PLATFORM = "emulator/configs/uv5400_platform.resc"
 FRAME_PREFIX = "UV5400_FRAME "
 PANEL_KEYS = frozenset({"up", "down", "enter", "esc", "menu"})
 ERRORS = (
@@ -39,24 +44,88 @@ class Uv5400Session(RenodeMonitor):
 
     errors = ERRORS
 
+    def __init__(self, *, config=None, image=None, state_dir=None):
+        super().__init__(config=config)
+        self._image = image
+        self._state_dir = state_dir
+        self._resources = ExitStack()
+        self._flash = None
+
     def _start(self):
         verify_original()
-        self._connect()
-        self._send(f"include @{BOOT}; {DIAGNOSTIC_SPEED}")
+        try:
+            saved = None
+            if self._state_dir is not None:
+                digest = sha256((self._image or IMAGE).read_bytes()).digest()
+                self._flash = self._resources.enter_context(FlashState(self._state_dir, digest))
+                saved = self._flash.read()
+            self._connect()
+            if self._image is None:
+                boot = f"include @{BOOT}"
+            else:
+                path = self._image.resolve().as_posix().replace(" ", r"\ ")
+                boot = f"include @{PLATFORM}; sysbus LoadHEX @{path}"
+            self._send(f"{boot}; {DIAGNOSTIC_SPEED}")
+            if saved is not None:
+                with TemporaryDirectory(prefix="ecros-flash-") as directory:
+                    path = Path(directory) / "flash.bin"
+                    path.write_bytes(saved)
+                    self._flash_command("load", path, "UV5400_SPI_FLASH_LOADED")
+        except BaseException:
+            self._stop()
+            raise
 
-    def frame(self, *, seconds=0, key=None, reset=False):
-        if key is not None and key not in PANEL_KEYS:
+    def _flash_command(self, action, path, marker):
+        argument = json.dumps(path.as_posix(), ensure_ascii=False)
+        log = self._send(f"uv5400_{action}_flash {argument}", timeout=45)
+        if marker not in log.splitlines():
+            raise RuntimeError("Renode не завершил перенос SPI Flash.\n" + log[-1200:])
+
+    def _checkpoint(self):
+        if self._flash is None or self._process is None or self._process.poll() is not None:
+            return
+        with TemporaryDirectory(prefix="ecros-flash-") as directory:
+            path = Path(directory) / "flash.bin"
+            self._flash_command("dump", path, "UV5400_SPI_FLASH_DUMPED")
+            data = path.read_bytes()
+        self._flash.write(data)
+
+    def _stop(self):
+        try:
+            super()._stop()
+        finally:
+            self._resources.close()
+            self._flash = None
+
+    def close(self):
+        with self._lock:
+            self._checkpoint()
+            self._stop()
+
+    def frame(self, *, seconds=0, key=None, reset=False, finish_wavelengths=False, adc_samples=None):
+        matrix_key = type(key) is int and 0 <= key < 24 and key != 8
+        if key is not None and not matrix_key and key not in PANEL_KEYS:
             raise ValueError("Unknown ECROS-5400UV key.")
         if not 0 <= seconds <= 120:
             raise ValueError("Advance time must be between 0 and 120 seconds.")
         commands = []
-        if key is not None:
+        if adc_samples is not None:
+            main, reference = adc_samples
+            if any(type(sample) is not int or not 0 <= sample <= 65535 for sample in (main, reference)):
+                raise ValueError("ADC samples must be 16-bit integer counts.")
+            commands.append(f"adc SetSamples {main} {reference}")
+        if finish_wavelengths:
+            commands.append("uv5400_finish_wavelengths")
+        if matrix_key:
+            commands.append(f"uv5400_key_code {key}")
+        elif key is not None:
             commands.append(f'uv5400_key "{key}"')
         if seconds:
             commands.append(f'emulation RunFor "{seconds:g}"')
         commands.append('uv5400_frame "panel"')
         with self._lock:
             if reset:
+                self._checkpoint()
                 self._stop()
             try:
                 if self._process is None:
@@ -70,18 +139,52 @@ class Uv5400Session(RenodeMonitor):
                 self._stop()
                 raise
 
+    def cli(self, command):
+        """Send an ASCII command over the modeled USART3 data link."""
+        data = cli_line(command)
+        with self._lock, TemporaryDirectory(prefix="ecros-cli-") as directory:
+            if self._process is None:
+                raise RuntimeError("Сначала запустите виртуальный прибор.")
+            wire = Path(directory) / "usart3.bin"
+            path = wire.as_posix().replace(" ", r"\ ")
+            self._send(f"usart3 CreateFileBackend @{path} true")
+            try:
+                writes = [f"usart3 WriteChar {value}" for value in data]
+                duration = 16 if data.split()[0] in (b"opto", b"zeroorder", b"movemotor", b"adjustwl") else 1
+                self._send("; ".join([*writes, f'emulation RunFor "{duration}"']), timeout=240)
+            finally:
+                self._send(f"usart3 CloseFileBackend @{path}")
+            return wire.read_bytes().decode("ascii", errors="replace")
 
-def run(commands, output, timeout=600):
+
+def cli_line(command):
+    command = command.strip()
+    if not command.isascii() or not command.isprintable() or not 1 <= len(command) <= 63:
+        raise ValueError("Введите команду из 1–63 печатных символов ASCII.")
+    return command.encode("ascii") + b"\r"
+
+
+def run(commands, output, timeout=600, *, image=None):
     verify_original()
-    command = "; ".join([f"include @{BOOT}", *commands, "quit"])
     output.mkdir(parents=True, exist_ok=True)
     log_path = output / "renode.log"
     try:
-        result = subprocess.run(
-            [*renode_console(), "--execute", command],
-            cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-            encoding="utf-8", errors="replace", timeout=timeout,
-        )
+        with TemporaryDirectory(prefix="uv5400-renode-") as directory:
+            scratch = Path(directory)
+            boot = [f"include @{BOOT}"]
+            if image is not None:
+                firmware = scratch / "preview.hex"
+                shutil.copyfile(image, firmware)
+                path = firmware.as_posix().replace(" ", r"\ ")
+                boot = [f"include @{PLATFORM}", f"sysbus LoadHEX @{path}"]
+            command = "; ".join([*boot, *commands, "quit"])
+            config = scratch / "renode.conf"
+            prepare_config(config)
+            result = subprocess.run(
+                [*renode_console(), "--config", str(config), "--execute", command],
+                cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                encoding="utf-8", errors="replace", timeout=timeout,
+            )
     except subprocess.TimeoutExpired as error:
         log = (error.stdout or b"").decode("utf-8", errors="replace")
         log_path.write_text(log.replace(str(ROOT), "<workspace>"), encoding="utf-8")

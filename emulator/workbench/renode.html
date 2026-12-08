@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПЭ-5300ВИ · Панель Renode</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="renode.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div><p class="device">ЭКРОС · ПЭ-5300ВИ</p><h1>Панель Renode</h1></div>
+      <a href="/" class="quiet">Расчёт фотометрии</a>
+    </header>
+    <div class="work-area">
+      <section class="panel screen-panel" aria-labelledby="renode-lcd-title">
+        <div class="section-top"><h2 id="renode-lcd-title">LCD</h2><span class="resolution">128 × 64</span></div>
+        <div class="bezel board-screen"><canvas id="board-lcd" width="128" height="64"
+             aria-label="Дисплей оригинальной прошивки ПЭ-5300ВИ"></canvas></div>
+        <div class="actions" role="group" aria-label="Кнопки передней панели">
+          <button type="button" class="quiet" data-key="mode">Режим</button>
+          <button type="button" class="quiet" data-key="up">▲ Темнота</button>
+          <button type="button" class="quiet" data-key="down">▼ 0 A / 100 %T</button>
+          <button type="button" class="quiet" data-key="enter">Ввод</button>
+        </div>
+        <p id="board-status" class="caption" role="status">Запуск V5300 v1.0.16…</p>
+        <div class="actions">
+          <button id="restart-board" type="button" class="quiet">Перезапустить</button>
+          <label class="board-clock"><input id="advance-board" type="checkbox" checked> Продвигать время</label>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="renode-uart-title">
+        <div class="section-top"><h2 id="renode-uart-title">USART1</h2><span class="resolution">115200 · 8N1</span></div>
+        <form id="board-cli">
+          <label class="field">Команда <input id="board-command" maxlength="31" required
+                 placeholder="connect" autocomplete="off" spellcheck="false"></label>
+          <div class="actions"><button type="submit" class="primary">Отправить</button></div>
+        </form>
+        <pre id="board-tx" class="board-transcript" aria-label="Ответ USART1" aria-live="polite"></pre>
+        <form id="board-adc" class="calibration">
+          <label class="field">Вход виртуального AD7705, отсчёты
+            <input id="board-sample" type="number" min="0" max="65535" step="1" value="16000" required>
+          </label>
+          <div class="actions"><button type="submit" class="quiet">Задать отсчёт</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

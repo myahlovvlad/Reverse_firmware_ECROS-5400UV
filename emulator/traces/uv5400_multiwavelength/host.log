@@ -1,0 +1,5 @@
+Microsoft Visual C++ /std:c11 /W4 /WX /O2
+multiwavelength.c
+verify_multiwavelength.c
+Создание кода...
+Multiwavelength: zero, acquisition, stop, ESC, MENU, save/retry passed.

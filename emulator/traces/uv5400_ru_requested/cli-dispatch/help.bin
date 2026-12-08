@@ -1,0 +1,60 @@
+Command List:
+connect      - Establish connection with the device
+quit         - Terminate current connection
+rezero       - Perform  100.0 T%% calibration
+getdark      - Retrieve dark current values
+resetdark    - Reset dark current calibration
+ge           - Perform measurement (with parameter 1~40)
+swl          - Set wavelength (with parameter)
+getwl        - Get current wavelength
+sa           - Set amplifier A (with parameter)
+ga           - Get amplifier A setting
+sr           - Set amplifier R (with parameter)
+gr           - Get amplifier R setting
+setlampwl    - Set lamp wavelength (with parameter)
+wuon         - Turn on WU lamp
+wuoff        - Turn off WU lamp
+d2on         - Turn on D2 lamp
+d2off        - Turn off D2 lamp
+gettype      - Get device type
+setfilter    - Set filter position (with parameter)
+setlamp      - Set lamp position (with parameter)
+getlampwl    - Get lamp wavelength setting
+getd2        - Get D2 lamp status
+getwu        - Get WU lamp status
+getsoftver   - Get software version
+gethardver   - Get hardware version
+swm          - Set measurement mode (with parameter)
+adjustwl     - Perform wavelength adjustment
+startwl      - Get start wavelength
+endwl        - Get end wavelength
+getslit      - Get slit position
+getsampler   - Get sampler position
+setslit      - Set slit position (with parameter)
+setsampler   - Set sampler position (with parameter)
+getslittype  - Get slit type.
+getsamplertype - Get cell holder type
+setsn        - Get serial number
+getsn        - Set serial number
+setsettings  - Set System Settings(00-01-01)
+getsettings  - Get System Settings
+opto         - Goto Optocoupler point
+zeroorder    - Goto zero-order point
+movemotor    - Move WLmotor step (with parameter 40)
+getfilter    - Get filter position
+setslittype  - Set slit type.
+getwloffset  - Get wavelength offset with filter.
+setwloffset  - Set wavelength offset. (with parameter -1.0~1.0)
+getwulife    - Get Wu Lamp life
+getd2life    - Get D2 Lamp life
+setwulife    - Set Wu Lamp life (0001-59-59)
+setd2life    - Set D2 Lamp life (0001-59-59)
+getxelife    - Get Xe Lamp life
+setxelife    - Set Xe Lamp life (0001-59-59)
+udb          - upgrade Resource File with USB.
+cap          - Capture measurement data
+help         - Show available commands
+company      - Show company information
+boot         - Reboot device
+End List!!!
+>

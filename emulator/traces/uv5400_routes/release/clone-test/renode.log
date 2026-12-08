@@ -1,0 +1,22 @@
+17:20:43.7378 [INFO] Loaded monitor commands from: C:\Program Files\Renode\scripts/monitor.py
+Renode, version 1.16.0 (20ad06d9-202508030343)
+
+
+(monitor) include @emulator/configs/uv5400_platform.resc;  sysbus LoadELF @<build>/verify.elf;  emulation RunFor "0.02";  echo "UV5400_SELFTEST_RESULT";  sysbus ReadDoubleWord 0x20000000;  quit
+
+17:20:43.8298 [INFO] Including script: <workspace>\emulator\configs\uv5400_platform.resc
+17:20:47.0809 [INFO] Including script: <workspace>\emulator\configs\uv5400_platform.resc
+17:20:47.0809 [INFO] System bus created.
+17:20:49.4535 [INFO] sysbus: Loading block of 3172 bytes length at 0x8000000.
+17:20:49.6287 [INFO] cpu: Guessing VectorTableOffset value to be 0x8000000.
+17:20:49.6334 [INFO] cpu: Setting initial values: PC = 0x8000651, SP = 0x20010000.
+17:20:49.6359 [INFO] ecros_5400uv: Machine started.
+17:20:49.6863 [INFO] ecros_5400uv: Machine paused.
+UV5400_SELFTEST_RESULT
+
+
+0x54000000
+
+Renode is quitting
+
+17:20:49.8045 [INFO] ecros_5400uv: Disposed.

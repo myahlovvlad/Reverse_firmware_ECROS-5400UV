@@ -1,0 +1,179 @@
+[
+  {
+    "suffix": "Renode_EN",
+    "screens": 318,
+    "editableReplayScreens": 35,
+    "cases": [
+      {
+        "id": "renode-photometry-a",
+        "pass": true,
+        "steps": 8,
+        "final": "RN_SAVE"
+      },
+      {
+        "id": "renode-photometry-t",
+        "pass": true,
+        "steps": 9,
+        "final": "RN_T_RESULT"
+      },
+      {
+        "id": "renode-photometry-e",
+        "pass": true,
+        "steps": 14,
+        "final": "RN_PRINT"
+      },
+      {
+        "id": "renode-menu-quant",
+        "pass": true,
+        "steps": 3,
+        "final": "RN_MAIN_QUANT"
+      },
+      {
+        "id": "renode-menu-kinetic",
+        "pass": true,
+        "steps": 4,
+        "final": "RN_MAIN_KINETIC"
+      },
+      {
+        "id": "renode-menu-settings",
+        "pass": true,
+        "steps": 5,
+        "final": "RN_MAIN_SETTINGS"
+      },
+      {
+        "id": "renode-photometry-multi-menu",
+        "pass": true,
+        "steps": 6,
+        "final": "RN_A_READY"
+      }
+    ]
+  },
+  {
+    "suffix": "Renode_RUS",
+    "screens": 318,
+    "editableReplayScreens": 35,
+    "cases": [
+      {
+        "id": "renode-photometry-a",
+        "pass": true,
+        "steps": 8,
+        "final": "RN_SAVE"
+      },
+      {
+        "id": "renode-photometry-t",
+        "pass": true,
+        "steps": 9,
+        "final": "RN_T_RESULT"
+      },
+      {
+        "id": "renode-photometry-e",
+        "pass": true,
+        "steps": 14,
+        "final": "RN_PRINT"
+      },
+      {
+        "id": "renode-menu-quant",
+        "pass": true,
+        "steps": 3,
+        "final": "RN_MAIN_QUANT"
+      },
+      {
+        "id": "renode-menu-kinetic",
+        "pass": true,
+        "steps": 4,
+        "final": "RN_MAIN_KINETIC"
+      },
+      {
+        "id": "renode-menu-settings",
+        "pass": true,
+        "steps": 5,
+        "final": "RN_MAIN_SETTINGS"
+      },
+      {
+        "id": "renode-photometry-multi-menu",
+        "pass": true,
+        "steps": 6,
+        "final": "RN_A_READY"
+      }
+    ]
+  },
+  {
+    "suffix": "modify_RUS",
+    "screens": 318,
+    "editableReplayScreens": 35,
+    "cases": [
+      {
+        "id": "renode-photometry-a",
+        "pass": true,
+        "steps": 8,
+        "final": "RN_SAVE"
+      },
+      {
+        "id": "renode-photometry-t",
+        "pass": true,
+        "steps": 9,
+        "final": "RN_T_RESULT"
+      },
+      {
+        "id": "renode-photometry-e",
+        "pass": true,
+        "steps": 14,
+        "final": "RN_PRINT"
+      },
+      {
+        "id": "renode-menu-quant",
+        "pass": true,
+        "steps": 3,
+        "final": "RN_MAIN_QUANT"
+      },
+      {
+        "id": "renode-menu-kinetic",
+        "pass": true,
+        "steps": 4,
+        "final": "RN_MAIN_KINETIC"
+      },
+      {
+        "id": "renode-menu-settings",
+        "pass": true,
+        "steps": 5,
+        "final": "RN_MAIN_SETTINGS"
+      },
+      {
+        "id": "renode-photometry-multi-menu",
+        "pass": true,
+        "steps": 6,
+        "final": "RN_A_READY"
+      },
+      {
+        "id": "parallel-a",
+        "pass": true,
+        "steps": 2,
+        "final": "PHOT_A_MEAS_N3_FXD"
+      },
+      {
+        "id": "parallel-t",
+        "pass": true,
+        "steps": 2,
+        "final": "PHOT_T_MEAS_N3_FXD"
+      },
+      {
+        "id": "parallel-e",
+        "pass": true,
+        "steps": 2,
+        "final": "PHOT_E_MEAS_N3_FXD"
+      },
+      {
+        "id": "parallel-q",
+        "pass": true,
+        "steps": 10,
+        "final": "QUANT_SMODE_CRV_NEW_ST_3_PAR_3_MEAS"
+      },
+      {
+        "id": "multi-menu",
+        "pass": true,
+        "steps": 1,
+        "final": "MUTLIWAVELENGTH_PAR_MODE"
+      }
+    ]
+  }
+]

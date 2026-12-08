@@ -1,0 +1,45 @@
+﻿
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.elf
+
+# IDE
+.vscode/
+
+# Temporary Office files
+~$*
+
+# Environment and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# OS files
+Thumbs.db
+.DS_Store
+
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.o
+*.obj
+*.elf
+.vscode/
+~$*
+.env
+.env.*
+*.key
+*.pem
+Thumbs.db
+.DS_Store

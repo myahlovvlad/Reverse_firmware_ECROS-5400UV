@@ -1,0 +1,6 @@
+include @emulator/configs/v5300_project.resc
+v5300_cli "connect"
+v5300_cli "gettype"
+v5300_cli "getsoftver"
+v5300_cli "quit"
+v5300_lcd

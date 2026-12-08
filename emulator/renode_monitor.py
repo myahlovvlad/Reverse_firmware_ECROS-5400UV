@@ -1,6 +1,7 @@
 """Run a local Renode monitor and validate its LCD frame records."""
 
 import base64
+from contextlib import suppress
 import hashlib
 import json
 from pathlib import Path
@@ -19,6 +20,11 @@ def renode_console():
     if not executable:
         raise ValueError("Renode is unavailable on PATH.")
     return [executable, "--disable-gui", "--console", "--plain"]
+
+
+def prepare_config(path):
+    if not path.exists():
+        path.write_text(f"[general]\nhistory-path = {path.with_name('history')}\n", encoding="utf-8")
 
 
 def evidence(log, prefix):
@@ -41,9 +47,10 @@ class RenodeMonitor:
     errors = ("There was an error executing command", "Errors during compilation or loading")
     completion_marker = "RENODE_ACTION_COMPLETE"
 
-    def __init__(self):
+    def __init__(self, *, config=None):
         self._lock = Lock()
         self._process = None
+        self._config = config
 
     def _read_output(self, process, output):
         try:
@@ -54,9 +61,14 @@ class RenodeMonitor:
 
     def _connect(self):
         self._output = Queue()
+        command = renode_console()
+        if self._config is not None:
+            prepare_config(self._config)
+            command.extend(("--config", str(self._config)))
         self._process = subprocess.Popen(
-            renode_console(), cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+            command, cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
         self._reader = Thread(target=self._read_output, args=(self._process, self._output), daemon=True)
         self._reader.start()
@@ -97,7 +109,8 @@ class RenodeMonitor:
                     process.wait(timeout=5)
         finally:
             self._reader.join(timeout=2)
-            process.stdin.close()
+            with suppress(OSError):
+                process.stdin.close()
             process.stdout.close()
 
     def close(self):

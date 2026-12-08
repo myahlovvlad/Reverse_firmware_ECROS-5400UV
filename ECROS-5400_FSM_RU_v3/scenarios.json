@@ -1,0 +1,1793 @@
+{
+  "modes": {
+    "P": "Фотометрия · одна длина волны",
+    "Q": "Количественный анализ",
+    "K": "Кинетика",
+    "M": "Многоволновой режим",
+    "S": "Настройки и файлы",
+    "D": "USB, печать и связь с ПК"
+  },
+  "scenarios": [
+    {
+      "id": "PH-LAMBDA",
+      "mode": "P",
+      "title": "Установить длину волны",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "Текущее λ, нажать λ.",
+          "archive": [
+            "3-1-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Ввести допустимое значение и нажать ВВОД. Дождаться перестановки монохроматора.",
+          "archive": [
+            "3-4-2",
+            "3-4-1"
+          ],
+          "renode": [
+            "uv5400_single_photometry/single-wavelength.png"
+          ]
+        },
+        {
+          "expect": "Возврат на экран фотометрии с новым λ. Проверить, требует ли смена λ повторного обнуления.",
+          "archive": [],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "PH-LAMBDA-REJECT",
+      "mode": "P",
+      "title": "Отменить или отклонить ввод λ",
+      "outcomes": [
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Запомнить установленное λ.",
+          "archive": [
+            "3-1-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Ввести неверное значение либо нажать ВЫХОД в редакторе.",
+          "archive": [
+            "3-4-2"
+          ],
+          "renode": [
+            "uv5400_single_photometry/single-wavelength.png"
+          ]
+        },
+        {
+          "expect": "При отказе поле остаётся доступно для исправления. При отмене восстановлено прежнее λ. Проверить границы отдельно.",
+          "archive": [],
+          "renode": [
+            "uv5400_single_photometry/single-wavelength-cancel.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-A",
+      "mode": "P",
+      "title": "Выбрать оптическую плотность A",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "ПАРАМЕТР → выбор величины.",
+          "archive": [
+            "3-5-1"
+          ],
+          "renode": [
+            "uv5400_single_photometry/direct-key-18.png"
+          ]
+        },
+        {
+          "expect": "Выбрать A и подтвердить ВВОД. Отметка остаётся напротив A.",
+          "archive": [
+            "3-5-1-1"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-choice.png"
+          ]
+        },
+        {
+          "expect": "ВЫХОД возвращает на рабочий LCD с единицей A.",
+          "archive": [
+            "3-1-1"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-ready.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-T",
+      "mode": "P",
+      "title": "Выбрать пропускание %T",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "ПАРАМЕТР → выбор величины.",
+          "archive": [
+            "3-5-1"
+          ],
+          "renode": [
+            "uv5400_single_photometry/direct-key-18.png"
+          ]
+        },
+        {
+          "expect": "Выбрать %T и подтвердить ВВОД. Отметка остаётся напротив %T.",
+          "archive": [
+            "3-5-1-2"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-selected.png"
+          ]
+        },
+        {
+          "expect": "ВЫХОД возвращает на рабочий LCD с единицей %T.",
+          "archive": [
+            "3-3-1"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-ready.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-E",
+      "mode": "P",
+      "title": "Выбрать энергию E и усиление",
+      "outcomes": [
+        "успех",
+        "ошибка",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "ПАРАМЕТР → выбор величины.",
+          "archive": [
+            "3-5-1"
+          ],
+          "renode": [
+            "uv5400_photometry_energy/parameters.png"
+          ]
+        },
+        {
+          "expect": "Выбрать E. Задать усиление 1–8 стрелками или цифровой кнопкой. Применить ВВОД и вернуться через ВЫХОД. Проверить границы и выход до подтверждения.",
+          "archive": [
+            "3-5-1-3",
+            "3-5-1-3-1",
+            "3-5-1-3-2"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/energy-choice.png",
+            "uv5400_photometry_e_run/gain-changed.png",
+            "uv5400_photometry_e_run/gain-enter.png",
+            "uv5400_photometry_e_run/gain-back.png"
+          ]
+        },
+        {
+          "expect": "На рабочем LCD отображается E. При выходе до подтверждения проверить, какое усиление осталось действующим.",
+          "archive": [
+            "3-2-1"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/energy-ready.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-ZERO-A",
+      "mode": "P",
+      "title": "Обнулить A",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "Установить холостую пробу на выбранном λ.",
+          "archive": [
+            "3-1-1"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-ready.png"
+          ]
+        },
+        {
+          "expect": "Нажать НОЛЬ и наблюдать состояние процесса.",
+          "archive": [
+            "3-1-3"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-zero-request.png"
+          ]
+        },
+        {
+          "expect": "Готовность к измерению A и показание холостой пробы.",
+          "archive": [
+            "3-1-2"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-zero-after.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-ZERO-T",
+      "mode": "P",
+      "title": "Обнулить %T",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "Установить холостую пробу на выбранном λ.",
+          "archive": [
+            "3-3-1"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-ready.png"
+          ]
+        },
+        {
+          "expect": "Нажать НОЛЬ.",
+          "archive": [
+            "3-3-2"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-zero-request.png"
+          ]
+        },
+        {
+          "expect": "Готовность к измерению %T и показание холостой пробы.",
+          "archive": [
+            "3-3-3"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-zero-after.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-ZERO-E",
+      "mode": "P",
+      "title": "Выполнить НОЛЬ в E",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "Выбрать E и Gain.",
+          "archive": [
+            "3-2-1"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/energy-ready.png"
+          ]
+        },
+        {
+          "expect": "Нажать НОЛЬ при установленном эталоне.",
+          "archive": [
+            "3-2-2"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/e-zero-request.png"
+          ]
+        },
+        {
+          "expect": "Проверить отображение E после завершения и условия, когда НОЛЬ обязателен.",
+          "archive": [
+            "3-2-3"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/e-zero-after.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-ZERO-FAIL",
+      "mode": "P",
+      "title": "Проверить отказ обнуления",
+      "outcomes": [
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Подготовить виртуальный сценарий недопустимого сигнала.",
+          "archive": [
+            "3-1-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Запустить НОЛЬ. Снять текст или индикацию отказа.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Готовность не выдаётся за успешную. Проверить повтор НОЛЬ после восстановления сигнала.",
+          "archive": [],
+          "renode": []
+        }
+      ],
+      "outcome_frames": {
+        "ошибка": null
+      }
+    },
+    {
+      "id": "PH-RUN-A",
+      "mode": "P",
+      "title": "Измерить A",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "A, λ задано, обнуление выполнено, установлена проба.",
+          "archive": [
+            "3-1-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Нажать ВВОД для перехода к таблице, затем СТАРТ/СТОП. Проверить одну строку и серию параллелей.",
+          "archive": [
+            "3-6-1-1"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-enter.png"
+          ]
+        },
+        {
+          "expect": "Зафиксированные строки пронумерованы, результат в A.",
+          "archive": [
+            "3-6-1-2",
+            "3-6-1-4"
+          ],
+          "renode": [
+            "uv5400_photometry_units/a-start-stop.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-RUN-T",
+      "mode": "P",
+      "title": "Измерить %T",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "%T, λ задано, обнуление выполнено, установлена проба.",
+          "archive": [
+            "3-3-3"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-zero-after.png"
+          ]
+        },
+        {
+          "expect": "Запустить фиксацию показания. Проверить один результат и серию параллелей.",
+          "archive": [
+            "3-6-2-1"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-measure-armed.png"
+          ]
+        },
+        {
+          "expect": "Зафиксированы результаты в %T.",
+          "archive": [
+            "3-6-2-2",
+            "3-6-2-4"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/t-measure.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-RUN-E",
+      "mode": "P",
+      "title": "Измерить E",
+      "outcomes": [
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "E, λ и Gain заданы, установлена проба.",
+          "archive": [
+            "3-2-3"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/e-zero-after.png"
+          ]
+        },
+        {
+          "expect": "Запустить фиксацию показания. Снять экран активной операции.",
+          "archive": [],
+          "renode": [
+            "uv5400_photometry_e_run/e-measure-armed.png"
+          ]
+        },
+        {
+          "expect": "Зафиксированы результаты E. Для эталонной сверки записать Gain и данные виртуального АЦП.",
+          "archive": [
+            "3-6-3-2",
+            "3-6-3-4"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/e-measure.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PH-PAR",
+      "mode": "P",
+      "title": "Параллели, повтор и удаление",
+      "outcomes": [
+        "успех",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "Задать n, проверить 1 и верхнюю подтверждённую границу.",
+          "archive": [
+            "3-5-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Измерить i от 1 до n. Выбрать строку, повторить или удалить. Проверить диалог удаления всех с «Нет» и «Да».",
+          "archive": [
+            "3-6-4-2-1",
+            "3-6-4-2-2",
+            "3-6-4-3-1",
+            "3-6-4-3-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Изменяется только выбранная строка. При отмене удаления список сохраняется. Уточнить ограничения n по исходному HEX.",
+          "archive": [
+            "3-6-1-4"
+          ],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "PH-RUN-ABORT",
+      "mode": "P",
+      "title": "Прервать измерение или выйти с данными",
+      "outcomes": [
+        "прервано",
+        "отказ"
+      ],
+      "phases": [
+        {
+          "expect": "Подготовить неполную серию с зафиксированной строкой.",
+          "archive": [
+            "3-6-1-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Проверить СТАРТ/СТОП, ВЫХОД, отказ АЦП и смену режима до сохранения как четыре отдельные ветви.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Снять поведение оригинала при каждой ветви. В двойнике различать сохранённые строки, ошибку и отмену.",
+          "archive": [],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "PH-STORE",
+      "mode": "P",
+      "title": "Сохранить фотометрию во внутреннюю память",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Зафиксировать строку и нажать ВЫХОД из таблицы. На исходном HEX открывается диалог Save?.",
+          "archive": [
+            "3-6-5-1-1",
+            "3-6-5-1-2"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/save-prompt.png"
+          ]
+        },
+        {
+          "expect": "Выбрать «Да», внутреннюю память и имя. Проверить отмену имени, дубликат и отказ записи.",
+          "archive": [
+            "3-6-5-2-1",
+            "3-6-5-3-1",
+            "3-6-5-3-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Файл доступен для повторного открытия с исходными λ, единицей и строками. Отмена и ошибка оставляют данные доступными.",
+          "archive": [],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "PH-USB",
+      "mode": "P",
+      "title": "Экспортировать фотометрию на USB",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Подключить виртуальный носитель и выбрать USB.",
+          "archive": [
+            "3-6-5-2-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Ввести имя. Отдельно повторить без носителя, с отключением на записи и при недоступной записи.",
+          "archive": [
+            "3-6-5-3-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "При успехе файл скачивается. При отказе данные доступны для повтора. Нужны кадры каждого исхода.",
+          "archive": [],
+          "renode": []
+        }
+      ],
+      "outcome_frames": {
+        "успех": null,
+        "ошибка": null
+      }
+    },
+    {
+      "id": "PH-PRINT",
+      "mode": "P",
+      "title": "Предпросмотр печати A, %T и E",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Зафиксировать результаты и нажать ПЕЧАТЬ.",
+          "archive": [
+            "3-6-5-4-1 Photometry-print-no"
+          ],
+          "renode": [
+            "uv5400_photometry_e_run/print-prompt.png"
+          ]
+        },
+        {
+          "expect": "Проверить «Нет», «Да» и отсутствие виртуального принтера. Сверить русский заголовок, λ, единицу и числа.",
+          "archive": [
+            "3-6-5-4-1 Photometry-print-yes"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "В предпросмотре сохранены значения и порядок строк. При отмене задание не создаётся.",
+          "archive": [],
+          "renode": [
+            "uv5400_photometry_e_run/print-declined.png"
+          ]
+        }
+      ],
+      "outcome_frames": {
+        "успех": null,
+        "отмена": {
+          "renode": "uv5400_photometry_e_run/print-declined.png"
+        },
+        "ошибка": null
+      }
+    },
+    {
+      "id": "PH-OPEN",
+      "mode": "P",
+      "title": "Открыть сохранённые результаты фотометрии",
+      "outcomes": [
+        "успех",
+        "пусто",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть Настройки → Файлы → Фотометрия либо нажать ФАЙЛ в таблице фотометрии. Подготовить сохранённые результаты трёх величин и пустой список.",
+          "archive": [
+            "8-1",
+            "8-1-1"
+          ],
+          "renode": [
+            "uv5400_files_and_multi/open-photometry-file.png",
+            "uv5400_photometry_e_run/file-key.png"
+          ]
+        },
+        {
+          "expect": "Выбрать запись и «Открыть». Повторить для повреждённого файла.",
+          "archive": [
+            "8-1-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Заголовок и строки A, %T или E соответствуют сохранению. Снять пустой список и отказ.",
+          "archive": [
+            "8-1-1-1"
+          ],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "QU-CURVE",
+      "mode": "Q",
+      "title": "Создать новую градуировку и задать λ",
+      "outcomes": [
+        "успех",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "Количественный анализ → Градуировочные кривые → Новая.",
+          "archive": [
+            "4-1-1",
+            "4-1-1-1"
+          ],
+          "renode": [
+            "uv5400_modes_replay/quantitative-curves.png",
+            "uv5400_modes_replay/quantitative-new-curve.png"
+          ]
+        },
+        {
+          "expect": "Ввести λ, длину кюветы и величину A или %T. Проверить ВЫХОД на каждом поле.",
+          "archive": [
+            "4-1-1-1-1"
+          ],
+          "renode": [
+            "uv5400_quantitative_deep/quantitative-wavelength-input.png",
+            "uv5400_modes_replay/quantitative-cuvette.png",
+            "uv5400_modes_replay/quantitative-unit.png"
+          ]
+        },
+        {
+          "expect": "Параметры приняты. Отмена возвращает прежнее значение поля.",
+          "archive": [
+            "4-1-1-1-2"
+          ],
+          "renode": [
+            "uv5400_quantitative_deep/quantitative-wavelength-return.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QU-STANDARDS",
+      "mode": "Q",
+      "title": "Ввести число стандартов и концентрации",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть параметры новой градуировки.",
+          "archive": [],
+          "renode": [
+            "uv5400_modes_replay/quantitative-number-standards.png"
+          ]
+        },
+        {
+          "expect": "Задать 2–8 стандартов, концентрации C₁…Cₘ, число параллелей, единицы, разведение и регрессию. Верхнюю и нижнюю границы числа стандартов проверить отдельно. Параметры из архива, у которых нет подтверждённого экрана оригинала, проверить отдельными прогонами.",
+          "archive": [
+            "4-1-1-4-1-4",
+            "4-1-1-4-1-5"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-standard-count-entered.png",
+            "uv5400_quantitative_kinetics/quantitative-standard-1-concentration.png",
+            "uv5400_quantitative_kinetics/quantitative-standard-2-concentration.png"
+          ]
+        },
+        {
+          "expect": "Все введённые стандарты видны. Раздельно зафиксировать отказ ввода и невозможность расчёта.",
+          "archive": [
+            "4-1-1-4-1-7"
+          ],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-standard-2-preview.png",
+            "uv5400_routes/release/quantitative-optics/quantitative-standard-2-result.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QU-ZERO",
+      "mode": "Q",
+      "title": "Обнулить перед измерением стандартов",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Параметры градуировки введены, установлена холостая проба.",
+          "archive": [],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-standard-1.png"
+          ]
+        },
+        {
+          "expect": "Запустить обнуление. Повторить с недопустимым сигналом.",
+          "archive": [
+            "4-1-1-6-1-1"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-blank.png"
+          ]
+        },
+        {
+          "expect": "При успехе доступен первый стандарт. При ошибке проверить блокировку фиксации и возможность повтора.",
+          "archive": [],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-blank-result.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QU-STANDARD-RUN",
+      "mode": "Q",
+      "title": "Измерить стандарты и построить график",
+      "outcomes": [
+        "успех",
+        "прервано",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Ноль действителен. Установить стандарт j.",
+          "archive": [
+            "4-1-1-6-1-1"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-standard-1-preview.png"
+          ]
+        },
+        {
+          "expect": "Провести n повторов, затем установить следующий стандарт и повторить до m. Отдельно проверить прерывание, повтор и вырожденный набор.",
+          "archive": [
+            "4-1-1-6-1-2"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-standard-1-measuring.png",
+            "uv5400_quantitative_kinetics/quantitative-standard-2-measuring.png",
+            "uv5400_routes/release/quantitative-optics/quantitative-standard-1-measuring.png",
+            "uv5400_routes/release/quantitative-optics/quantitative-standard-2-measuring.png"
+          ]
+        },
+        {
+          "expect": "После двух стандартов исходный HEX показал экран графика и уравнение градуировки. В этом прогоне числа получены с виртуальным АЦП. Ветки вырожденного набора, отказа и прерывания проверяются отдельно. С раздельными уровнями темнового тока и проб получено A = 0,070 × C − 0,039.",
+          "archive": [
+            "4-1-1-6-1-13"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/quantitative-curve-result.png",
+            "uv5400_routes/release/quantitative-optics/quantitative-curve-result.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QU-CURVE-FILE",
+      "mode": "Q",
+      "title": "Сохранить и загрузить кривую",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Есть рассчитанная градуировка.",
+          "archive": [
+            "4-1-1-6-1-13"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Сохранить во внутреннюю память или на USB, открыть заново. Проверить отсутствие файла и отказ записи.",
+          "archive": [
+            "4-1-1-6-3-1",
+            "4-1-1-6-3-2",
+            "4-1-1-6-4-1"
+          ],
+          "renode": [
+            "uv5400_modes_replay/quantitative-open-curve.png"
+          ]
+        },
+        {
+          "expect": "Загружены λ, единицы, параметры и график сохранённой градуировки.",
+          "archive": [
+            "4-1-2-2"
+          ],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "QU-COEFFICIENTS",
+      "mode": "Q",
+      "title": "Измерять по введённым или сохранённым коэффициентам",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Количественный анализ → Коэффициенты.",
+          "archive": [
+            "4-2-2"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Ввести коэффициенты и параметры или выбрать сохранённые. Проверить неверное значение и повреждённый файл.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Валидная конфигурация ведёт к подготовке анализа пробы.",
+          "archive": [],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "QU-SAMPLE-ZERO",
+      "mode": "Q",
+      "title": "Обнулить перед анализом пробы",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть рассчитанную или загруженную градуировку и установить холостую пробу.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Запустить НОЛЬ. Проверить независимость готовности пробы от ранее измеренных стандартов.",
+          "archive": [
+            "4-1-1-8-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Готовность анализа или отказ с возможностью повтора.",
+          "archive": [],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "QU-SAMPLE-RUN",
+      "mode": "Q",
+      "title": "Измерить пробу и показать концентрацию",
+      "outcomes": [
+        "успех",
+        "прервано",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Обнуление выполнено, установлена проба, задано n.",
+          "archive": [
+            "4-1-1-8-1"
+          ],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-result-table.png"
+          ]
+        },
+        {
+          "expect": "Запустить измерения i от 1 до n. Проверить прерывание, сигнал вне диапазона градуировки и отказ расчёта.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Результаты, единицы концентрации и статистика. Проверить отображение значений вне диапазона и неполной серии. Снят результат одного виртуального измерения с конечной концентрацией.",
+          "archive": [
+            "4-1-1-7-3-2"
+          ],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-sample.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QU-RESULT-FILE",
+      "mode": "Q",
+      "title": "Сохранить, открыть или распечатать результаты анализа",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть результат анализа.",
+          "archive": [
+            "4-1-1-7-3-2"
+          ],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-sample.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-sample.png"
+          ]
+        },
+        {
+          "expect": "Проверить внутреннюю память и USB, повторное открытие и предпросмотр печати.",
+          "archive": [
+            "4-1-1-10-1",
+            "4-1-1-10-2",
+            "4-1-1-11-1",
+            "8-2-2"
+          ],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-print.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-save.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-file-name.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-results-directory.png",
+            "uv5400_persistence/restart/open/quantitative-results-directory.png"
+          ]
+        },
+        {
+          "expect": "Результаты анализа отделены от кривых и коэффициентов. В отчёте доступны концентрации и единицы. Файл 1234.qua открыт клавишей ФАЙЛ из таблицы. Повторная распечатка восстановила коэффициенты и результат пробы. USB требует отдельного прогона. После полного перезапуска EXE результат открыт штатной клавишей ФАЙЛ, CSV совпал с исходным.",
+          "archive": [],
+          "renode": [
+            "uv5400_routes/release/quantitative-optics/quantitative-printed.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-result-opened.png",
+            "uv5400_routes/release/quantitative-result-open/quantitative-reopened-printed.png",
+            "uv5400_persistence/restart/open/quantitative-result-opened.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KI-TIME",
+      "mode": "K",
+      "title": "Ввести шаг и общую длительность",
+      "outcomes": [
+        "успех",
+        "ошибка",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "Кинетика → параметры времени.",
+          "archive": [
+            "5-1-3"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-time.png"
+          ]
+        },
+        {
+          "expect": "Ввести шаг и общую длительность. Проверить ноль, недопустимую длительность и ВЫХОД.",
+          "archive": [
+            "5-1-3-1"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-time-entry.png"
+          ]
+        },
+        {
+          "expect": "Исходный HEX принял общую длительность 10 с и показал диапазон ввода 10–1200 с. Сценарии шага и последней точки при некратной длительности проверяются отдельно.",
+          "archive": [
+            "5-1-3-2",
+            "5-1-3-3"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-time-apply.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KI-LAMBDA",
+      "mode": "K",
+      "title": "Установить длину волны",
+      "outcomes": [
+        "успех",
+        "ошибка",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть рабочий экран кинетики.",
+          "archive": [],
+          "renode": [
+            "uv5400_sections/kinetic.png"
+          ]
+        },
+        {
+          "expect": "Открыть ввод λ, ввести допустимое значение либо отменить. Проверить ошибку диапазона.",
+          "archive": [],
+          "renode": [
+            "uv5400_modes_replay/kinetic-wavelength.png"
+          ]
+        },
+        {
+          "expect": "Новый λ отображается после установки. Снять отмену и ошибку отдельно.",
+          "archive": [],
+          "renode": [
+            "uv5400_modes_replay/kinetic-wavelength-cancel.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KI-BOUNDS",
+      "mode": "K",
+      "title": "Задать верхнюю и нижнюю границы",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Выбрать A, %T или E.",
+          "archive": [
+            "5-1-2"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-mode.png",
+            "uv5400_quantitative_kinetics/kinetic-settings.png"
+          ]
+        },
+        {
+          "expect": "Ввести нижнюю и верхнюю границы для выбранной величины. Проверить равные и перепутанные границы.",
+          "archive": [
+            "5-1-2-1-1",
+            "5-1-2-1-3",
+            "5-1-2-1-2-2",
+            "5-1-2-1-3-1"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-upper.png",
+            "uv5400_quantitative_kinetics/kinetic-lower.png"
+          ]
+        },
+        {
+          "expect": "График использует заданный диапазон. Снять реакцию на неверные границы.",
+          "archive": [
+            "5-1-2-1-2-3",
+            "5-1-2-1-3-3"
+          ],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "KI-ZERO",
+      "mode": "K",
+      "title": "Обнулить кинетику",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "λ, шкала и время заданы, установлена холостая проба.",
+          "archive": [
+            "5-1-4"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-ready.png"
+          ]
+        },
+        {
+          "expect": "Запустить НОЛЬ. Повторить при неподходящем сигнале.",
+          "archive": [],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-zero.png"
+          ]
+        },
+        {
+          "expect": "При успехе доступен запуск после смены пробы. Снять экран отказа.",
+          "archive": [],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-zero-settled.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KI-RUN",
+      "mode": "K",
+      "title": "Запустить и завершить кинетический ряд",
+      "outcomes": [
+        "успех",
+        "прервано",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Ноль получен, проба установлена, шаг и длительность заданы.",
+          "archive": [
+            "5-1-4"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-zero-settled.png"
+          ]
+        },
+        {
+          "expect": "Запустить измерение. Снять первую, промежуточную и последнюю точки. Повторить раннюю остановку и ошибку сигнала.",
+          "archive": [],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-run.png"
+          ]
+        },
+        {
+          "expect": "После заданных 10 с исходный HEX показал завершённый график. Таблица заполненного ряда, прерывание и ошибка требуют собственных прогонов. Поток USART2 содержит 11 строк с отметками времени от 0 до 10 с.",
+          "archive": [
+            "2-1-4-2-4-1",
+            "2-1-4-2-4-2",
+            "5-3-2"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-result.png",
+            "uv5400_routes/release/other-measurements/kinetic-result.png",
+            "uv5400_routes/release/other-measurements/kinetics-print-confirmed.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KI-FILE",
+      "mode": "K",
+      "title": "Сохранить и открыть кинетику",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыта таблица или график завершённой либо прерванной серии.",
+          "archive": [
+            "5-3-2"
+          ],
+          "renode": [
+            "uv5400_quantitative_kinetics/kinetic-data.png",
+            "uv5400_routes/release/kinetics-storage-retry/kinetic-result.png"
+          ]
+        },
+        {
+          "expect": "Сохранить во внутреннюю память и на USB. Открыть из группы «Кинетика», сверить таблицу и график.",
+          "archive": [
+            "8-4"
+          ],
+          "renode": [
+            "uv5400_routes/release/kinetics-storage-retry/kinetics-save.png",
+            "uv5400_routes/release/kinetics-storage-retry/kinetics-save-name-input.png",
+            "uv5400_routes/release/kinetics-storage-retry/kinetics-open-directory.png",
+            "uv5400_persistence/restart/open/kinetics-open-directory.png"
+          ]
+        },
+        {
+          "expect": "Файл содержит λ, единицу, время, шаг и сохранённые точки. Отказ записи допускает повтор. Из штатного списка файлов открыта запись с 11 отсчётами. Повторный CSV совпал с исходным. После полного перезапуска EXE результат открыт штатной клавишей ФАЙЛ, CSV совпал с исходным.",
+          "archive": [],
+          "renode": [
+            "uv5400_routes/release/kinetics-storage-retry/kinetics-open-saved.png",
+            "uv5400_routes/release/kinetics-storage-retry/kinetics-reopened-printed.png",
+            "uv5400_persistence/restart/open/kinetics-open-saved.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MW-CONFIG",
+      "mode": "M",
+      "title": "Задать величину и длины волн",
+      "outcomes": [
+        "успех",
+        "ошибка",
+        "отмена"
+      ],
+      "phases": [
+        {
+          "expect": "Фотометрия → несколько λ. Проверить вход по доступному маршруту.",
+          "archive": [
+            "6-1-1",
+            "6-1-2"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-mode.png",
+            "uv5400_multi_capture/multi-wavelength-list.png",
+            "uv5400_routes/release/route-verified/multi-wavelength-list.png"
+          ]
+        },
+        {
+          "expect": "Выбрать A, %T или E, задать p и λ₁…λₚ. Проверить p=1, p=4, неверный λ, исправление и ВЫХОД.",
+          "archive": [
+            "6-1-2-2-1-1"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-lambda-1-input.png",
+            "uv5400_multi_capture/multi-lambda-2-input.png",
+            "uv5400_multi_capture/multi-lambda-3-input.png",
+            "uv5400_multi_capture/multi-lambda-4-input.png",
+            "uv5400_routes/release/route-verified/multi-lambda-1-input.png",
+            "uv5400_routes/release/route-verified/multi-out-of-range.png",
+            "uv5400_routes/release/route-verified/multi-cancel-draft.png"
+          ]
+        },
+        {
+          "expect": "Подтверждённые λ должны сохраниться. В прогоне исходного HEX введённые значения были видны в редакторе, а при возвращении к списку все четыре позиции показывали 656,1 нм. В исправленном HEX подтверждены 262,2, 431,4, 585,6 и 685,5 нм.",
+          "archive": [
+            "6-1-2-2-4",
+            "6-1-3"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-configured.png",
+            "uv5400_routes/release/route-verified/multi-configured.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MW-ZERO",
+      "mode": "M",
+      "title": "Провести последовательное обнуление",
+      "outcomes": [
+        "успех",
+        "прервано",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Выбраны λ₁…λₚ, установлена холостая проба.",
+          "archive": [
+            "6-1-3"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-ready.png",
+            "uv5400_routes/release/route-verified/multi-ready.png"
+          ]
+        },
+        {
+          "expect": "НОЛЬ выполняет переходы и чтения по всем λ. Проверить остановку и отказ на промежуточной λ.",
+          "archive": [
+            "6-2-1",
+            "6-2-3",
+            "6-2-4"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-zero-request.png",
+            "uv5400_routes/release/route-verified/multi-zero-request.png"
+          ]
+        },
+        {
+          "expect": "Только полный цикл открывает ожидание пробы. После остановки или ошибки требуется полное обнуление.",
+          "archive": [
+            "6-2-5"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-zero-settled.png",
+            "uv5400_routes/release/route-verified/multi-zero-settled.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MW-RUN",
+      "mode": "M",
+      "title": "Измерить по всем λ и сохранить частичную серию",
+      "outcomes": [
+        "успех",
+        "прервано",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Полный ноль завершён, холостая проба заменена образцом.",
+          "archive": [
+            "6-2-5"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-zero-settled.png",
+            "uv5400_routes/release/route-verified/multi-run-table.png"
+          ]
+        },
+        {
+          "expect": "Запуск СТАРТ/СТОП или ВВОД в готовности. СТАРТ/СТОП прерывает серию. ВЫХОД во время работы показывает подсказку. MENU открывает выбор действий при несохранённых строках.",
+          "archive": [
+            "6-2-6",
+            "6-2-7"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-run-table.png",
+            "uv5400_routes/release/route-verified/multi-run-request.png"
+          ]
+        },
+        {
+          "expect": "Полная таблица либо «Измерение прервано» с завершёнными строками и возможностью сохранения. В исходном HEX получена таблица из четырёх строк с одинаковой λ 656,1 нм. Реакция на остановку проверяется отдельно. В исправленном HEX замер завершился четырьмя строками с заданными λ. Прерывание проверено в C-автомате.",
+          "archive": [
+            "6-2-10"
+          ],
+          "renode": [
+            "uv5400_multi_capture/multi-run-settled.png",
+            "uv5400_routes/release/route-verified/multi-run-settled.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MW-FILE",
+      "mode": "M",
+      "title": "Сохранить и открыть результаты с длинами волн",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыта полная или прерванная таблица.",
+          "archive": [],
+          "renode": [
+            "uv5400_routes/release/route-verified/multi-run-settled.png"
+          ]
+        },
+        {
+          "expect": "Сохранить в память или на USB. Открыть файл из группы многоволновых результатов.",
+          "archive": [],
+          "renode": [
+            "uv5400_routes/release/route-verified/photo-save-prompt.png",
+            "uv5400_routes/release/route-verified/photo-save-name-input.png",
+            "uv5400_routes/release/route-verified/photo-open-directory.png",
+            "uv5400_persistence/restart/open/photo-open-directory.png"
+          ]
+        },
+        {
+          "expect": "Для каждой строки проверены порядок, λ, величина и значение. Статус прерывания и число строк сохраняются. Штатное открытие из внутренней памяти подтверждено для полной серии. Повторная распечатка дала тот же CSV. USB требует отдельного прогона. После полного перезапуска EXE результат открыт штатной клавишей ФАЙЛ, CSV совпал с исходным.",
+          "archive": [
+            "8-3"
+          ],
+          "renode": [
+            "uv5400_routes/release/route-verified/photo-open-saved.png",
+            "uv5400_routes/release/route-verified/photo-reopened-print-confirmed.png",
+            "uv5400_persistence/restart/open/photo-open-saved.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SE-DARK",
+      "mode": "S",
+      "title": "Темновой ток, успех и отказ",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть «Темновой ток», снять предыдущие значения.",
+          "archive": [
+            "7-1-1"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-dark.png",
+            "uv5400_routes/release/settings/settings-dark.png"
+          ]
+        },
+        {
+          "expect": "Запустить обновление. Повторить с тестовым отказом АЦП или неподходящим сигналом.",
+          "archive": [
+            "7-1-1-1"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-dark-refresh.png",
+            "uv5400_routes/release/settings/settings-dark-refresh.png"
+          ]
+        },
+        {
+          "expect": "Снять завершённую таблицу или ошибку и проверить, какие значения остаются действующими.",
+          "archive": [
+            "7-1-1-2"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-dark-settled.png",
+            "uv5400_routes/release/settings/settings-dark-settled.png",
+            "uv5400_routes/release/settings/settings-back-dark.png"
+          ]
+        }
+      ],
+      "outcome_frames": {
+        "успех": {
+          "renode": "uv5400_modes_replay/settings-dark-settled.png"
+        },
+        "ошибка": null
+      }
+    },
+    {
+      "id": "SE-CAL",
+      "mode": "S",
+      "title": "Калибровка длины волны, успех и отказ",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть калибровку λ.",
+          "archive": [
+            "7-1-7"
+          ],
+          "renode": [
+            "uv5400_routes/release/settings/settings-calibration.png",
+            "uv5400_persistence/settings-verified/calibration-active.png"
+          ]
+        },
+        {
+          "expect": "Снять движение и поиск отметки. Выполнить сценарии с валидным пиком и с отсутствующим пиком. На 25-й виртуальной секунде исправленный HEX оставался на экране калибровки.",
+          "archive": [
+            "7-1-7-1"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-calibration.png",
+            "uv5400_modes_replay/settings-calibration-after.png",
+            "uv5400_routes/release/settings/settings-calibration-after.png",
+            "uv5400_persistence/settings-verified/calibration-after-40s.png"
+          ]
+        },
+        {
+          "expect": "Снять отдельный кадр для успеха и ошибки. Проверить применённую поправку. При постоянном сигнале АЦП без оптического пика штатная прошивка показала «× Ошибка!» к 80-й виртуальной секунде.",
+          "archive": [
+            "7-1-7-2",
+            "7-1-7-3"
+          ],
+          "renode": [
+            "uv5400_persistence/settings-verified/calibration-after-80s.png"
+          ]
+        }
+      ],
+      "outcome_frames": {
+        "успех": "7-1-7-2",
+        "ошибка": {
+          "renode": "uv5400_persistence/settings-verified/calibration-after-80s.png"
+        }
+      }
+    },
+    {
+      "id": "SE-TIME",
+      "mode": "S",
+      "title": "Настроить дату и время",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть дату, время и день недели.",
+          "archive": [
+            "7-1-6"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-clock.png",
+            "uv5400_routes/release/settings/settings-clock.png",
+            "uv5400_persistence/settings-verified/clock-before.png"
+          ]
+        },
+        {
+          "expect": "Редактировать, подтвердить, отменить. Проверить неверную дату и границу суток.",
+          "archive": [
+            "7-1-6-1",
+            "7-1-6-6"
+          ],
+          "renode": [
+            "uv5400_persistence/settings-verified/clock-cancel-draft.png",
+            "uv5400_persistence/settings-verified/clock-set-day.png",
+            "uv5400_persistence/settings-verified/clock-set-minutes.png"
+          ]
+        },
+        {
+          "expect": "Принятые значения видны в настройках и главном меню. Отмена сохраняет прежние. Отмена сохранила прежнюю дату, подтверждение изменило RTC. При наборе дня 08 сохранился день 18, этот случай требует отдельной проверки редактора.",
+          "archive": [],
+          "renode": [
+            "uv5400_persistence/settings-verified/clock-restored.png",
+            "uv5400_persistence/settings-verified/clock-set-seconds.png",
+            "uv5400_persistence/settings-verified/clock-back-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SE-RESET",
+      "mode": "S",
+      "title": "Отменить или выполнить сброс",
+      "outcomes": [
+        "отмена",
+        "успех"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть подтверждение сброса на изолированной копии виртуального состояния.",
+          "archive": [
+            "7-1-8"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-reset-confirm.png",
+            "uv5400_routes/release/settings/settings-reset-confirm.png",
+            "uv5400_persistence/settings-verified/reset-before.png"
+          ]
+        },
+        {
+          "expect": "Отдельно выбрать «Нет» и «Да». Снять ход подтверждённой операции.",
+          "archive": [
+            "7-1-8-1"
+          ],
+          "renode": [
+            "uv5400_persistence/settings-verified/reset-activated.png"
+          ]
+        },
+        {
+          "expect": "При отмене состояние сохранено. При сбросе проверить настройки, список файлов и экран после перезапуска. Подтверждённый сброс вернул экран настроек. Три системных поля getsettings сохранились в значениях 0 / 1 / 0.",
+          "archive": [],
+          "renode": [
+            "uv5400_routes/release/settings/settings-back-reset-confirm.png",
+            "uv5400_persistence/settings-verified/reset-settled.png"
+          ]
+        }
+      ],
+      "outcome_frames": {
+        "отмена": {
+          "renode": "uv5400_routes/release/settings/settings-back-reset-confirm.png"
+        },
+        "успех": null
+      }
+    },
+    {
+      "id": "SE-ABOUT",
+      "mode": "S",
+      "title": "Открыть «О системе»",
+      "outcomes": [
+        "завершено"
+      ],
+      "phases": [
+        {
+          "expect": "Настройки, строка «О системе».",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Нажать ВВОД и прочитать поля.",
+          "instant": true,
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Зафиксировать модель, версию и дату. ВЫХОД возвращает в настройки. Переход мгновенный.",
+          "archive": [
+            "7-1-9"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-version.png",
+            "uv5400_routes/release/settings/settings-version.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FI-GROUPS",
+      "mode": "S",
+      "title": "Открыть каждую группу файлов",
+      "outcomes": [
+        "успех",
+        "пусто"
+      ],
+      "phases": [
+        {
+          "expect": "Виртуальная память и USB с подготовленными файлами каждого типа.",
+          "archive": [
+            "8-Files-storage navigator"
+          ],
+          "renode": [
+            "uv5400_files_and_multi/files.png"
+          ]
+        },
+        {
+          "expect": "Открыть фотометрию, анализ (кривые, результаты, коэффициенты), кинетику и многоволновой список. Затем повторить на пустом носителе.",
+          "archive": [
+            "8-1",
+            "8-2",
+            "8-4",
+            "8-3"
+          ],
+          "renode": [
+            "uv5400_modes_replay/settings-files-list.png"
+          ]
+        },
+        {
+          "expect": "Сверить содержимое каждого списка и повторить с заполненной памятью. В исходном меню подтверждены фотометрия, кривые, коэффициенты и кинетика. Маршрут отдельной многоволновой группы из архива пока проверяется.",
+          "archive": [
+            "8-2-1",
+            "8-2-2",
+            "8-2-3"
+          ],
+          "renode": [
+            "uv5400_files_and_multi/open-photometry-file.png",
+            "uv5400_modes_replay/settings-files-curves.png",
+            "uv5400_modes_replay/settings-files-coefficients.png",
+            "uv5400_modes_replay/settings-files-kinetics.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FI-ACTIONS",
+      "mode": "S",
+      "title": "Открыть, переименовать, удалить, импортировать, экспортировать",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Выбрать существующий файл в каждой группе приложения.",
+          "archive": [
+            "8-1-1"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Выполнить операции, которые доступны типу. Проверить отмену удаления, занятое имя, повреждённый файл и отключённый USB.",
+          "archive": [
+            "8-1-1-2-1",
+            "8-1-1-3-1",
+            "8-1-1-4",
+            "8-1-1-6"
+          ],
+          "renode": []
+        },
+        {
+          "expect": "Список и содержимое отражают только применённое действие. Показать отказ без потери исходного файла.",
+          "archive": [
+            "8-1-1-2-2"
+          ],
+          "renode": []
+        }
+      ]
+    },
+    {
+      "id": "IO-USB",
+      "mode": "D",
+      "title": "Подключить и отключить виртуальный USB",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть выбор места сохранения. Носитель отключён.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Подключить, записать, безопасно извлечь. Отдельно отключить во время записи и проверить носитель только для чтения.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Скачать готовый файл при успехе. Снять индикации отсутствия, отказа и повторного подключения.",
+          "archive": [],
+          "renode": []
+        }
+      ],
+      "connection_images": [
+        "USB-storage disconnected",
+        "USB-storage connected"
+      ]
+    },
+    {
+      "id": "IO-PRINT",
+      "mode": "D",
+      "title": "Подключить и отключить виртуальный принтер",
+      "outcomes": [
+        "успех",
+        "отмена",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Указать виртуальный принтер или очередь предпросмотра.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Передать результат, проверить «Нет» и отключение до/во время задания.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Видны предпросмотр и статус задания. Проверить русские подписи и отсутствие дублирования при повторе.",
+          "archive": [],
+          "renode": []
+        }
+      ],
+      "connection_images": [
+        "Printer not connected",
+        "Printer connected",
+        "Printer disconnected"
+      ]
+    },
+    {
+      "id": "IO-PC",
+      "mode": "D",
+      "title": "Подключить виртуальный терминал",
+      "outcomes": [
+        "успех",
+        "ошибка"
+      ],
+      "phases": [
+        {
+          "expect": "Открыть пункт связи с ПК и терминал.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "Подключить, отправить подтверждённую команду 5400UV, неподдерживаемую команду и отключить соединение.",
+          "archive": [],
+          "renode": []
+        },
+        {
+          "expect": "В журнале видны точные команды и ответы вместе с состоянием LCD. Ответ неизвестной команды снять отдельно.",
+          "archive": [],
+          "renode": []
+        }
+      ],
+      "connection_images": [
+        "PC disconnected",
+        "PC connected"
+      ]
+    }
+  ]
+}

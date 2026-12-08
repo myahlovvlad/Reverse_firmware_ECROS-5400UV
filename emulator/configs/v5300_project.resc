@@ -1,0 +1,7 @@
+:name: ECROS-5300VI V5300 v1.0.16
+:description: Original STM32F030C8 firmware, paused after startup for inspection.
+
+include @emulator/configs/v5300_boot.resc
+include @emulator/configs/v5300_monitor.py
+emulation RunFor "2.5"
+echo "V5300 monitor: use v5300_cli for a completed input line, v5300_lcd for the framebuffer."

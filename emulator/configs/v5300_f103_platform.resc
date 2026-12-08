@@ -1,0 +1,7 @@
+include @emulator/peripherals/Lcd.cs
+include @emulator/peripherals/UpdateTimer.cs
+include @emulator/peripherals/F103Board.cs
+mach create "ecros_5300vi_f103"
+machine LoadPlatformDescription @emulator/configs/stm32f103c8_board.repl
+include @emulator/configs/v5300_f103_monitor.py
+v5300_f103_release

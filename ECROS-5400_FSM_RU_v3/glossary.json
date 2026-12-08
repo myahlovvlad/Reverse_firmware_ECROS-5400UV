@@ -1,0 +1,2193 @@
+{
+  "schema": "ecros-5400uv-glossary-v1",
+  "firmware_sha256": "fbd207a9910e86908a19fba3ce16f1f0e494e6a6e8b16c2e4bed1daa6549962b",
+  "entries": [
+    {
+      "key": "hex-000",
+      "source": "Таблица HEX",
+      "text_ids": [
+        0
+      ],
+      "en": "Welcome",
+      "ru": "Добро пожаловать",
+      "hex_en": "Welcome",
+      "hex_ru": "Добро пожаловать",
+      "note": ""
+    },
+    {
+      "key": "hex-001",
+      "source": "Таблица HEX",
+      "text_ids": [
+        1
+      ],
+      "en": "Diagnostic",
+      "ru": "Диагностика",
+      "hex_en": "Diagnostic",
+      "hex_ru": "Диагностика",
+      "note": ""
+    },
+    {
+      "key": "hex-002",
+      "source": "Таблица HEX",
+      "text_ids": [
+        2
+      ],
+      "en": "Filter",
+      "ru": "Фильтры",
+      "hex_en": "Filter",
+      "hex_ru": "Фильтры",
+      "note": ""
+    },
+    {
+      "key": "hex-003",
+      "source": "Таблица HEX",
+      "text_ids": [
+        3
+      ],
+      "en": "Lamp",
+      "ru": "Лампы",
+      "hex_en": "Lamp",
+      "hex_ru": "Лампы",
+      "note": ""
+    },
+    {
+      "key": "hex-004",
+      "source": "Таблица HEX",
+      "text_ids": [
+        4
+      ],
+      "en": "Sensor",
+      "ru": "Детектор",
+      "hex_en": "Sensor",
+      "hex_ru": "Детектор",
+      "note": ""
+    },
+    {
+      "key": "hex-005",
+      "source": "Таблица HEX",
+      "text_ids": [
+        5
+      ],
+      "en": "D2 Lamp",
+      "ru": "D2-лампа",
+      "hex_en": "D2 Lamp",
+      "hex_ru": "D2-лампа",
+      "note": ""
+    },
+    {
+      "key": "hex-006",
+      "source": "Таблица HEX",
+      "text_ids": [
+        6
+      ],
+      "en": "W Lamp",
+      "ru": "W-лампа",
+      "hex_en": "W Lamp",
+      "hex_ru": "W-лампа",
+      "note": ""
+    },
+    {
+      "key": "hex-007",
+      "source": "Таблица HEX",
+      "text_ids": [
+        7
+      ],
+      "en": "Wavelength calibration",
+      "ru": "Калибровка λ",
+      "hex_en": "Calib. WL",
+      "hex_ru": "Калибровка λ",
+      "note": ""
+    },
+    {
+      "key": "hex-008",
+      "source": "Таблица HEX",
+      "text_ids": [
+        8
+      ],
+      "en": "System",
+      "ru": "Cистема",
+      "hex_en": "System",
+      "hex_ru": "Cистема",
+      "note": ""
+    },
+    {
+      "key": "hex-009",
+      "source": "Таблица HEX",
+      "text_ids": [
+        9
+      ],
+      "en": "Dark Current",
+      "ru": "Темновой ток",
+      "hex_en": "Dark Current",
+      "hex_ru": "Темновой ток",
+      "note": ""
+    },
+    {
+      "key": "hex-010",
+      "source": "Таблица HEX",
+      "text_ids": [
+        10
+      ],
+      "en": "Sample Holder",
+      "ru": "Держатель кювет",
+      "hex_en": "Sample Holder",
+      "hex_ru": "Держатель кювет",
+      "note": ""
+    },
+    {
+      "key": "hex-011",
+      "source": "Таблица HEX",
+      "text_ids": [
+        11
+      ],
+      "en": "Warm-up",
+      "ru": "Прогрев",
+      "hex_en": "Preheat",
+      "hex_ru": "Preheat",
+      "note": ""
+    },
+    {
+      "key": "hex-012",
+      "source": "Таблица HEX",
+      "text_ids": [
+        12
+      ],
+      "en": "Main menu",
+      "ru": "Главное меню",
+      "hex_en": "Main",
+      "hex_ru": "Main",
+      "note": ""
+    },
+    {
+      "key": "hex-013",
+      "source": "Таблица HEX",
+      "text_ids": [
+        13
+      ],
+      "en": "Connect to PC",
+      "ru": "Связь с ПК",
+      "hex_en": "Connect to PC",
+      "hex_ru": "Связь с ПК",
+      "note": ""
+    },
+    {
+      "key": "hex-014",
+      "source": "Таблица HEX",
+      "text_ids": [
+        14
+      ],
+      "en": "Photometry",
+      "ru": "Фотометрия",
+      "hex_en": "Photometric",
+      "hex_ru": "Фотометрия",
+      "note": ""
+    },
+    {
+      "key": "hex-015",
+      "source": "Таблица HEX",
+      "text_ids": [
+        15
+      ],
+      "en": "Photometric Files",
+      "ru": "Файлы фотометрии",
+      "hex_en": "Photometric Files",
+      "hex_ru": "Файлы фотометрии",
+      "note": ""
+    },
+    {
+      "key": "hex-016",
+      "source": "Таблица HEX",
+      "text_ids": [
+        16
+      ],
+      "en": "Measurement quantity",
+      "ru": "Величина",
+      "hex_en": "Photometric Set",
+      "hex_ru": "Величина",
+      "note": ""
+    },
+    {
+      "key": "hex-017",
+      "source": "Таблица HEX",
+      "text_ids": [
+        17
+      ],
+      "en": "Photometry mode",
+      "ru": "Режим фотометрии",
+      "hex_en": "Photometric Mode",
+      "hex_ru": "Фотометрия",
+      "note": ""
+    },
+    {
+      "key": "hex-018",
+      "source": "Таблица HEX",
+      "text_ids": [
+        18
+      ],
+      "en": "Single wavelength",
+      "ru": "Одна λ",
+      "hex_en": "Single-λ",
+      "hex_ru": "Single-λ",
+      "note": "Один канал измерения по длине волны. Не путать с однолучевой оптической схемой."
+    },
+    {
+      "key": "hex-019",
+      "source": "Таблица HEX",
+      "text_ids": [
+        19
+      ],
+      "en": "Multiple wavelengths",
+      "ru": "Несколько λ",
+      "hex_en": "Multi-λ",
+      "hex_ru": "Multi-λ",
+      "note": ""
+    },
+    {
+      "key": "hex-020",
+      "source": "Таблица HEX",
+      "text_ids": [
+        20
+      ],
+      "en": "λ1",
+      "ru": "λ1",
+      "hex_en": "λ1",
+      "hex_ru": "λ1",
+      "note": ""
+    },
+    {
+      "key": "hex-021",
+      "source": "Таблица HEX",
+      "text_ids": [
+        21
+      ],
+      "en": "λ2",
+      "ru": "λ2",
+      "hex_en": "λ2",
+      "hex_ru": "λ2",
+      "note": ""
+    },
+    {
+      "key": "hex-022",
+      "source": "Таблица HEX",
+      "text_ids": [
+        22
+      ],
+      "en": "λ3",
+      "ru": "λ3",
+      "hex_en": "λ3",
+      "hex_ru": "λ3",
+      "note": ""
+    },
+    {
+      "key": "hex-023",
+      "source": "Таблица HEX",
+      "text_ids": [
+        23
+      ],
+      "en": "λ4",
+      "ru": "λ4",
+      "hex_en": "λ4",
+      "hex_ru": "λ4",
+      "note": ""
+    },
+    {
+      "key": "hex-024",
+      "source": "Таблица HEX",
+      "text_ids": [
+        24
+      ],
+      "en": "Wavelength entry",
+      "ru": "Ввод длины волны",
+      "hex_en": "Multi-λ Set",
+      "hex_ru": "Multi-λ Set",
+      "note": ""
+    },
+    {
+      "key": "hex-025",
+      "source": "Таблица HEX",
+      "text_ids": [
+        25
+      ],
+      "en": "Quantitative analysis",
+      "ru": "Колич. анализ",
+      "hex_en": "Quantitative",
+      "hex_ru": "Колич. анализ",
+      "note": ""
+    },
+    {
+      "key": "hex-026",
+      "source": "Таблица HEX",
+      "text_ids": [
+        26
+      ],
+      "en": "Calibration curve",
+      "ru": "Градуировка",
+      "hex_en": "Standard Curve",
+      "hex_ru": "Градуировка",
+      "note": ""
+    },
+    {
+      "key": "hex-027",
+      "source": "Таблица HEX",
+      "text_ids": [
+        27
+      ],
+      "en": "New curve",
+      "ru": "Новая градуировка",
+      "hex_en": "New Curve",
+      "hex_ru": "Создать",
+      "note": ""
+    },
+    {
+      "key": "hex-028",
+      "source": "Таблица HEX",
+      "text_ids": [
+        28
+      ],
+      "en": "Linear Fit",
+      "ru": "Линейная",
+      "hex_en": "Linear Fit",
+      "hex_ru": "Линейная",
+      "note": ""
+    },
+    {
+      "key": "hex-029",
+      "source": "Таблица HEX",
+      "text_ids": [
+        29
+      ],
+      "en": "Linear Zero",
+      "ru": "Лин. через 0",
+      "hex_en": "Linear Zero",
+      "hex_ru": "Лин. через 0",
+      "note": ""
+    },
+    {
+      "key": "hex-030",
+      "source": "Таблица HEX",
+      "text_ids": [
+        30
+      ],
+      "en": "Std. Curve Files",
+      "ru": "Файлы градуировок",
+      "hex_en": "Std. Curve Files",
+      "hex_ru": "Открыть",
+      "note": ""
+    },
+    {
+      "key": "hex-031",
+      "source": "Таблица HEX",
+      "text_ids": [
+        31
+      ],
+      "en": "Delete STCurve",
+      "ru": "Удалить град-ку",
+      "hex_en": "Delete STCurve",
+      "hex_ru": "Удалить град-ку",
+      "note": ""
+    },
+    {
+      "key": "hex-032",
+      "source": "Таблица HEX",
+      "text_ids": [
+        32
+      ],
+      "en": "Quantitative results",
+      "ru": "Файлы колич. изм.",
+      "hex_en": "Std. Files List",
+      "hex_ru": "Файлы колич. изм.",
+      "note": "Тип сохранённого результата сверяется по маршруту открытия и содержимому файла."
+    },
+    {
+      "key": "hex-033",
+      "source": "Таблица HEX",
+      "text_ids": [
+        33
+      ],
+      "en": "Coefficient",
+      "ru": "Коэффициент",
+      "hex_en": "Coefficient",
+      "hex_ru": "Коэффициент",
+      "note": ""
+    },
+    {
+      "key": "hex-034",
+      "source": "Таблица HEX",
+      "text_ids": [
+        34
+      ],
+      "en": "Coefficient Files",
+      "ru": "Файлы коэффициента",
+      "hex_en": "Coefficient Files",
+      "hex_ru": "Файлы коэффициента",
+      "note": ""
+    },
+    {
+      "key": "hex-035",
+      "source": "Таблица HEX",
+      "text_ids": [
+        35
+      ],
+      "en": "Coefficient Set",
+      "ru": "Ввод коэффициента",
+      "hex_en": "Coefficient Set",
+      "hex_ru": "Ввод коэффициента",
+      "note": ""
+    },
+    {
+      "key": "hex-036",
+      "source": "Таблица HEX",
+      "text_ids": [
+        36
+      ],
+      "en": "Coeff. K",
+      "ru": "Коэфф. К",
+      "hex_en": "Coeff. K",
+      "hex_ru": "Коэфф. К",
+      "note": ""
+    },
+    {
+      "key": "hex-037",
+      "source": "Таблица HEX",
+      "text_ids": [
+        37
+      ],
+      "en": "Coeff. B",
+      "ru": "Коэфф. B",
+      "hex_en": "Coeff. B",
+      "hex_ru": "Коэфф. B",
+      "note": ""
+    },
+    {
+      "key": "hex-038",
+      "source": "Таблица HEX",
+      "text_ids": [
+        38
+      ],
+      "en": "Unit",
+      "ru": "Единицы",
+      "hex_en": "Unit",
+      "hex_ru": "Единицы",
+      "note": ""
+    },
+    {
+      "key": "hex-039",
+      "source": "Таблица HEX",
+      "text_ids": [
+        39
+      ],
+      "en": "Cuvette",
+      "ru": "Кювета",
+      "hex_en": "Cuvette",
+      "hex_ru": "Кювета",
+      "note": ""
+    },
+    {
+      "key": "hex-040",
+      "source": "Таблица HEX",
+      "text_ids": [
+        40
+      ],
+      "en": "Parameters",
+      "ru": "Параметры",
+      "hex_en": "Parameters",
+      "hex_ru": "Параметры",
+      "note": ""
+    },
+    {
+      "key": "hex-041",
+      "source": "Таблица HEX",
+      "text_ids": [
+        41
+      ],
+      "en": "Kinetics",
+      "ru": "Кинетика",
+      "hex_en": "Kinetic",
+      "hex_ru": "Кинетика",
+      "note": ""
+    },
+    {
+      "key": "hex-042",
+      "source": "Таблица HEX",
+      "text_ids": [
+        42
+      ],
+      "en": "Kinetic settings",
+      "ru": "Параметры кинетики",
+      "hex_en": "kinetic Set",
+      "hex_ru": "Кинетика",
+      "note": ""
+    },
+    {
+      "key": "hex-043",
+      "source": "Таблица HEX",
+      "text_ids": [
+        43
+      ],
+      "en": "Measurement quantity",
+      "ru": "Величина",
+      "hex_en": "kinetic Mode",
+      "hex_ru": "Величина",
+      "note": ""
+    },
+    {
+      "key": "hex-044",
+      "source": "Таблица HEX",
+      "text_ids": [
+        44
+      ],
+      "en": "Upper Limit",
+      "ru": "Верх. граница",
+      "hex_en": "Upper Limit",
+      "hex_ru": "Верх. граница",
+      "note": ""
+    },
+    {
+      "key": "hex-045",
+      "source": "Таблица HEX",
+      "text_ids": [
+        45
+      ],
+      "en": "Lower Limit",
+      "ru": "Ниж. граница",
+      "hex_en": "Lower Limit",
+      "hex_ru": "Ниж. граница",
+      "note": ""
+    },
+    {
+      "key": "hex-046",
+      "source": "Таблица HEX",
+      "text_ids": [
+        46
+      ],
+      "en": "Measurement time",
+      "ru": "Время измерения",
+      "hex_en": "Testing Time",
+      "hex_ru": "Время измерения",
+      "note": ""
+    },
+    {
+      "key": "hex-047",
+      "source": "Таблица HEX",
+      "text_ids": [
+        47
+      ],
+      "en": "Kinetic results",
+      "ru": "Данные кинетики",
+      "hex_en": "kinetic Data",
+      "hex_ru": "Кинетика данных",
+      "note": ""
+    },
+    {
+      "key": "hex-048",
+      "source": "Таблица HEX",
+      "text_ids": [
+        48
+      ],
+      "en": "Kinetic files",
+      "ru": "Файлы кинетики",
+      "hex_en": "kinetic Files",
+      "hex_ru": "Файлы кинетики",
+      "note": ""
+    },
+    {
+      "key": "hex-049",
+      "source": "Таблица HEX",
+      "text_ids": [
+        49
+      ],
+      "en": "Settings",
+      "ru": "Настройки",
+      "hex_en": "Setup",
+      "hex_ru": "Настройки",
+      "note": ""
+    },
+    {
+      "key": "hex-050",
+      "source": "Таблица HEX",
+      "text_ids": [
+        50
+      ],
+      "en": "D2 Lamp         ON",
+      "ru": "D2-лампа      вкл",
+      "hex_en": "D2 Lamp         ON",
+      "hex_ru": "D2-лампа      вкл",
+      "note": ""
+    },
+    {
+      "key": "hex-051",
+      "source": "Таблица HEX",
+      "text_ids": [
+        51
+      ],
+      "en": "W Lamp          ON",
+      "ru": "W-лампа       вкл",
+      "hex_en": "W Lamp          ON",
+      "hex_ru": "W-лампа       вкл",
+      "note": ""
+    },
+    {
+      "key": "hex-052",
+      "source": "Таблица HEX",
+      "text_ids": [
+        52
+      ],
+      "en": "Date & Time",
+      "ru": "Дата и время",
+      "hex_en": "Date & Time",
+      "hex_ru": "Дата и время",
+      "note": ""
+    },
+    {
+      "key": "hex-053",
+      "source": "Таблица HEX",
+      "text_ids": [
+        53
+      ],
+      "en": "Dark Reset",
+      "ru": "Темновой ток",
+      "hex_en": "Dark Reset",
+      "hex_ru": "Темновой ток",
+      "note": ""
+    },
+    {
+      "key": "hex-054",
+      "source": "Таблица HEX",
+      "text_ids": [
+        54
+      ],
+      "en": "Lamps Change",
+      "ru": "Смена ламп",
+      "hex_en": "Lamps Change",
+      "hex_ru": "Смена ламп",
+      "note": ""
+    },
+    {
+      "key": "hex-055",
+      "source": "Таблица HEX",
+      "text_ids": [
+        55
+      ],
+      "en": "Files System",
+      "ru": "Файловая система",
+      "hex_en": "Files System",
+      "hex_ru": "Файловая система",
+      "note": ""
+    },
+    {
+      "key": "hex-056",
+      "source": "Таблица HEX",
+      "text_ids": [
+        56
+      ],
+      "en": "File information",
+      "ru": "Информация о файлах",
+      "hex_en": "Files Infomation",
+      "hex_ru": "Информация",
+      "note": ""
+    },
+    {
+      "key": "hex-057",
+      "source": "Таблица HEX",
+      "text_ids": [
+        57
+      ],
+      "en": "Files List",
+      "ru": "Список файлов",
+      "hex_en": "Files List",
+      "hex_ru": "Список файлов",
+      "note": ""
+    },
+    {
+      "key": "hex-058",
+      "source": "Таблица HEX",
+      "text_ids": [
+        58
+      ],
+      "en": "Backup files",
+      "ru": "Резервные копии",
+      "hex_en": "Backup Files",
+      "hex_ru": "Backup файлов",
+      "note": ""
+    },
+    {
+      "key": "hex-059",
+      "source": "Таблица HEX",
+      "text_ids": [
+        59
+      ],
+      "en": "Configuration files",
+      "ru": "Файлы настроек",
+      "hex_en": "Config Files",
+      "hex_ru": "Config файлов",
+      "note": ""
+    },
+    {
+      "key": "hex-060",
+      "source": "Таблица HEX",
+      "text_ids": [
+        60
+      ],
+      "en": "Restore defaults",
+      "ru": "Сброс настроек",
+      "hex_en": "Restore Default",
+      "hex_ru": "Сброс",
+      "note": ""
+    },
+    {
+      "key": "hex-061",
+      "source": "Таблица HEX",
+      "text_ids": [
+        61
+      ],
+      "en": "Delete File",
+      "ru": "Удалить файл",
+      "hex_en": "Delete File",
+      "hex_ru": "Удалить файл",
+      "note": ""
+    },
+    {
+      "key": "hex-062",
+      "source": "Таблица HEX",
+      "text_ids": [
+        62
+      ],
+      "en": "About",
+      "ru": "О системе",
+      "hex_en": "Version",
+      "hex_ru": "О системе",
+      "note": ""
+    },
+    {
+      "key": "hex-063",
+      "source": "Таблица HEX",
+      "text_ids": [
+        63
+      ],
+      "en": "Password",
+      "ru": "Введите пароль",
+      "hex_en": "Password",
+      "hex_ru": "Введите пароль",
+      "note": ""
+    },
+    {
+      "key": "hex-064",
+      "source": "Таблица HEX",
+      "text_ids": [
+        64
+      ],
+      "en": "Debug Page",
+      "ru": "страницы Отладка",
+      "hex_en": "Debug Page",
+      "hex_ru": "страницы Отладка",
+      "note": ""
+    },
+    {
+      "key": "hex-065",
+      "source": "Таблица HEX",
+      "text_ids": [
+        65
+      ],
+      "en": "OP",
+      "ru": "OP",
+      "hex_en": "OP",
+      "hex_ru": "OP",
+      "note": ""
+    },
+    {
+      "key": "hex-066",
+      "source": "Таблица HEX",
+      "text_ids": [
+        66
+      ],
+      "en": "Zero Order",
+      "ru": "Zero Order",
+      "hex_en": "Zero Order",
+      "hex_ru": "Zero Order",
+      "note": ""
+    },
+    {
+      "key": "hex-067",
+      "source": "Таблица HEX",
+      "text_ids": [
+        67
+      ],
+      "en": "Wavelength Offset",
+      "ru": "λ смещение",
+      "hex_en": "Wavelength Offset",
+      "hex_ru": "λ смещение",
+      "note": ""
+    },
+    {
+      "key": "hex-068",
+      "source": "Таблица HEX",
+      "text_ids": [
+        68
+      ],
+      "en": "Language",
+      "ru": "Язык",
+      "hex_en": "Language",
+      "hex_ru": "Язык",
+      "note": ""
+    },
+    {
+      "key": "hex-069",
+      "source": "Таблица HEX",
+      "text_ids": [
+        69
+      ],
+      "en": "Format",
+      "ru": "Format",
+      "hex_en": "Format",
+      "hex_ru": "Format",
+      "note": ""
+    },
+    {
+      "key": "hex-070",
+      "source": "Таблица HEX",
+      "text_ids": [
+        70
+      ],
+      "en": "Model",
+      "ru": "Model",
+      "hex_en": "Model",
+      "hex_ru": "Model",
+      "note": ""
+    },
+    {
+      "key": "hex-071",
+      "source": "Таблица HEX",
+      "text_ids": [
+        71
+      ],
+      "en": "Single/Double Beam",
+      "ru": "Одно-/двух-лучевая схема",
+      "hex_en": "Single/Double Beam",
+      "hex_ru": "Single/Double Beam",
+      "note": ""
+    },
+    {
+      "key": "hex-072",
+      "source": "Таблица HEX",
+      "text_ids": [
+        72
+      ],
+      "en": "Precision",
+      "ru": "Precision",
+      "hex_en": "Precision",
+      "hex_ru": "Precision",
+      "note": ""
+    },
+    {
+      "key": "hex-100",
+      "source": "Таблица HEX",
+      "text_ids": [
+        100
+      ],
+      "en": "Yes",
+      "ru": "Да",
+      "hex_en": "Yes",
+      "hex_ru": "Да",
+      "note": ""
+    },
+    {
+      "key": "hex-101",
+      "source": "Таблица HEX",
+      "text_ids": [
+        101
+      ],
+      "en": "No",
+      "ru": "Нет",
+      "hex_en": "No",
+      "hex_ru": "Нет",
+      "note": ""
+    },
+    {
+      "key": "hex-102",
+      "source": "Таблица HEX",
+      "text_ids": [
+        102
+      ],
+      "en": "On",
+      "ru": "Вкл",
+      "hex_en": "On",
+      "hex_ru": "Вкл",
+      "note": ""
+    },
+    {
+      "key": "hex-103",
+      "source": "Таблица HEX",
+      "text_ids": [
+        103
+      ],
+      "en": "Off",
+      "ru": "Выкл",
+      "hex_en": "Off",
+      "hex_ru": "Выкл",
+      "note": ""
+    },
+    {
+      "key": "hex-104",
+      "source": "Таблица HEX",
+      "text_ids": [
+        104
+      ],
+      "en": "Data List",
+      "ru": "Список данных",
+      "hex_en": "Data List",
+      "hex_ru": "Список данных",
+      "note": ""
+    },
+    {
+      "key": "hex-105",
+      "source": "Таблица HEX",
+      "text_ids": [
+        105
+      ],
+      "en": "Print results",
+      "ru": "Печать результатов",
+      "hex_en": "Print Data",
+      "hex_ru": "Распечатать",
+      "note": ""
+    },
+    {
+      "key": "hex-106",
+      "source": "Таблица HEX",
+      "text_ids": [
+        106
+      ],
+      "en": "Delete Data?",
+      "ru": "Удалить запись?",
+      "hex_en": "Delete Data?",
+      "hex_ru": "Удалить запись?",
+      "note": ""
+    },
+    {
+      "key": "hex-107",
+      "source": "Таблица HEX",
+      "text_ids": [
+        107
+      ],
+      "en": "Save results?",
+      "ru": "Сохранить результаты?",
+      "hex_en": "Save?",
+      "hex_ru": "Сохранить изменения?",
+      "note": ""
+    },
+    {
+      "key": "hex-108",
+      "source": "Таблица HEX",
+      "text_ids": [
+        108
+      ],
+      "en": "A",
+      "ru": "A",
+      "hex_en": "A",
+      "hex_ru": "A",
+      "note": "A · оптическая плотность."
+    },
+    {
+      "key": "hex-109",
+      "source": "Таблица HEX",
+      "text_ids": [
+        109
+      ],
+      "en": "%T",
+      "ru": "%T",
+      "hex_en": "%T",
+      "hex_ru": "%T",
+      "note": "%T · коэффициент пропускания в процентах."
+    },
+    {
+      "key": "hex-110",
+      "source": "Таблица HEX",
+      "text_ids": [
+        110
+      ],
+      "en": "Energy",
+      "ru": "Энергия",
+      "hex_en": "Energy",
+      "hex_ru": "Энергия",
+      "note": "На числовом экране оригинала отображается E."
+    },
+    {
+      "key": "hex-111",
+      "source": "Таблица HEX",
+      "text_ids": [
+        111
+      ],
+      "en": "Gain",
+      "ru": "Усиление",
+      "hex_en": "Gain",
+      "hex_ru": "Усиление",
+      "note": ""
+    },
+    {
+      "key": "hex-112",
+      "source": "Таблица HEX",
+      "text_ids": [
+        112
+      ],
+      "en": "Wavelength",
+      "ru": "Длина волны",
+      "hex_en": "Wavelength",
+      "hex_ru": "Длина волны",
+      "note": ""
+    },
+    {
+      "key": "hex-113",
+      "source": "Таблица HEX",
+      "text_ids": [
+        113
+      ],
+      "en": "UV5",
+      "ru": "UV5",
+      "hex_en": "UV5",
+      "hex_ru": "UV5",
+      "note": ""
+    },
+    {
+      "key": "hex-114",
+      "source": "Таблица HEX",
+      "text_ids": [
+        114
+      ],
+      "en": "VIS5",
+      "ru": "VIS5",
+      "hex_en": "VIS5",
+      "hex_ru": "VIS5",
+      "note": ""
+    },
+    {
+      "key": "hex-115",
+      "source": "Таблица HEX",
+      "text_ids": [
+        115
+      ],
+      "en": "Single Beam",
+      "ru": "Single Beam",
+      "hex_en": "Single Beam",
+      "hex_ru": "Single Beam",
+      "note": ""
+    },
+    {
+      "key": "hex-116",
+      "source": "Таблица HEX",
+      "text_ids": [
+        116
+      ],
+      "en": "Double Beam",
+      "ru": "Double Beam",
+      "hex_en": "Double Beam",
+      "hex_ru": "Double Beam",
+      "note": ""
+    },
+    {
+      "key": "hex-117",
+      "source": "Таблица HEX",
+      "text_ids": [
+        117
+      ],
+      "en": "Precision (3/1)",
+      "ru": "Precision (3/1)",
+      "hex_en": "Precision (3/1)",
+      "hex_ru": "Precision (3/1)",
+      "note": ""
+    },
+    {
+      "key": "hex-118",
+      "source": "Таблица HEX",
+      "text_ids": [
+        118
+      ],
+      "en": "Precision (4/2)",
+      "ru": "Precision (4/2)",
+      "hex_en": "Precision (4/2)",
+      "hex_ru": "Precision (4/2)",
+      "note": ""
+    },
+    {
+      "key": "hex-119",
+      "source": "Таблица HEX",
+      "text_ids": [
+        119
+      ],
+      "en": "Warm-up",
+      "ru": "Прогрев",
+      "hex_en": "Warming up...",
+      "hex_ru": "Прогрев",
+      "note": ""
+    },
+    {
+      "key": "hex-120",
+      "source": "Таблица HEX",
+      "text_ids": [
+        120
+      ],
+      "en": "Any key to Skip",
+      "ru": "Любая кнопка - пропуск",
+      "hex_en": "Any key to Skip",
+      "hex_ru": "Esc - пропуск",
+      "note": "Русский слот исходного HEX показывает ESC. В Renode проверен пропуск также кнопкой ↓."
+    },
+    {
+      "key": "hex-121",
+      "source": "Таблица HEX",
+      "text_ids": [
+        121
+      ],
+      "en": "PC Connecting...",
+      "ru": "Связь с ПК ...",
+      "hex_en": "PC Connecting...",
+      "hex_ru": "Связь с ПК ...",
+      "note": ""
+    },
+    {
+      "key": "hex-122",
+      "source": "Таблица HEX",
+      "text_ids": [
+        122
+      ],
+      "en": "No Keypad",
+      "ru": "Без клавиатуры",
+      "hex_en": "No Keypad",
+      "hex_ru": "Без клавиатуры",
+      "note": ""
+    },
+    {
+      "key": "hex-123",
+      "source": "Таблица HEX",
+      "text_ids": [
+        123
+      ],
+      "en": "λ",
+      "ru": "λ",
+      "hex_en": "λ",
+      "hex_ru": "λ",
+      "note": ""
+    },
+    {
+      "key": "hex-124",
+      "source": "Таблица HEX",
+      "text_ids": [
+        124
+      ],
+      "en": "Enter λ (nm):",
+      "ru": "Введите λ, нм:",
+      "hex_en": "Enter λ (nm):",
+      "hex_ru": "Введите λ, нм:",
+      "note": ""
+    },
+    {
+      "key": "hex-125",
+      "source": "Таблица HEX",
+      "text_ids": [
+        125
+      ],
+      "en": "nm",
+      "ru": "нм",
+      "hex_en": "nm",
+      "hex_ru": "нм",
+      "note": ""
+    },
+    {
+      "key": "hex-126",
+      "source": "Таблица HEX",
+      "text_ids": [
+        126
+      ],
+      "en": "Printing...",
+      "ru": "Печать...",
+      "hex_en": "Printing...",
+      "hex_ru": "Печать...",
+      "note": ""
+    },
+    {
+      "key": "hex-127",
+      "source": "Таблица HEX",
+      "text_ids": [
+        127
+      ],
+      "en": "Enter file name:",
+      "ru": "Введите имя файла:",
+      "hex_en": "Enter file name:",
+      "hex_ru": "Введите имя файла:",
+      "note": ""
+    },
+    {
+      "key": "hex-128",
+      "source": "Таблица HEX",
+      "text_ids": [
+        128
+      ],
+      "en": "Open file",
+      "ru": "Открыть файл",
+      "hex_en": "Open The File",
+      "hex_ru": "Open The File",
+      "note": ""
+    },
+    {
+      "key": "hex-129",
+      "source": "Таблица HEX",
+      "text_ids": [
+        129
+      ],
+      "en": "Number of standards (2–8)",
+      "ru": "Число стандартов (2–8)",
+      "hex_en": "Number of Std.:(2-8)",
+      "hex_ru": "Количество:(2-8)",
+      "note": "Диапазон 2–8 указан в строке исходного HEX."
+    },
+    {
+      "key": "hex-130",
+      "source": "Таблица HEX",
+      "text_ids": [
+        130
+      ],
+      "en": "No.",
+      "ru": "No.",
+      "hex_en": "No.",
+      "hex_ru": "No.",
+      "note": ""
+    },
+    {
+      "key": "hex-131",
+      "source": "Таблица HEX",
+      "text_ids": [
+        131
+      ],
+      "en": "Insert Standard",
+      "ru": "Вставьте стандарт",
+      "hex_en": "Insert Standard",
+      "hex_ru": "Вставьте стандарт",
+      "note": ""
+    },
+    {
+      "key": "hex-132",
+      "source": "Таблица HEX",
+      "text_ids": [
+        132
+      ],
+      "en": "Enter Conc. :",
+      "ru": "Концентрация :",
+      "hex_en": "Enter Conc. :",
+      "hex_ru": "Концентрация :",
+      "note": ""
+    },
+    {
+      "key": "hex-133",
+      "source": "Таблица HEX",
+      "text_ids": [
+        133
+      ],
+      "en": "(START) to Measure",
+      "ru": "СТАРТ - измерить",
+      "hex_en": "(START) to Measure",
+      "hex_ru": "СТАРТ - измерить",
+      "note": ""
+    },
+    {
+      "key": "hex-134",
+      "source": "Таблица HEX",
+      "text_ids": [
+        134
+      ],
+      "en": "A = K * c + B",
+      "ru": "A = K * c + B",
+      "hex_en": "A = K * c + B",
+      "hex_ru": "A = K * c + B",
+      "note": ""
+    },
+    {
+      "key": "hex-135",
+      "source": "Таблица HEX",
+      "text_ids": [
+        135
+      ],
+      "en": "Enter Optical Length:",
+      "ru": "Введите длину:",
+      "hex_en": "Enter Optical Length:",
+      "hex_ru": "Введите длину:",
+      "note": ""
+    },
+    {
+      "key": "hex-136",
+      "source": "Таблица HEX",
+      "text_ids": [
+        136
+      ],
+      "en": "Length (mm) =",
+      "ru": "Длина (мм) =",
+      "hex_en": "Length (mm) =",
+      "hex_ru": "длину (mm) =",
+      "note": ""
+    },
+    {
+      "key": "hex-137",
+      "source": "Таблица HEX",
+      "text_ids": [
+        137
+      ],
+      "en": "Total Time(10-1200)",
+      "ru": "Время изм-я(10-1200)",
+      "hex_en": "Total Time(10-1200)",
+      "hex_ru": "Время изм-я(10-1200)",
+      "note": "Строка исходного HEX содержит диапазон 10–1200. Граничные значения проверяются отдельно."
+    },
+    {
+      "key": "hex-138",
+      "source": "Таблица HEX",
+      "text_ids": [
+        138
+      ],
+      "en": "Time =",
+      "ru": "Время =",
+      "hex_en": "Time =",
+      "hex_ru": "Время =",
+      "note": ""
+    },
+    {
+      "key": "hex-139",
+      "source": "Таблица HEX",
+      "text_ids": [
+        139
+      ],
+      "en": "s",
+      "ru": "с",
+      "hex_en": "s",
+      "hex_ru": "с",
+      "note": ""
+    },
+    {
+      "key": "hex-140",
+      "source": "Таблица HEX",
+      "text_ids": [
+        140
+      ],
+      "en": "μg/L",
+      "ru": "мкг/л",
+      "hex_en": "μg/L",
+      "hex_ru": "мкг/л",
+      "note": ""
+    },
+    {
+      "key": "hex-141",
+      "source": "Таблица HEX",
+      "text_ids": [
+        141
+      ],
+      "en": "mg/L",
+      "ru": "мг/л",
+      "hex_en": "mg/L",
+      "hex_ru": "мг/л",
+      "note": ""
+    },
+    {
+      "key": "hex-142",
+      "source": "Таблица HEX",
+      "text_ids": [
+        142
+      ],
+      "en": "g/L",
+      "ru": "г/л",
+      "hex_en": "g/L",
+      "hex_ru": "г/л",
+      "note": ""
+    },
+    {
+      "key": "hex-143",
+      "source": "Таблица HEX",
+      "text_ids": [
+        143
+      ],
+      "en": "ml/L",
+      "ru": "мл/л",
+      "hex_en": "ml/L",
+      "hex_ru": "мл/л",
+      "note": ""
+    },
+    {
+      "key": "hex-144",
+      "source": "Таблица HEX",
+      "text_ids": [
+        144
+      ],
+      "en": "mmol/L",
+      "ru": "ммоль/л",
+      "hex_en": "mmol/L",
+      "hex_ru": "моль/л",
+      "note": "Исходные RU/EN различаются в тысячу раз по обозначению. Замена подписи требует проверки расчёта."
+    },
+    {
+      "key": "hex-145",
+      "source": "Таблица HEX",
+      "text_ids": [
+        145
+      ],
+      "en": "mg/kg",
+      "ru": "мг/кг",
+      "hex_en": "mg/kg",
+      "hex_ru": "мг/кг",
+      "note": ""
+    },
+    {
+      "key": "hex-146",
+      "source": "Таблица HEX",
+      "text_ids": [
+        146
+      ],
+      "en": "%",
+      "ru": "%",
+      "hex_en": "%",
+      "hex_ru": "%",
+      "note": ""
+    },
+    {
+      "key": "hex-147",
+      "source": "Таблица HEX",
+      "text_ids": [
+        147
+      ],
+      "en": "TCU",
+      "ru": "TCU",
+      "hex_en": "TCU",
+      "hex_ru": "TCU",
+      "note": ""
+    },
+    {
+      "key": "hex-148",
+      "source": "Таблица HEX",
+      "text_ids": [
+        148
+      ],
+      "en": "Success!",
+      "ru": "Успешно!",
+      "hex_en": "Success!",
+      "hex_ru": "Успешно!",
+      "note": ""
+    },
+    {
+      "key": "hex-149",
+      "source": "Таблица HEX",
+      "text_ids": [
+        149
+      ],
+      "en": "Error!",
+      "ru": "Ошибка!",
+      "hex_en": "Error!",
+      "hex_ru": "Ошибка!",
+      "note": ""
+    },
+    {
+      "key": "hex-150",
+      "source": "Таблица HEX",
+      "text_ids": [
+        150
+      ],
+      "en": "Time: ",
+      "ru": "Время: ",
+      "hex_en": "Time: ",
+      "hex_ru": "Время: ",
+      "note": ""
+    },
+    {
+      "key": "hex-151",
+      "source": "Таблица HEX",
+      "text_ids": [
+        151
+      ],
+      "en": "Date: ",
+      "ru": "Дата: ",
+      "hex_en": "Data: ",
+      "hex_ru": "Дата: ",
+      "note": ""
+    },
+    {
+      "key": "hex-152",
+      "source": "Таблица HEX",
+      "text_ids": [
+        152
+      ],
+      "en": "Week:",
+      "ru": "День недели:",
+      "hex_en": "Week:",
+      "hex_ru": "День недели:",
+      "note": ""
+    },
+    {
+      "key": "hex-153",
+      "source": "Таблица HEX",
+      "text_ids": [
+        153
+      ],
+      "en": "(ENTER) to Refresh",
+      "ru": "ВВОД - обновить",
+      "hex_en": "(ENTER) to Refresh",
+      "hex_ru": "ВВОД - обновить",
+      "note": ""
+    },
+    {
+      "key": "hex-154",
+      "source": "Таблица HEX",
+      "text_ids": [
+        154
+      ],
+      "en": "Moving to wavelength…",
+      "ru": "Установка λ…",
+      "hex_en": "λ Moving...",
+      "hex_ru": "В процессе...",
+      "note": ""
+    },
+    {
+      "key": "hex-155",
+      "source": "Таблица HEX",
+      "text_ids": [
+        155
+      ],
+      "en": "Files Ver:",
+      "ru": "Версия:",
+      "hex_en": "Files Ver:",
+      "hex_ru": "Версия:",
+      "note": ""
+    },
+    {
+      "key": "hex-156",
+      "source": "Таблица HEX",
+      "text_ids": [
+        156
+      ],
+      "en": "Files Num:",
+      "ru": "Кол-во:",
+      "hex_en": "Files Num:",
+      "hex_ru": "Кол-во:",
+      "note": ""
+    },
+    {
+      "key": "hex-157",
+      "source": "Таблица HEX",
+      "text_ids": [
+        157
+      ],
+      "en": "Used:",
+      "ru": "Занято:",
+      "hex_en": "Used:",
+      "hex_ru": "Занято:",
+      "note": ""
+    },
+    {
+      "key": "hex-158",
+      "source": "Таблица HEX",
+      "text_ids": [
+        158
+      ],
+      "en": "Free:",
+      "ru": "Свободно:",
+      "hex_en": "Free:",
+      "hex_ru": "Свободно:",
+      "note": ""
+    },
+    {
+      "key": "hex-159",
+      "source": "Таблица HEX",
+      "text_ids": [
+        159
+      ],
+      "en": "Export to USB",
+      "ru": "Записать на USB",
+      "hex_en": "Copy File to USB",
+      "hex_ru": "Записать на USB",
+      "note": ""
+    },
+    {
+      "key": "hex-160",
+      "source": "Таблица HEX",
+      "text_ids": [
+        160
+      ],
+      "en": "Model:",
+      "ru": "Модель:",
+      "hex_en": "Model:",
+      "hex_ru": "Модель:",
+      "note": ""
+    },
+    {
+      "key": "hex-161",
+      "source": "Таблица HEX",
+      "text_ids": [
+        161
+      ],
+      "en": "Soft Ver:",
+      "ru": "ПО:",
+      "hex_en": "Soft Ver:",
+      "hex_ru": "ПО:",
+      "note": ""
+    },
+    {
+      "key": "hex-162",
+      "source": "Таблица HEX",
+      "text_ids": [
+        162
+      ],
+      "en": "Rel.Date:",
+      "ru": "Дата:",
+      "hex_en": "Rel.Date:",
+      "hex_ru": "Дата:",
+      "note": ""
+    },
+    {
+      "key": "hex-163",
+      "source": "Таблица HEX",
+      "text_ids": [
+        163
+      ],
+      "en": "Red",
+      "ru": "Красный",
+      "hex_en": "Red",
+      "hex_ru": "Красный",
+      "note": ""
+    },
+    {
+      "key": "hex-164",
+      "source": "Таблица HEX",
+      "text_ids": [
+        164
+      ],
+      "en": "Orange",
+      "ru": "Оранжев",
+      "hex_en": "Orange",
+      "hex_ru": "Оранжев",
+      "note": ""
+    },
+    {
+      "key": "hex-165",
+      "source": "Таблица HEX",
+      "text_ids": [
+        165
+      ],
+      "en": "Blue",
+      "ru": "Синий",
+      "hex_en": "Blue",
+      "hex_ru": "Синий",
+      "note": ""
+    },
+    {
+      "key": "hex-166",
+      "source": "Таблица HEX",
+      "text_ids": [
+        166
+      ],
+      "en": "Purple",
+      "ru": "Фиолетов",
+      "hex_en": "Purple",
+      "hex_ru": "Фиолетов",
+      "note": ""
+    },
+    {
+      "key": "hex-167",
+      "source": "Таблица HEX",
+      "text_ids": [
+        167
+      ],
+      "en": "Black",
+      "ru": "Черный",
+      "hex_en": "Black",
+      "hex_ru": "Черный",
+      "note": ""
+    },
+    {
+      "key": "hex-168",
+      "source": "Таблица HEX",
+      "text_ids": [
+        168
+      ],
+      "en": "Block",
+      "ru": "Блок",
+      "hex_en": "Block",
+      "hex_ru": "Блок",
+      "note": ""
+    },
+    {
+      "key": "hex-169",
+      "source": "Таблица HEX",
+      "text_ids": [
+        169
+      ],
+      "en": "BLANK",
+      "ru": "НОЛЬ",
+      "hex_en": "Blank",
+      "hex_ru": "эталон",
+      "note": "Контекст холостой пробы. В фотометрии встречается также ID 178."
+    },
+    {
+      "key": "hex-170",
+      "source": "Таблица HEX",
+      "text_ids": [
+        170
+      ],
+      "en": "Unused",
+      "ru": "Неиспол",
+      "hex_en": "Unused",
+      "hex_ru": "Неиспол",
+      "note": ""
+    },
+    {
+      "key": "hex-171",
+      "source": "Таблица HEX",
+      "text_ids": [
+        171
+      ],
+      "en": "Sunday",
+      "ru": "Вс",
+      "hex_en": "Sunday",
+      "hex_ru": "Вс",
+      "note": ""
+    },
+    {
+      "key": "hex-172",
+      "source": "Таблица HEX",
+      "text_ids": [
+        172
+      ],
+      "en": "Monday",
+      "ru": "Пн",
+      "hex_en": "Monday",
+      "hex_ru": "Пн",
+      "note": ""
+    },
+    {
+      "key": "hex-173",
+      "source": "Таблица HEX",
+      "text_ids": [
+        173
+      ],
+      "en": "Tuesday",
+      "ru": "Вт",
+      "hex_en": "Tuesday",
+      "hex_ru": "Вт",
+      "note": ""
+    },
+    {
+      "key": "hex-174",
+      "source": "Таблица HEX",
+      "text_ids": [
+        174
+      ],
+      "en": "Wednesday",
+      "ru": "Ср",
+      "hex_en": "Wednesday",
+      "hex_ru": "Ср",
+      "note": ""
+    },
+    {
+      "key": "hex-175",
+      "source": "Таблица HEX",
+      "text_ids": [
+        175
+      ],
+      "en": "Thursday",
+      "ru": "Чт",
+      "hex_en": "Thursday",
+      "hex_ru": "Чт",
+      "note": ""
+    },
+    {
+      "key": "hex-176",
+      "source": "Таблица HEX",
+      "text_ids": [
+        176
+      ],
+      "en": "Friday",
+      "ru": "Пт",
+      "hex_en": "Friday",
+      "hex_ru": "Пт",
+      "note": ""
+    },
+    {
+      "key": "hex-177",
+      "source": "Таблица HEX",
+      "text_ids": [
+        177
+      ],
+      "en": "Saturday",
+      "ru": "Сб",
+      "hex_en": "Saturday",
+      "hex_ru": "Сб",
+      "note": ""
+    },
+    {
+      "key": "hex-178",
+      "source": "Таблица HEX",
+      "text_ids": [
+        178
+      ],
+      "en": "BLANK",
+      "ru": "НОЛЬ",
+      "hex_en": "BLANK",
+      "hex_ru": "эталон",
+      "note": ""
+    },
+    {
+      "key": "hex-179",
+      "source": "Таблица HEX",
+      "text_ids": [
+        179
+      ],
+      "en": "Curve Factor",
+      "ru": "Уравнение град-ки",
+      "hex_en": "Curve Factor",
+      "hex_ru": "Уравнение град-ки",
+      "note": ""
+    },
+    {
+      "key": "hex-180",
+      "source": "Таблица HEX",
+      "text_ids": [
+        180
+      ],
+      "en": "Time",
+      "ru": "Время,c",
+      "hex_en": "Time",
+      "hex_ru": "Время,c",
+      "note": ""
+    },
+    {
+      "key": "hex-181",
+      "source": "Таблица HEX",
+      "text_ids": [
+        181
+      ],
+      "en": "MOVING",
+      "ru": "УСТАНОВКА",
+      "hex_en": "MOVING",
+      "hex_ru": "MOVING",
+      "note": ""
+    },
+    {
+      "key": "hex-300",
+      "source": "Таблица HEX",
+      "text_ids": [
+        300
+      ],
+      "en": "English",
+      "ru": "Английский",
+      "hex_en": "English",
+      "hex_ru": "Английский",
+      "note": ""
+    },
+    {
+      "key": "hex-301",
+      "source": "Таблица HEX",
+      "text_ids": [
+        301
+      ],
+      "en": "Chinese",
+      "ru": "Китайский",
+      "hex_en": "Chinese",
+      "hex_ru": "Китайский",
+      "note": ""
+    },
+    {
+      "key": "hex-302",
+      "source": "Таблица HEX",
+      "text_ids": [
+        302
+      ],
+      "en": "Russian",
+      "ru": "Русский",
+      "hex_en": "Russian",
+      "hex_ru": "Русский",
+      "note": ""
+    },
+    {
+      "key": "hex-303",
+      "source": "Таблица HEX",
+      "text_ids": [
+        303
+      ],
+      "en": "Spanish",
+      "ru": "Испанский",
+      "hex_en": "Spanish",
+      "hex_ru": "Испанский",
+      "note": ""
+    },
+    {
+      "key": "key-01",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "FILE",
+      "ru": "ФАЙЛ"
+    },
+    {
+      "key": "key-02",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "CLEAR",
+      "ru": "ОЧИСТИТЬ"
+    },
+    {
+      "key": "key-03",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "PRINT",
+      "ru": "ПЕЧАТЬ"
+    },
+    {
+      "key": "key-04",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "PARAMETER",
+      "ru": "ПАРАМЕТР"
+    },
+    {
+      "key": "key-05",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "SET λ",
+      "ru": "λ"
+    },
+    {
+      "key": "key-06",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "ZERO",
+      "ru": "НОЛЬ"
+    },
+    {
+      "key": "key-07",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "START/STOP",
+      "ru": "СТАРТ/СТОП"
+    },
+    {
+      "key": "key-08",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "ENTER",
+      "ru": "ВВОД"
+    },
+    {
+      "key": "key-09",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "ESC",
+      "ru": "ВЫХОД"
+    },
+    {
+      "key": "key-10",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "1",
+      "ru": "1"
+    },
+    {
+      "key": "key-11",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "2 ABC",
+      "ru": "2 ABC"
+    },
+    {
+      "key": "key-12",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "3 DEF",
+      "ru": "3 DEF"
+    },
+    {
+      "key": "key-13",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "4 GHI",
+      "ru": "4 GHI"
+    },
+    {
+      "key": "key-14",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "5 JKL",
+      "ru": "5 JKL"
+    },
+    {
+      "key": "key-15",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "6 MNO",
+      "ru": "6 MNO"
+    },
+    {
+      "key": "key-16",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "7 PQRS",
+      "ru": "7 PQRS"
+    },
+    {
+      "key": "key-17",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "8 TUV",
+      "ru": "8 TUV"
+    },
+    {
+      "key": "key-18",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "9 WXYZ",
+      "ru": "9 WXYZ"
+    },
+    {
+      "key": "key-19",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "0",
+      "ru": "0"
+    },
+    {
+      "key": "key-20",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "↑",
+      "ru": "↑"
+    },
+    {
+      "key": "key-21",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "↓",
+      "ru": "↓"
+    },
+    {
+      "key": "key-22",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": ".",
+      "ru": "."
+    },
+    {
+      "key": "key-23",
+      "source": "Архив панели",
+      "text_ids": [],
+      "en": "-",
+      "ru": "-"
+    },
+    {
+      "key": "absorbance",
+      "source": "Двойник",
+      "text_ids": [
+        108
+      ],
+      "en": "Absorbance",
+      "ru": "Оптическая плотность"
+    },
+    {
+      "key": "transmittance",
+      "source": "Двойник",
+      "text_ids": [
+        109
+      ],
+      "en": "Transmittance",
+      "ru": "Пропускание"
+    },
+    {
+      "key": "energy",
+      "source": "Двойник",
+      "text_ids": [
+        110
+      ],
+      "en": "Energy",
+      "ru": "Энергия"
+    },
+    {
+      "key": "replicate",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Replicate",
+      "ru": "Параллельное измерение"
+    },
+    {
+      "key": "blanking",
+      "source": "Двойник",
+      "text_ids": [
+        169,
+        178
+      ],
+      "en": "Blanking",
+      "ru": "Обнуление по эталону"
+    },
+    {
+      "key": "sample",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Sample",
+      "ru": "Проба"
+    },
+    {
+      "key": "standard",
+      "source": "Двойник",
+      "text_ids": [
+        129,
+        131
+      ],
+      "en": "Calibration standard",
+      "ru": "Стандартный образец"
+    },
+    {
+      "key": "interval",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Sampling interval",
+      "ru": "Шаг измерений"
+    },
+    {
+      "key": "internal",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Internal memory",
+      "ru": "Внутренняя память"
+    },
+    {
+      "key": "usb",
+      "source": "Двойник",
+      "text_ids": [
+        159
+      ],
+      "en": "USB storage",
+      "ru": "USB-накопитель"
+    },
+    {
+      "key": "preview",
+      "source": "Двойник",
+      "text_ids": [
+        105,
+        126
+      ],
+      "en": "Print preview",
+      "ru": "Предпросмотр печати"
+    },
+    {
+      "key": "terminal",
+      "source": "Двойник",
+      "text_ids": [
+        13,
+        121
+      ],
+      "en": "Virtual terminal",
+      "ru": "Виртуальный терминал"
+    },
+    {
+      "key": "interrupted",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Measurement interrupted",
+      "ru": "Измерение прервано"
+    },
+    {
+      "key": "confirm-stop",
+      "source": "Двойник",
+      "text_ids": [],
+      "en": "Press START/STOP to stop",
+      "ru": "Для остановки нажмите СТАРТ/СТОП"
+    }
+  ]
+}

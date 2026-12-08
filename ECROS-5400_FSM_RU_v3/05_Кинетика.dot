@@ -1,0 +1,59 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=14, labelloc=t, label="ECROS-5400 — кинетика", pad=0.25, nodesep=0.35, ranksep=0.65, splines=polyline, compound=true, newrank=true];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10, margin="0.10,0.07", color="#607D8B", penwidth=1.0];
+edge [fontname="DejaVu Sans", fontsize=8.7, color="#455A64", arrowsize=0.65];
+subgraph cluster_0 { label="Запуск и главное меню"; color="#B0BEC5"; penwidth=1.0; style="rounded";
+START [label="[0] Служебное\nВключение прибора", fillcolor="#ECEFF1", URL="states/START.html", target="_top", tooltip="Исходная точка запуска прибора."];
+DIAG_FILTER [label="[0] Служебное\nДиагностика фильтра\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_FILTER.html", target="_top", tooltip="Проверка блока фильтров при запуске."];
+DIAG_LAMPS [label="[0] Служебное\nДиагностика ламп\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_LAMPS.html", target="_top", tooltip="Общая проверка ламп."];
+DIAG_DETECTOR [label="[0] Служебное\nДиагностика детектора\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_DETECTOR.html", target="_top", tooltip="Проверка детектора при старте."];
+DIAG_W [label="[0] Служебное\nДиагностика W-лампы\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_W.html", target="_top", tooltip="Проверка вольфрамовой лампы."];
+DIAG_D2 [label="[0] Служебное\nДиагностика D2-лампы\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_D2.html", target="_top", tooltip="Проверка дейтериевой лампы."];
+DIAG_WL [label="[0] Служебное\nДиагностика / калибровка λ\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_WL.html", target="_top", tooltip="Проверка / калибровка длины волны при старте."];
+DIAG_SYSTEM [label="[0] Служебное\nДиагностика системы\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_SYSTEM.html", target="_top", tooltip="Проверка системных подсистем."];
+DIAG_DARK [label="[0] Служебное\nДиагностика тёмного тока\nпроцесс / успех / ошибка", fillcolor="#ECEFF1", URL="states/DIAG_DARK.html", target="_top", tooltip="Проверка темнового тока."];
+WARM [label="[0] Служебное\nПрогрев", fillcolor="#ECEFF1", URL="states/WARM.html", target="_top", tooltip="Экран прогрева прибора."];
+WAIT [label="[0] Служебное\nОжидание завершения запуска", fillcolor="#ECEFF1", URL="states/WAIT.html", target="_top", tooltip="Ожидание перехода в главное меню."];
+MAIN [label="[0] Служебное\nГлавное меню\nФотометрия / Колич. анализ /\nМноговолновый / Кинетика / Настройки", fillcolor="#ECEFF1", URL="states/MAIN.html", target="_top", tooltip="Главное меню с выбором режима."];
+}
+subgraph cluster_1 { label="Кинетика"; color="#B0BEC5"; penwidth=1.0; style="rounded";
+K_MODE [label="[1] Параметры\nКинетика: режим A / %T / E", fillcolor="#E3F2FD", URL="states/K_MODE.html", target="_top", tooltip="Выбор режима кинетики."];
+K_LAYERS [label="[1] Параметры\nКинетика: верхняя / нижняя границы", fillcolor="#E3F2FD", URL="states/K_LAYERS.html", target="_top", tooltip="Задание границ шкалы."];
+K_TIME [label="[1] Параметры\nКинетика: шаг и общее время", fillcolor="#E3F2FD", URL="states/K_TIME.html", target="_top", tooltip="Настройка шага и общего времени."];
+K_NEXT [label="[1] Параметры\nКинетика: подтверждение параметров", fillcolor="#E3F2FD", URL="states/K_NEXT.html", target="_top", tooltip="Подтверждение параметров перед измерением."];
+K_GRAPH [label="[3] Результаты\nКинетика: график A=f(t) / %T=f(t)", fillcolor="#E8F5E9", URL="states/K_GRAPH.html", target="_top", tooltip="Графическое представление кинетики."];
+K_TABLE [label="[3] Результаты\nКинетика: таблица результатов", fillcolor="#E8F5E9", URL="states/K_TABLE.html", target="_top", tooltip="Табличное представление результатов."];
+}
+MAIN [label="[0] Служебное\nГлавное меню\nФотометрия / Колич. анализ /\nМноговолновый / Кинетика / Настройки", fillcolor="#ECEFF1", URL="states/MAIN.html", target="_top", tooltip="Главное меню с выбором режима."];
+START -> DIAG_FILTER [label="авто: запуск"];
+DIAG_FILTER -> DIAG_LAMPS [label="авто: этап 2"];
+DIAG_LAMPS -> DIAG_DETECTOR [label="авто: этап 3"];
+DIAG_DETECTOR -> DIAG_W [label="авто: этап 4"];
+DIAG_W -> DIAG_D2 [label="авто: этап 5"];
+DIAG_D2 -> DIAG_WL [label="авто: этап 6"];
+DIAG_WL -> DIAG_SYSTEM [label="авто: этап 7"];
+DIAG_SYSTEM -> DIAG_DARK [label="авто: этап 8"];
+DIAG_DARK -> WARM [label="авто: далее"];
+WARM -> WAIT [label="таймер: прогрев завершён"];
+WAIT -> MAIN [label="авто: вход в меню"];
+MAIN -> K_MODE [label="ВВОД: Кинетика"];
+K_MODE -> K_LAYERS [label="ВВОД: далее"];
+K_LAYERS -> K_TIME [label="ВВОД: далее"];
+K_TIME -> K_NEXT [label="ВВОД: далее"];
+K_NEXT -> K_GRAPH [label="СТАРТ/СТОП"];
+K_GRAPH -> K_TABLE [label="ВВОД: таблица"];
+K_TABLE -> K_GRAPH [label="ВВОД: график", style=dotted, color="#1976D2", fontcolor="#1565C0"];
+K_GRAPH -> MAIN [label="ВЫХОД: завершить", style=dotted, color="#1976D2", fontcolor="#1565C0"];
+K_TABLE -> MAIN [label="ВЫХОД: завершить", style=dotted, color="#1976D2", fontcolor="#1565C0"];
+subgraph cluster_legend { label="Условные обозначения"; color="#CFD8DC"; style="rounded,dashed";
+L1 [label="подтверждённый переход", fillcolor="white"];
+L2 [label="предполагаемый переход", fillcolor="white"];
+L3 [label="возврат / ВЫХОД", fillcolor="white"];
+L4 [label="циклический проход", fillcolor="white"];
+L5 [label="параметры макростадий цветом", fillcolor="#E3F2FD"];
+L1 -> L2 [label="→", color="#455A64"];
+L2 -> L3 [label="- - >", style=dashed, color="#90A4AE"];
+L3 -> L4 [label="⋯>", style=dotted, color="#1976D2"];
+L4 -> L5 [label="↺", color="#EF6C00"];
+}
+}

@@ -1,0 +1,90 @@
+flash: Memory.MappedMemory @ { sysbus 0x00000000; sysbus 0x08000000 }
+    size: 0x10000
+
+sram: Memory.MappedMemory @ sysbus 0x20000000
+    size: 0x5000
+
+nvic: IRQControllers.NVIC @ sysbus 0xe000e000
+    priorityMask: 0xf0
+    systickFrequency: 72000000
+    IRQ -> cpu@0
+
+cpu: CPU.CortexM @ sysbus
+    cpuType: "cortex-m3"
+    nvic: nvic
+
+peripheralBitBand: Miscellaneous.BitBanding @ sysbus <0x42000000, +0x2000000>
+    peripheralBase: 0x40000000
+
+rcc: Python.PythonPeripheral @ sysbus 0x40021000
+    size: 0x400
+    initable: true
+    script: '''
+if request.isInit:
+    registers = {0: 0x83}
+elif request.isRead:
+    request.value = registers.get(request.offset, 0)
+elif request.isWrite:
+    offset = request.offset
+    value = request.value
+    if offset == 0:
+        value = (value & ~0x02020002) | ((value & 0x01010001) << 1)
+    if offset == 4:
+        source = value & 3
+        ready = {0: 0x02, 1: 0x20000, 2: 0x2000000}.get(source, 0)
+        status = (source << 2) if registers[0] & ready else registers.get(4, 0) & 0xc
+        value = (value & ~0xc) | status
+    registers[offset] = value
+'''
+
+flashAccess: Python.PythonPeripheral @ sysbus 0x40022000
+    size: 0x400
+    initable: true
+    script: '''
+if request.isInit:
+    acr = 0
+elif request.offset == 0 and request.isWrite:
+    acr = request.value
+elif request.offset == 0 and request.isRead:
+    request.value = acr
+'''
+
+// The board wiring below supplies the EXTI source for each used pin.
+afio: Memory.MappedMemory @ sysbus 0x40010000
+    size: 0x400
+
+exti: IRQControllers.STM32F4_EXTI @ sysbus 0x40010400
+    numberOfOutputLines: 19
+    [6-9] -> panelInterrupt@[0-3]
+
+panelInterrupt: Miscellaneous.CombinedInput @ none
+    numberOfInputs: 4
+    -> nvic@23
+
+timer1: V5300.UpdateTimer @ sysbus 0x40012c00
+    frequency: 72000000
+    IRQ -> nvic@25
+
+timer2: Timers.STM32_Timer @ sysbus 0x40000000
+    frequency: 72000000
+    initialLimit: 0xffff
+    -> nvic@28
+
+gpioPortA: GPIOPort.STM32F1GPIOPort @ sysbus <0x40010800, +0x400>
+    [10, 9, 8] -> lcdWire@[0, 2, 3]
+    [3, 4, 6] -> eepromWire@[0-2]
+
+gpioPortB: GPIOPort.STM32F1GPIOPort @ sysbus <0x40010c00, +0x400>
+    [14, 15] -> lcdWire@[1, 4]
+    [1, 2, 10] -> adcWire@[0-2]
+    [6-9] -> exti@[6-9]
+
+lcdWire: V5300.Lcd @ sysbus 0x60000000
+
+adcWire: V5300.F103Adc @ sysbus 0x60001000
+    gpio: gpioPortB
+
+eepromWire: V5300.F103Eeprom @ sysbus 0x60002000
+    gpio: gpioPortA
+
+serialPeer: V5300.F103CdcPeer @ sysbus 0x60003000

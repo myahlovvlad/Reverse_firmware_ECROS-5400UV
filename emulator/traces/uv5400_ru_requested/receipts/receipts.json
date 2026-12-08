@@ -1,0 +1,22 @@
+{
+  "firmware_sha256": "1f040725957ea3e40868982b827d59788e626b0dd2ff9927979d2f9260e52020",
+  "received": {
+    "photo-single": {
+      "bytes": 136,
+      "rows": 1
+    },
+    "photo-multi": {
+      "bytes": 232,
+      "rows": 4
+    },
+    "quantitative": {
+      "bytes": 1276,
+      "rows": 1,
+      "initial_export_error": "quantitative: there are no exported measurement rows"
+    },
+    "kinetics": {
+      "bytes": 1471,
+      "rows": 11
+    }
+  }
+}

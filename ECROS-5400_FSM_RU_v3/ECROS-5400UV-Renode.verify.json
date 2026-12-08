@@ -1,0 +1,236 @@
+{
+  "baseSha256": "d1415a533907bcc96ac7b995c427d719830d152156950f3feaa13ae1845bd17f",
+  "projectSha256": "b477c421bdc4ec3fbe2a326a27e4b1af78ccda66f49c5c2950d65b44c85fcf18",
+  "baselineScreens": 282,
+  "baselineTransitions": 495,
+  "replayScreens": 26,
+  "results": [
+    {
+      "id": "renode-photometry-a",
+      "passed": true,
+      "steps": [
+        {
+          "button": "button-21",
+          "before": "RN_MAIN",
+          "after": "RN_A_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-EVENT",
+          "before": "RN_A_READY",
+          "after": "RN_MODE_A",
+          "blocked": false
+        },
+        {
+          "button": "button-22",
+          "before": "RN_MODE_A",
+          "after": "RN_A_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-15",
+          "before": "RN_A_READY",
+          "after": "RN_A_BLANK",
+          "blocked": false
+        },
+        {
+          "event": "RN.BLANK.DONE",
+          "before": "RN_A_BLANK",
+          "after": "RN_A_ZEROED",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_A_ZEROED",
+          "after": "RN_A_TABLE",
+          "blocked": false
+        },
+        {
+          "button": "button-20",
+          "before": "RN_A_TABLE",
+          "after": "RN_A_RESULT",
+          "blocked": false
+        },
+        {
+          "button": "button-22",
+          "before": "RN_A_RESULT",
+          "after": "RN_SAVE",
+          "blocked": false
+        }
+      ],
+      "finalStateId": "RN_SAVE",
+      "blocked": [],
+      "mismatches": []
+    },
+    {
+      "id": "renode-photometry-t",
+      "passed": true,
+      "steps": [
+        {
+          "button": "button-21",
+          "before": "RN_MAIN",
+          "after": "RN_A_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-EVENT",
+          "before": "RN_A_READY",
+          "after": "RN_MODE_A",
+          "blocked": false
+        },
+        {
+          "button": "button-13",
+          "before": "RN_MODE_A",
+          "after": "RN_SELECT_T",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_SELECT_T",
+          "after": "RN_MODE_T",
+          "blocked": false
+        },
+        {
+          "button": "button-22",
+          "before": "RN_MODE_T",
+          "after": "RN_T_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-15",
+          "before": "RN_T_READY",
+          "after": "RN_T_BLANK",
+          "blocked": false
+        },
+        {
+          "event": "RN.BLANK.DONE",
+          "before": "RN_T_BLANK",
+          "after": "RN_T_ZEROED",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_T_ZEROED",
+          "after": "RN_T_TABLE",
+          "blocked": false
+        },
+        {
+          "button": "button-20",
+          "before": "RN_T_TABLE",
+          "after": "RN_T_RESULT",
+          "blocked": false
+        }
+      ],
+      "finalStateId": "RN_T_RESULT",
+      "blocked": [],
+      "mismatches": []
+    },
+    {
+      "id": "renode-photometry-e",
+      "passed": true,
+      "steps": [
+        {
+          "button": "button-21",
+          "before": "RN_MAIN",
+          "after": "RN_A_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-EVENT",
+          "before": "RN_A_READY",
+          "after": "RN_MODE_A",
+          "blocked": false
+        },
+        {
+          "button": "button-13",
+          "before": "RN_MODE_A",
+          "after": "RN_SELECT_T",
+          "blocked": false
+        },
+        {
+          "button": "button-13",
+          "before": "RN_SELECT_T",
+          "after": "RN_SELECT_E",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_SELECT_E",
+          "after": "RN_GAIN1",
+          "blocked": false
+        },
+        {
+          "button": "button-14",
+          "before": "RN_GAIN1",
+          "after": "RN_GAIN2",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_GAIN2",
+          "after": "RN_GAIN_APPLIED",
+          "blocked": false
+        },
+        {
+          "button": "button-22",
+          "before": "RN_GAIN_APPLIED",
+          "after": "RN_MODE_E",
+          "blocked": false
+        },
+        {
+          "button": "button-22",
+          "before": "RN_MODE_E",
+          "after": "RN_E_READY",
+          "blocked": false
+        },
+        {
+          "button": "button-15",
+          "before": "RN_E_READY",
+          "after": "RN_E_BLANK",
+          "blocked": false
+        },
+        {
+          "event": "RN.BLANK.DONE",
+          "before": "RN_E_BLANK",
+          "after": "RN_E_ZEROED",
+          "blocked": false
+        },
+        {
+          "button": "button-21",
+          "before": "RN_E_ZEROED",
+          "after": "RN_E_TABLE",
+          "blocked": false
+        },
+        {
+          "button": "button-20",
+          "before": "RN_E_TABLE",
+          "after": "RN_E_RESULT",
+          "blocked": false
+        },
+        {
+          "button": "button",
+          "before": "RN_E_RESULT",
+          "after": "RN_PRINT",
+          "blocked": false
+        }
+      ],
+      "finalStateId": "RN_PRINT",
+      "blocked": [],
+      "mismatches": []
+    }
+  ],
+  "desktop": {
+    "application": "LCD-bitmap IDE Tauri 0.1.21",
+    "scenario": "renode-photometry-a",
+    "scenarioPassed": true,
+    "manualPanelStates": [
+      "RN_MAIN",
+      "RN_A_READY",
+      "RN_A_BLANK",
+      "RN_A_ZEROED",
+      "RN_A_TABLE",
+      "RN_A_RESULT"
+    ],
+    "zeroingTimerCompleted": true
+  }
+}

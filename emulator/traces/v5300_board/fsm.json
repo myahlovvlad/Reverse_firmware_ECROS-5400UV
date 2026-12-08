@@ -1,0 +1,156 @@
+{
+  "firmware_sha256": "4922ba369b98fc968f2365a16921e4a7b51c011cb51fa1b0405d3a454c27cfb5",
+  "scenario": "emulator/configs/v5300_board_verify.resc",
+  "initial_state": "BOOT",
+  "states": {
+    "BOOT": {},
+    "A": {
+      "mode_id": 1,
+      "ui_phase": null,
+      "cursor_column": null
+    },
+    "T": {
+      "mode_id": 2,
+      "ui_phase": null,
+      "cursor_column": null
+    },
+    "C": {
+      "mode_id": 3,
+      "ui_phase": null,
+      "cursor_column": null
+    },
+    "F_PROFILE": {
+      "mode_id": 4,
+      "ui_phase": 0,
+      "cursor_column": null
+    },
+    "F_CODE_TENS": {
+      "mode_id": 4,
+      "ui_phase": 1,
+      "cursor_column": 9
+    },
+    "F_CODE_UNITS": {
+      "mode_id": 4,
+      "ui_phase": 1,
+      "cursor_column": 10
+    },
+    "REMOTE": {
+      "mode_id": 5,
+      "ui_phase": null,
+      "cursor_column": null
+    }
+  },
+  "transitions": [
+    {
+      "from": "BOOT",
+      "event": "reset_complete",
+      "to": "A",
+      "before": null,
+      "after": "boot"
+    },
+    {
+      "from": "A",
+      "event": "cli:connect",
+      "to": "REMOTE",
+      "before": "boot",
+      "after": "remote"
+    },
+    {
+      "from": "REMOTE",
+      "event": "key:mode",
+      "to": "REMOTE",
+      "before": "remote",
+      "after": "remote_mode"
+    },
+    {
+      "from": "REMOTE",
+      "event": "cli:quit",
+      "to": "A",
+      "before": "remote_mode",
+      "after": "local_again"
+    },
+    {
+      "from": "A",
+      "event": "key:mode",
+      "to": "T",
+      "before": "local_again",
+      "after": "mode_t"
+    },
+    {
+      "from": "T",
+      "event": "key:mode",
+      "to": "C",
+      "before": "mode_t",
+      "after": "mode_c"
+    },
+    {
+      "from": "C",
+      "event": "key:mode",
+      "to": "F_PROFILE",
+      "before": "mode_c",
+      "after": "mode_f"
+    },
+    {
+      "from": "F_PROFILE",
+      "event": "key:up",
+      "to": "F_PROFILE",
+      "before": "mode_f",
+      "after": "profile_24",
+      "slot_before": 0,
+      "slot_after": 24
+    },
+    {
+      "from": "F_PROFILE",
+      "event": "key:down",
+      "to": "F_PROFILE",
+      "before": "profile_24",
+      "after": "profile_0",
+      "slot_before": 24,
+      "slot_after": 0
+    },
+    {
+      "from": "F_PROFILE",
+      "event": "key:down",
+      "to": "F_PROFILE",
+      "before": "profile_0",
+      "after": "profile_1",
+      "slot_before": 0,
+      "slot_after": 1
+    },
+    {
+      "from": "F_PROFILE",
+      "event": "key:enter",
+      "to": "F_CODE_TENS",
+      "before": "profile_1",
+      "after": "code_tens"
+    },
+    {
+      "from": "F_CODE_TENS",
+      "event": "key:enter",
+      "to": "F_CODE_UNITS",
+      "before": "code_tens",
+      "after": "code_units"
+    },
+    {
+      "from": "F_CODE_UNITS",
+      "event": "key:enter [code 00, profile 1]",
+      "to": "F_PROFILE",
+      "before": "code_units",
+      "after": "code_00"
+    },
+    {
+      "from": "F_PROFILE",
+      "event": "key:mode",
+      "to": "A",
+      "before": "code_00",
+      "after": "mode_a"
+    },
+    {
+      "from": "A",
+      "event": "reset",
+      "to": "A",
+      "before": "mode_a",
+      "after": "warm_boot"
+    }
+  ]
+}

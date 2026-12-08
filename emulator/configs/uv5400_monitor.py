@@ -1,11 +1,28 @@
 import base64
 import hashlib
 import json
+from System.IO import File
 
 
 # MENU currently uses the same proven return contact as ESC. The independent
 # hardware MENU contact is not identified in the supplied wiring material.
 KEY_CODES = {"enter": 1, "esc": 2, "menu": 2, "down": 14, "up": 20}
+SPI_FLASH_BASE = 0x61000000
+SPI_FLASH_SIZE = 0x800000
+
+
+def mc_uv5400_load_flash(path):
+    data = File.ReadAllBytes(path)
+    if len(data) != SPI_FLASH_SIZE:
+        raise ValueError("Unexpected SPI flash size.")
+    monitor.Machine["sysbus"].WriteBytes(data, SPI_FLASH_BASE, True)
+    print("UV5400_SPI_FLASH_LOADED")
+
+
+def mc_uv5400_dump_flash(path):
+    data = monitor.Machine["sysbus"].ReadBytes(SPI_FLASH_BASE, SPI_FLASH_SIZE, True)
+    File.WriteAllBytes(path, data)
+    print("UV5400_SPI_FLASH_DUMPED")
 
 
 def mc_uv5400_key(key):
@@ -26,6 +43,14 @@ def mc_uv5400_key_code(code):
     finally:
         keypad.Release()
     monitor.Parse('emulation RunFor "0.8"')
+
+
+def mc_uv5400_finish_wavelengths():
+    bus = monitor.Machine["sysbus"]
+    if bus.ReadByte(0x2000AA78) != 13:
+        raise ValueError("Close the wavelength field before confirming the list.")
+    mc_uv5400_key("esc")
+    mc_uv5400_key("esc")
 
 
 def mc_uv5400_frame(label="live"):

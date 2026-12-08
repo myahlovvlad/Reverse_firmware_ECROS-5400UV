@@ -1,0 +1,51 @@
+using "./stm32f030c8.repl"
+
+// Boot-time clock handshake from ST RM0360. Enabled oscillators stabilize immediately.
+rcc:
+    script: '''
+if request.isInit:
+    regs = {0x00: 0x83, 0x34: 0x80}
+elif request.isRead:
+    request.value = regs.get(request.offset, 0)
+elif request.isWrite:
+    offset = request.offset
+    value = request.value
+    if offset == 0x00:  # CR: HSI/HSE/PLL enable → read-only ready flags
+        ready = 0x02020002
+        value = (value & ~ready) | ((value & 0x01010001) << 1)
+    elif offset == 0x04:  # CFGR: retain SWS unless selected source is ready
+        source = value & 3
+        status = regs.get(0x04, 0) & 0xC
+        ready = {0: 0x02, 1: 0x00020000, 2: 0x02000000}.get(source, 0)
+        if regs[0x00] & ready:
+            status = source << 2
+        value = (value & ~0xC) | status
+    elif offset in (0x20, 0x24, 0x34):  # BDCR/CSR/CR2: LSE/LSI/HSI14
+        value = (value & ~2) | ((value & 1) << 1)
+    regs[offset] = value
+'''
+
+// Models FLASH_ACR reads and writes for boot only. Flash programming is unmodeled.
+flashAccess: Python.PythonPeripheral @ sysbus 0x40022000
+    size: 0x400
+    initable: true
+    script: '''
+if request.isInit:
+    acr = 0
+elif request.offset == 0 and request.isWrite:
+    acr = request.value & 0x11
+elif request.offset == 0 and request.isRead:
+    request.value = acr | ((acr & 0x10) << 1)
+'''
+
+// Boot diagnostic: retain DMA configuration and wait for a real peripheral model.
+DMA:
+    initable: true
+    script: '''
+if request.isInit:
+    registers = {}
+elif request.isRead:
+    request.value = registers.get(request.offset, 0)
+elif request.isWrite and request.offset >= 0x08:
+    registers[request.offset] = request.value
+'''

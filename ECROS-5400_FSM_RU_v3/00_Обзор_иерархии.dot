@@ -1,0 +1,23 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=14, labelloc=t, label="ECROS-5400 — обзор иерархии экранов по архиву фотографий", pad=0.25, nodesep=0.55, ranksep=0.9, splines=ortho];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.12,0.08", color="#607D8B", penwidth=1.0];
+STARTUP [label="Запуск / диагностика / прогрев", fillcolor="#ECEFF1", URL="states/START.html", target="_top"];
+MAIN2 [label="Главное меню", fillcolor="#DCEBFF", URL="states/MAIN.html", target="_top"];
+PH [label="Фотометрия", fillcolor="#E3F2FD", URL="states/P_MAIN.html", target="_top"];
+QU [label="Количественный анализ", fillcolor="#E3F2FD", URL="states/Q_MENU.html", target="_top"];
+MW [label="Многоволновый режим", fillcolor="#E3F2FD", URL="states/MW_MODE.html", target="_top"];
+KI [label="Кинетика", fillcolor="#E3F2FD", URL="states/K_MODE.html", target="_top"];
+SE [label="Настройки", fillcolor="#E0F7FA", URL="states/S_MENU.html", target="_top"];
+FI [label="Файлы", fillcolor="#E0F7FA", URL="states/F_ROOT.html", target="_top"];
+STARTUP -> MAIN2;
+MAIN2 -> PH;
+MAIN2 -> QU;
+MAIN2 -> MW;
+MAIN2 -> KI;
+MAIN2 -> SE;
+MAIN2 -> FI;
+FI -> PH [style=dashed, color="#90A4AE", label="открыть файл / импорт"];
+FI -> QU [style=dashed, color="#90A4AE", label="кривые / результаты / коэфф."];
+FI -> MW [style=dashed, color="#90A4AE"];
+FI -> KI [style=dashed, color="#90A4AE"];
+}

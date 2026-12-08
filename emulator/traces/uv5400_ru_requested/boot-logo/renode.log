@@ -1,0 +1,125 @@
+15:40:40.0624 [INFO] Loaded monitor commands from: C:\Program Files\Renode\scripts/monitor.py
+Renode, version 1.16.0 (20ad06d9-202508030343)
+
+
+(monitor) include @emulator/configs/uv5400_platform.resc;  sysbus LoadHEX @C:/Users/Miakhlov/AppData/Local/Temp/uv5400-renode-zkn5bdha/preview.hex;  cpu PerformanceInMips 18;  timer4 Frequency 288000000;  emulation RunFor "2";  uv5400_frame "ecros-logo";  quit
+
+15:40:40.1311 [INFO] Including script: <workspace>\emulator\configs\uv5400_platform.resc
+15:40:42.3293 [INFO] System bus created.
+15:40:43.2605 [INFO] Including script: <workspace>\emulator\configs\uv5400_monitor.py
+15:40:44.3796 [INFO] sysbus: Loading block of 484 bytes length at 0x8000000.
+15:40:44.4067 [INFO] sysbus: Loading block of 183532 bytes length at 0x80001E8.
+15:40:44.4113 [INFO] sysbus: Loading block of 40524 bytes length at 0x802CED8.
+15:40:44.4118 [INFO] sysbus: Loading block of 1131 bytes length at 0x803E000.
+15:40:44.4123 [INFO] sysbus: Loading block of 188 bytes length at 0x803F000.
+15:40:44.5889 [INFO] cpu: Setting initial values: PC = 0x800D5BD, SP = 0x20010000.
+15:40:44.5915 [INFO] ecros_5400uv: Machine started.
+15:40:44.6380 [INFO] cpu: UV5400_RESET
+15:40:44.6429 [INFO] cpu: UV5400_APPLICATION
+15:40:44.7270 [INFO] cpu: UV5400_CLOCK_READY
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #4
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #5
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #6
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #7
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #9
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #10
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #11
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #12
+15:40:44.7300 [WARNING] gpioE: Trying to set the state of the input pin #13
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #0
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #1
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #2
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #3
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #4
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #5
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #6
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #7
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #8
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #9
+15:40:44.7300 [WARNING] gpioC: Trying to set the state of the input pin #13
+15:40:44.7300 [WARNING] gpioA: Trying to set the state of the input pin #0
+15:40:44.7300 [WARNING] gpioA: Trying to set the state of the input pin #1
+15:40:44.7300 [WARNING] gpioA: Trying to set the state of the input pin #8
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #0
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #1
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #3
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #4
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #5
+15:40:44.7300 [WARNING] gpioB: Trying to set the state of the input pin #12
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #1
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #3
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #4
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #7
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #10
+15:40:44.7300 [WARNING] gpioD: Trying to set the state of the input pin #11
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44424444. Tags: CNF4 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44264444. Tags: CNF5 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [26] when writing value 0x42664444. Tags: CNF6 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x26664444. Tags: CNF7 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [6] when writing value 0x44444424. Tags: CNF9 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [10] when writing value 0x44444264. Tags: CNF10 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [14] when writing value 0x44442664. Tags: CNF11 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [18] when writing value 0x44426664. Tags: CNF12 (0x0).
+15:40:44.7410 [WARNING] gpioE: Unhandled write to offset 0x4. Unhandled bits: [22] when writing value 0x44266664. Tags: CNF13 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [10] when writing value 0x44444266. Tags: CNF2 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442666. Tags: CNF3 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426666. Tags: CNF4 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44266666. Tags: CNF5 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [26] when writing value 0x42666666. Tags: CNF6 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x26666666. Tags: CNF7 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF8 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF9 (0x0).
+15:40:44.7410 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [22] when writing value 0x44244466. Tags: CNF13 (0x0).
+15:40:44.7410 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+15:40:44.7410 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+15:40:44.7410 [WARNING] gpioA: Unhandled write to offset 0x4. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF8 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [2] when writing value 0x44444442. Tags: CNF0 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444426. Tags: CNF1 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442466. Tags: CNF3 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426466. Tags: CNF4 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x0. Unhandled bits: [22] when writing value 0x44266466. Tags: CNF5 (0x0).
+15:40:44.7410 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [18] when writing value 0x44424444. Tags: CNF12 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [6] when writing value 0x44444424. Tags: CNF1 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [14] when writing value 0x44442464. Tags: CNF3 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [18] when writing value 0x44426464. Tags: CNF4 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x0. Unhandled bits: [30] when writing value 0x24466464. Tags: CNF7 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x4. Unhandled bits: [10] when writing value 0x44444244. Tags: CNF10 (0x0).
+15:40:44.7410 [WARNING] gpioD: Unhandled write to offset 0x4. Unhandled bits: [14] when writing value 0x44442644. Tags: CNF11 (0x0).
+15:40:44.7428 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [22-23] when writing value 0x44B64444. Tags: CNF13 (0x2).
+15:40:44.7428 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [30-31] when writing value 0xB4764444. Tags: CNF15 (0x2).
+15:40:44.7428 [WARNING] spi2: Slave mode is not supported
+15:40:44.7428 [INFO] cpu: UV5400_SPI2_READY
+15:40:44.7593 [WARNING] gpioA: Unhandled write to offset 0x0. Unhandled bits: [10-11] when writing value 0x44444B66. Tags: CNF2 (0x2).
+15:40:44.7603 [WARNING] usart2: Unhandled read from offset 0x14.
+15:40:44.7603 [WARNING] usart2: Unhandled write to offset 0x14, value 0x0.
+15:40:44.7613 [WARNING] usart2: Unhandled read from offset 0x14.
+15:40:44.7613 [WARNING] usart2: Unhandled write to offset 0x14, value 0x0.
+15:40:44.7613 [WARNING] gpioB: Unhandled write to offset 0x4. Unhandled bits: [10-11] when writing value 0x74764B44. Tags: CNF10 (0x2).
+15:40:44.7613 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7613 [WARNING] usart3: Unhandled write to offset 0x14, value 0x0.
+15:40:44.7613 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7613 [WARNING] usart3: Unhandled write to offset 0x14, value 0x0.
+15:40:44.7623 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7623 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7623 [WARNING] usart3: Unhandled write to offset 0x14, value 0x1.
+15:40:44.7623 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7623 [WARNING] usart3: Unhandled read from offset 0x14.
+15:40:44.7623 [WARNING] usart3: Unhandled write to offset 0x14, value 0x40.
+15:40:44.7633 [WARNING] gpioC: Unhandled write to offset 0x4. Unhandled bits: [10-11] when writing value 0x44644B66. Tags: CNF10 (0x2).
+15:40:44.7723 [WARNING] uart4: Unhandled read from offset 0x14.
+15:40:44.7723 [WARNING] uart4: Unhandled write to offset 0x14, value 0x0.
+15:40:44.7723 [WARNING] uart4: Unhandled read from offset 0x14.
+15:40:44.7723 [WARNING] uart4: Unhandled write to offset 0x14, value 0x0.
+15:40:44.9428 [INFO] cpu: UV5400_INSTRUMENT_STARTUP
+15:40:45.0057 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C.
+15:40:45.2744 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C. (71)
+15:40:45.7925 [WARNING] spi2.spiFlash: Unhandled write to offset 0x0. Unhandled bits: [2-4] when writing value 0x1C. (36)
+15:40:51.5794 [INFO] ecros_5400uv: Machine paused.
+UV5400_FRAME {"adc_transfers": 0, "bus_data_bytes": 4096, "data_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAwODAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAwODw+Dw+////////Pz78+PDgwIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQODw+Pz+//9/X09PTEhJU2NHT19AQHhxY0dPX//+/Pjw4EAAAAAA3t7e3t7e3t7e3v7+/PjgAP7+/v7AwMDg8Px+Pg4GAAAA/v7+/p6enp6enp7+/Pz4AOD4/Pw+Hh4eHh4eHh4+/Pz44AD4/Pz+Hh4eHh4eHh4eHgAAAAAAAAAMHj179+/fv3359fWVlZWJxeHx+YGB/f39/X293+/3ez0eDAAAAAB7e3t7e3t7e3t7fz8/HwcAf39/fwMDAwcPHz58eHBgAAB/f39/AwMDAwMDAwMDAQAABx8/P3x4eHh4eHh4eHw/Px8HAB8/P394eHh4eHh4eHh4AAAAAAAAAAAAAAAAAQMHDx49e/fv379//3+/3+/3ez0eDwcDAQAAAAAAAAAAADwEBAAAPBwcAAAALDg8AAAAPAw8AAAAPAw8AAAAOBw8AAAAAAA8CDQAAAA8JDwAAAA8CBAIPAAAADwMPAAAADgcPAAAPBg8AAA8EAg8AAA8Ego8AAAAAAAAAAAAAAAAAAAAAAAAAAEDBw8eDwcDAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA58wMB8DgDg8FBwcADw8BAAAAAQAAAAAAAAAAAYCPz8AAAAAACEBjb+zAAeHhb24AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAQAAAAABAQEBAAEBAAAAAAEAAAAAAAAAAAAAAQEAAAEBAAEDAwMAAAEDAwMAAAAAAA==", "diagnostic_step": 0, "display_enabled": true, "firmware_tick_ms": 1997, "frame_sha256": "6bfc48c4940f1bde729e960cc3909bd703821e26eda9167c3a576bbeaf79a76c", "height": 64, "label": "ecros-logo", "packing": "vertical-pages-lsb", "pixels_on": 1601, "screen": 0, "selection": 0, "warmup_started_ms": 0, "width": 128}
+
+
+Renode is quitting
+
+15:40:51.8349 [INFO] ecros_5400uv: Disposed.

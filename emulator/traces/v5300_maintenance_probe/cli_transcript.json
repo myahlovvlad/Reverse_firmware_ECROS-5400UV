@@ -1,0 +1,83 @@
+{
+  "firmware_sha256": "4922ba369b98fc968f2365a16921e4a7b51c011cb51fa1b0405d3a454c27cfb5",
+  "machine_reached_main_loop": true,
+  "command_input": "guest completed-line buffer after UART receive",
+  "reply_output": "emulated USART1 transmitted bytes",
+  "usart_input_probe": {
+    "command": "company\\r",
+    "reply": "",
+    "reply_hex": ""
+  },
+  "commands": [
+    {
+      "command": "boot",
+      "reply": "Disconnected\r\n>",
+      "reply_hex": "44 69 73 63 6f 6e 6e 65 63 74 65 64 0d 0a 3e"
+    },
+    {
+      "command": "connect",
+      "reply": "ok.\r\n>",
+      "reply_hex": "6f 6b 2e 0d 0a 3e"
+    },
+    {
+      "command": "boot",
+      "reply": "Not Supported! Please Power Off!\r\n>",
+      "reply_hex": "4e 6f 74 20 53 75 70 70 6f 72 74 65 64 21 20 50 6c 65 61 73 65 20 50 6f 77 65 72 20 4f 66 66 21 0d 0a 3e"
+    },
+    {
+      "command": "getsn",
+      "reply": "SN26040011024\r\n>",
+      "reply_hex": "53 4e 32 36 30 34 30 30 31 31 30 32 34 0d 0a 3e"
+    },
+    {
+      "command": "setsn A",
+      "reply": "Bad Argument\r\n>",
+      "reply_hex": "42 61 64 20 41 72 67 75 6d 65 6e 74 0d 0a 3e"
+    },
+    {
+      "command": "setsn TWIN00000001",
+      "reply": "Bad Argument\r\n>",
+      "reply_hex": "42 61 64 20 41 72 67 75 6d 65 6e 74 0d 0a 3e"
+    },
+    {
+      "command": "getsn",
+      "reply": "SN26040011024\r\n>",
+      "reply_hex": "53 4e 32 36 30 34 30 30 31 31 30 32 34 0d 0a 3e"
+    },
+    {
+      "command": "setsn SN00000000001",
+      "reply": "\r\n>",
+      "reply_hex": "0d 0a 3e"
+    },
+    {
+      "command": "getsn",
+      "reply": "SN00000000001\r\n>",
+      "reply_hex": "53 4e 30 30 30 30 30 30 30 30 30 30 31 0d 0a 3e"
+    },
+    {
+      "command": "swl 546",
+      "reply": "Invalid Command.\r\n>",
+      "reply_hex": "49 6e 76 61 6c 69 64 20 43 6f 6d 6d 61 6e 64 2e 0d 0a 3e"
+    },
+    {
+      "command": "getwl",
+      "reply": "Invalid Command.\r\n>",
+      "reply_hex": "49 6e 76 61 6c 69 64 20 43 6f 6d 6d 61 6e 64 2e 0d 0a 3e"
+    },
+    {
+      "command": "setfilter 3",
+      "reply": "Invalid Command.\r\n>",
+      "reply_hex": "49 6e 76 61 6c 69 64 20 43 6f 6d 6d 61 6e 64 2e 0d 0a 3e"
+    },
+    {
+      "command": "d2on",
+      "reply": "Invalid Command.\r\n>",
+      "reply_hex": "49 6e 76 61 6c 69 64 20 43 6f 6d 6d 61 6e 64 2e 0d 0a 3e"
+    },
+    {
+      "command": "getsoftver",
+      "reply": "V1.0.16\r\n>",
+      "reply_hex": "56 31 2e 30 2e 31 36 0d 0a 3e"
+    }
+  ]
+}

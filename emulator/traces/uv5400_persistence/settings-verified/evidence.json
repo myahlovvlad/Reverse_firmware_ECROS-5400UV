@@ -1,0 +1,11 @@
+{
+  "rtc_cancel_preserved_date": "2000-01-01T12:01:47",
+  "rtc_after_confirmation": "2026-12-18T09:42:31",
+  "reset_default_fields": false,
+  "calibration_last": {
+    "screen": 67,
+    "diagnostic_step": 0,
+    "label": "calibration-after-80s",
+    "adc_transfers": 128832
+  }
+}

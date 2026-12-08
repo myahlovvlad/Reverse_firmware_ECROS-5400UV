@@ -1,0 +1,8 @@
+{
+  "uart": "USART2",
+  "bytes": 136,
+  "encoding": "cp866",
+  "page_command": "1b7411",
+  "result": "passed",
+  "firmware_sha256": "419123d5bf3d36a9bf5659c1b0cbdf59948b889152ec13d5ebde6cc7fc9cc0c2"
+}

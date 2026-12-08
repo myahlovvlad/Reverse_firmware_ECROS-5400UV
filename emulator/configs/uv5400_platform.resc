@@ -1,0 +1,25 @@
+include @emulator/peripherals/Lcd.cs
+include @emulator/peripherals/Uv5400Adc.cs
+include @emulator/peripherals/Uv5400Keypad.cs
+include @emulator/peripherals/Uv5400PositionSensor.cs
+include @emulator/peripherals/Uv5400Rtc.cs
+include @emulator/peripherals/ReceiveDma.cs
+include @emulator/peripherals/Uv5400Uart.cs
+mach create "ecros_5400uv"
+machine LoadPlatformDescription @emulator/configs/stm32f107vct6_5400uv.repl
+include @emulator/configs/uv5400_monitor.py
+lcd OnGPIO 3 true
+keypad Reset
+lampPosition Reset
+filterPosition Reset
+samplePosition Reset
+wavelengthPosition Reset
+adc SetSamples 30000 30000
+cpu AddHook 0x0800D5BC "cpu.InfoLog('UV5400_RESET'); cpu.RemoveHooksAt(0x0800D5BC)"
+cpu AddHook 0x0800C590 "cpu.InfoLog('UV5400_APPLICATION'); cpu.RemoveHooksAt(0x0800C590)"
+cpu AddHook 0x0800C59C "cpu.InfoLog('UV5400_CLOCK_READY'); cpu.RemoveHooksAt(0x0800C59C)"
+cpu AddHook 0x0800C5B4 "cpu.InfoLog('UV5400_SPI2_READY'); cpu.RemoveHooksAt(0x0800C5B4)"
+cpu AddHook 0x08001724 "cpu.InfoLog('UV5400_INSTRUMENT_STARTUP'); cpu.RemoveHooksAt(0x08001724)"
+cpu AddHook 0x0800C5CC "cpu.InfoLog('UV5400_MAIN_LOOP'); cpu.RemoveHooksAt(0x0800C5CC)"
+cpu AddHook 0x0800C6A8 "cpu.InfoLog('UV5400_STARTUP_ERROR'); cpu.RemoveHooksAt(0x0800C6A8)"
+cpu AddHook 0x0800CCD8 "cpu.InfoLog('UV5400_HARDFAULT'); cpu.RemoveHooksAt(0x0800CCD8)"

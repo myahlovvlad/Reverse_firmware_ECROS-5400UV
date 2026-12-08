@@ -1,0 +1,36 @@
+{
+  "exe_sha256": "479692dc532e272843abe75b5febcfde22abe517c0b520ffd2b95a18dedca003",
+  "firmware_sha256": "d1b0ff9e4ce991772d54f62004a12437a02fc16199b9b1694fc041083a34daae",
+  "save_pid": 28232,
+  "open_pid": 20412,
+  "csv_matches_after_restart": {
+    "photo-multi": {
+      "rows": 4,
+      "bytes": 232,
+      "csv_sha256": "274f9633ff77b6675a79f93ed4820edf0438e9ea83824974aa7bdf87087c1acb"
+    },
+    "quantitative": {
+      "rows": 1,
+      "bytes": 1276,
+      "csv_sha256": "8c05ecc81b529a6103964d71d58aa7da54e6a594e17f6181f12c341620e3f2ee"
+    },
+    "kinetics": {
+      "rows": 11,
+      "bytes": 1471,
+      "csv_sha256": "6b672393acf5dbdb4514bfea853d59d01eb77385b5355239a0a444b6e19e830a"
+    }
+  },
+  "graph_report_matches": true,
+  "normal_gui_close": true,
+  "storage_exceptions": {
+    "initial_empty_and_regular_snapshot": true,
+    "exclusive_lease_and_image_isolation": true,
+    "failed_replace_preserves_previous_image": true,
+    "corrupt_payload_rejected_unchanged": true,
+    "truncated_snapshot_rejected": true,
+    "lease_released_for_recovery": true,
+    "killed_renode_keeps_last_snapshot": true,
+    "panel_reset_commits_and_restores_snapshot": true,
+    "corrupt_profile_stops_boot_without_replacing_file": true
+  }
+}
